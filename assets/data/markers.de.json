@@ -2,50 +2,75 @@
  "categories": {
   "ATM": "Geldautomat",
   "ATM (Towable)": "Geldautomat (abschleppbar)",
+  "All-Terrain": "All-Terrain",
   "Ammu-Nation": "Ammu-Nation",
   "Bank": "Bank",
   "Bar": "Bar",
   "Big Bank": "Große Bank",
+  "Blinged Up": "Aufgebrezelt",
   "Bus Stop": "Bushaltestelle",
   "Cafes & Takeout": "Cafés & Take-away",
   "Car Wash": "Autowaschanlage",
   "Casual & Street": "Casual & Street",
+  "Chopper": "Chopper",
+  "Clout Chaser": "Clout Chaser",
   "Club": "Club",
   "Contact": "Kontakt",
   "Convenience Store": "Minimarkt",
+  "Demolition Derby": "Demolition-Derby",
+  "Donks": "Donks",
+  "Driveshaft Famous": "DriveShaft-Stars",
   "Electric Charger": "Ladestation",
   "Electronics": "Elektronik",
   "Fast Food": "Fastfood",
   "Ferry Terminal": "Fährterminal",
+  "Fine Art": "Mobile Kunst",
   "Footwear": "Schuhe",
   "Formal": "Elegant",
   "Garage": "Garage",
   "Gas Station": "Tankstelle",
+  "Girly Pop": "Girly Pop",
   "Gym": "Fitnessstudio",
   "Hair & Beauty": "Haar & Kosmetik",
   "High-End Jewelry Store": "Edeljuwelier",
+  "Hot Rods": "Hot Rods",
   "Jason's Magazine Style": "Jasons Magazinstyles",
   "Kitty Litter Lab": "Katzenstreulabor",
+  "Law & Order": "Recht & Ordnung",
+  "Leonida Man": "Leonida Man",
   "Liquor Store": "Spirituosenladen",
   "Low-End Jewelry Store": "Einfacher Juwelier",
+  "Lowriders": "Lowrider",
   "Lucia's Magazine Style": "Lucias Magazinstyles",
   "Magazine Tattoo": "Tattoos aus Magazinen",
   "Mod Shop": "Tuningwerkstatt",
   "Moses Vehicle": "Fahrzeug für Moses",
+  "Mudder": "Dreckschleuder",
+  "Patriot": "Patriotisch",
   "Pawn Shop": "Pfandleihhaus",
   "Pay 'N' Spray": "Pay 'n' Spray",
   "Payday Loans": "Payday Loans",
+  "Pedal Power": "Pedal-Power",
   "Purchasable Garage": "Kaufbare Garage",
+  "Race Bikes": "Rennmotorräder",
   "Randy Vehicle": "Fahrzeug für Randy",
   "Rare Vehicle": "Seltenes Fahrzeug",
   "Rental Vehicle": "Mietfahrzeug",
+  "Retro": "Retro",
+  "Ripped & Shredded": "Ripped & Shredded",
   "Safe": "Tresor",
   "Souvenir & Swimwear": "Souvenirs & Badebekleidung",
   "Sportswear": "Sportkleidung",
+  "Stock Car": "Stockcar",
   "Street Food": "Streetfood",
+  "Street Racer": "Street-Racer",
+  "Swamp Style": "Sumpf-Style",
   "Tattoos": "Tattoos",
   "Thrift": "Secondhandladen",
+  "Throwback": "Throwback",
+  "Topper": "Topper",
   "Train Station": "Bahnhof",
+  "Ultra-Luxe": "Ultra-Luxe",
   "Unique Clothing": "Einzigartige Kleidung",
   "Watch": "Uhr",
   "Wyman's Untowables": "Wymans Autoteile"
@@ -54,6 +79,7 @@
   "Food & Drink": "Essen & Trinken",
   "Points of Interest": "Interessante Orte",
   "Robberies": "Überfälle",
+  "Standout Vehicles": "Außergewöhnliche Fahrzeuge",
   "Style": "Style",
   "Vehicles": "Fahrzeuge"
  },
@@ -3532,18 +3558,106 @@
    "desc": "**Stellplätze:** 1",
    "title": "Garage, Port Gellhorn Station"
   },
+  "1091098": {
+   "desc": "**Ort:** In einer freistehenden Garage hinter einem weißen Backsteinhaus an der Grisette Ave im Zentrum von Hamlet\n**Sammlung:** Chopper #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,475\n**Anmeldekosten:** $7,000\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "LCC Mitternachtssonnen-Avarus"
+  },
+  "1091099": {
+   "desc": "**Ort:** In der Einfahrt des Halloween-Hauses an der Ecke Fortuna St und Viola St in Capri\n**Sammlung:** Leonida Man #16\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,135\n**Anmeldekosten:** $10,500\n**Art:** Limousine\n**Baujahr:** 1970er, restauriert\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Declasse Ghosts-Exposed-Parkland"
+  },
+  "1091100": {
+   "desc": "**Ort:** Am Ende des Stegs vor dem verlassenen Forschungsposten in Pelican Valley\n**Sammlung:** Sumpf-Style #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Flussboot\n**Baujahr:** 2010er, aktuell\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Schrott",
+   "title": "Airgator Dr. Sheehans Airboat"
+  },
+  "1091101": {
+   "desc": "**Ort:** Am Ende eines Stegs vor einem kleinen Campingplatz in der Mitte von Buckskin Swamp\n**Sammlung:** Sumpf-Style #07\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Flussboot\n**Baujahr:** 2010er, aktuell\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Gut",
+   "title": "Airgator Böser-Junge-Airboat"
+  },
+  "1091102": {
+   "desc": "**Ort:** Vor Cousin Carlo's Pizza am Sunbelt Hwy im Süden von Key Lento\n**Sammlung:** Topper #02\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $1,595\n**Art:** Coupé\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Declasse Akane von Cousin Carlo's"
+  },
+  "1091103": {
+   "desc": "**Ort:** Mitten im Sumpf neben einer Leiche, die über einen Baum gehängt wurde, im Westen von Pelican Valley\n**Sammlung:** Leonida Man #29\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Jetski\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut",
+   "title": "Seashark Jagdgründe-Azure"
+  },
+  "1091104": {
+   "desc": "**Ort:** An der Flussküste gegenüber dem Thrillbilly Mud Club zwischen Frogswater und North Kelly County\n**Sammlung:** All-Terrain #13\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Anmeldekosten:** $4,650\n**Art:** Offroad\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "BF Schlammgeist-Injection"
+  },
+  "1091105": {
+   "desc": "**Ort:** Am Boden neben dem Hamlet - Stuntrennen: BMX im Zentrum von Hamlet\n**Sammlung:** Pedal-Power #04\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Fahrrad\n**Baujahr:** 2010er, modern\n**Sitze:** 1\n**Zustand:** Mittel",
+   "title": "Tuff Unsterbliches BMX"
+  },
+  "1091106": {
+   "desc": "**Ort:** Unter einem Zelt mit verschiedenen Geländefahrzeugen vor dem Boone Speedway im Südwesten von Hamlet\n**Sammlung:** All-Terrain #01\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Anmeldekosten:** $4,750\n**Art:** Offroad\n**Baujahr:** 1970er, klassisch\n**Sitze:** 1\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "BF Blutmond-Bandito"
+  },
+  "1091107": {
+   "desc": "**Ort:** Hinter dem rechten Garagentor des Gebäudes der Leonida Highway Patrol an der US-628 im Osten von Moreau\n**Sammlung:** Recht & Ordnung #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Art:** Pick-up\n**Baujahr:** 2010er, aktuell\n**Sitze:** 6\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Bravado Alpha-Bison"
+  },
   "1091108": {
    "desc": "**Ort:** Unter einer Markise in einem Maislabyrinth im Osten von Capri\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,430\n**Art:** Offroad\n**Baujahr:** 2020er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine"
   },
+  "1091109": {
+   "desc": "**Ort:** Auf einem Parkplatz vor dem Gebäude der Cherry Popper Ice Cream Company an der Ecke Sweetbay Rd und Seabell Ave in Grassrivers\n**Sammlung:** Topper #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Art:** Transporter\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Brute Boxville von Cherry Popper"
+  },
   "1091110": {
    "desc": "**Ort:** Auf einem Parkplatz vor dem Gebäude Harper Crematorium & Funeral Homes in der Mitte von Vinewood Beach\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Art:** Transporter\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine"
+  },
+  "1091111": {
+   "desc": "**Ort:** Vor einem eingezelteten Haus, das gerade von der Firma Leonida Pest Control von Schädlingen befreit wird, im Südosten von Capri\n**Sammlung:** Throwback #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,260\n**Anmeldekosten:** $2,400\n**Art:** Transporter\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Declasse Bugstars-Burrito"
+  },
+  "1091112": {
+   "desc": "**Ort:** Bedeckt mit Sera-Is-Real-Propaganda vor einem grünen Haus abseits der Chestnut Dr im Süden von Millport\n**Sammlung:** Leonida Man #28\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,365\n**Anmeldekosten:** $2,400\n**Art:** Transporter\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Declasse Burrito der Wahrheit"
+  },
+  "1091113": {
+   "desc": "**Ort:** Auf einem Sockel vor der Polizeiwache von Capri im Zentrum von Capri\n**Sammlung:** Recht & Ordnung #03\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Art:** Sport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Invetero Gesetzeshüter-Coquette"
+  },
+  "1091114": {
+   "desc": "**Ort:** Am Rand der I-404 unter einem Mast, an das Mahnmal für Connie Hamilton gelehnt, im Süden von Port Gellhorn\n**Sammlung:** Pedal-Power #02\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Fahrrad\n**Baujahr:** 1970er, restauriert\n**Sitze:** 1\n**Zustand:** Mittel",
+   "title": "Walter Gespenster-Cruiser"
+  },
+  "1091115": {
+   "desc": "**Ort:** Im Gras vor dem Hangar des Henry J Edwards Airport in Bobcat Key\n**Sammlung:** Retro #18\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Flugzeug\n**Baujahr:** 1990er, klassisch\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Mittel",
+   "title": "Lapwing Stolen-Valor-300-H"
+  },
+  "1091116": {
+   "desc": "**Ort:** Neben dem Saftschild vor dem verlassenen Gebäude von Smush! Fresh Juice im Zentrum von South Kelly County\n**Sammlung:** Topper #06\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,730\n**Art:** Muscle\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Vapid Smush!-Ganado"
+  },
+  "1091117": {
+   "desc": "**Ort:** In der Garage einer Villa an der Delamore Dr im Südosten von Leaf Links\n**Sammlung:** Hot Rods #03\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2010er, modern\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Top",
+   "title": "Vapid Schwefel-Golfer"
   },
   "1091118": {
    "desc": "**Ort:** Auf einem Parkplatz direkt vor dem Restaurant Bountiful Hunt am Lake Tallaloko in Tallaloko\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,215\n**Anmeldekosten:** $4,400\n**Art:** SUV\n**Baujahr:** 1990er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
    "title": "Annis Hellion (1995)"
   },
+  "1091119": {
+   "desc": "**Ort:** Auf dem Dach von Thrillbilly Mud Club, Bar, im Nordosten von Frogswater nahe den Gleisen\n**Sammlung:** Patriotisch #04\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Art:** Offroad\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Vapid Biermonster-Marshall"
+  },
+  "1091120": {
+   "desc": "**Ort:** In der kleinen freistehenden Garage eines roten Hauses an der Ecke NW 3rd Ave und NW 3rd St in Little Cuba\n**Sammlung:** Leonida Man #27\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Roller\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Maibatsu Flotter Boomazoom"
+  },
   "1091121": {
    "desc": "**Ort:** In den Büschen am Rand des Wegs zum Strand von der Einrichtung Sands of Time Assisted Living & Memory Care in Vinewood Beach\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $660\n**Anmeldekosten:** $2,250\n**Art:** Roller\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Keine"
+  },
+  "1091122": {
+   "desc": "**Ort:** In der Zufahrt zu Farmer Scrumpy's Red Apple Orchard am Rand der SR-73 in Manifest Canyon\n**Sammlung:** Topper #04\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $1,430\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
+   "title": "Declasse Rancher von Red Apple Orchard"
+  },
+  "1091123": {
+   "desc": "**Ort:** Vor dem Schild „Finns Diner and Bait“ am Rand der Tallaloko Lake Rd im Südosten von East Lummox County\n**Sammlung:** Leonida Man #15\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,165\n**Anmeldekosten:** $7,500\n**Art:** Pick-up\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Vapid Finns-Reclaimer"
   },
   "1091124": {
    "desc": "**Ort:** Im vorderen Teil des geheimen Bunkers im Nordwesten des Grassrivers-Sumpfs\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Militärfahrzeug\n**Baujahr:** 1940s Military\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Schlecht"
@@ -3554,18 +3668,145 @@
   "1091126": {
    "desc": "**Ort:** Im Bootshaus, das im sumpfigen Wasser in der Mitte von Pelican Valley schwimmt\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Jetski\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut"
   },
+  "1091127": {
+   "desc": "**Ort:** Vor dem Restaurant Shrimp and Save am Sunbelt Hwy im Süden von Key Lento geparkt\n**Sammlung:** Topper #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $2,145\n**Art:** Transporter\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Vapid Shifter von Shrimp and Save"
+  },
+  "1091128": {
+   "desc": "**Ort:** An der Küste der nördlichsten Inselkette im Südwesten der Gambit Bay\n**Sammlung:** Clout Chaser #08\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Flussboot\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Schlecht",
+   "title": "Lure Predator Rainbow-Ripple-L20S"
+  },
+  "1091129": {
+   "desc": "**Ort:** Auf einem Anhänger vor dem Holiday House an der Westküste von Key Lento an der Sunset Dr\n**Sammlung:** Leonida Man #26\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Art:** Motorboot\n**Baujahr:** 2020er\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut",
+   "title": "Nagasaki Rudolph-Tao"
+  },
+  "1091130": {
+   "desc": "**Ort:** Im Innenhof vor dem Vice Museum of Art im Süden von Washington Beach geparkt\n**Sammlung:** Recht & Ordnung #05\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Pegassi Heldenhafter Tempesta"
+  },
   "1091131": {
    "desc": "**Ort:** Im eingezäunten Bereich, der als Außenposten der Nationalpark-Ranger dient, im Südwesten des Mount Kalaga National Park\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,045\n**Anmeldekosten:** $3,500\n**Art:** Quadbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Mittel\n**Spezialist:** Dirtbikes"
   },
   "1091132": {
    "desc": "**Ort:** Auf dem Hubschrauberlandeplatz in der Nähe des Tallaloko Clubhouse am Lake Tallaloko\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Hubschrauber\n**Baujahr:** 2010er, aktuell\n**Sitze:** 6\n**Stauraum:** 4\n**Zustand:** Top"
   },
+  "1091133": {
+   "desc": "**Ort:** In der Einfahrt zum Leonida Fruit Outlet neben dem großen Schild „Fruit“ abseits der US-9 in Port Gellhorn\n**Sammlung:** Topper #03\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $970\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Declasse Walton von Fruit Outlet"
+  },
+  "1091134": {
+   "desc": "**Ort:** Am Rand der SR-45 mitten in Grayson, nahe einem Wohnwagen\n**Sammlung:** Mobile Kunst #15\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,595\n**Anmeldekosten:** $5,400\n**Art:** Transporter\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Bravado Third-Eye-Youga"
+  },
+  "1091135": {
+   "desc": "**Ort:** Auf einem Parkplatz an der Loggerhead Rd im Norden von Bobcat Key geparkt\n**Sammlung:** Girly Pop #02\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,145\n**Anmeldekosten:** $2,150\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Declasse Beach-Candy-Bobcat"
+  },
+  "1091136": {
+   "desc": "**Ort:** An einem Baum nahe den Bahngleisen im Nordwesten von Belville aufgehängt\n**Sammlung:** Mobile Kunst #08\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $2,640\n**Anmeldekosten:** $2,600\n**Art:** Superbike\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Zustand:** Schlecht\n**Spezialist:** Sportmotorräder"
+  },
+  "1091137": {
+   "desc": "**Ort:** An die südliche von zwei verlassenen Hütten gelehnt, abseits der Sweetbay Rd nahe dem Wasser in Watson Bay\n**Sammlung:** Retro #08\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,805\n**Anmeldekosten:** $9,400\n**Art:** Dirtbike\n**Baujahr:** 1970er, restauriert\n**Zustand:** Gut\n**Spezialist:** Dirtbikes",
+   "title": "Western Magma-Cliffhanger"
+  },
+  "1091138": {
+   "desc": "**Ort:** In der Ecke der Einfahrt einer Villa vor zwei Garagentoren im Südwesten von Starfish Island\n**Sammlung:** Retro #03\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $11,050\n**Anmeldekosten:** $34,250\n**Art:** Sport\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Pfister Nobel-Comet"
+  },
+  "1091139": {
+   "desc": "**Ort:** In einer freistehenden Garage vor einem Wohnwagen an der Westküste von Moreau. Garagencode: ||6156||\n**Sammlung:** All-Terrain #11\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $2,365\n**Anmeldekosten:** $2,350\n**Art:** SUV\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Canis Nancys Crawler"
+  },
+  "1091140": {
+   "desc": "**Ort:** In einer kleinen Scheune neben einem Bagger vor einem Bauernhaus in North Leonard County\n**Sammlung:** DriveShaft-Stars #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $6,490\n**Anmeldekosten:** $21,750\n**Art:** Muscle\n**Baujahr:** 1950er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Lowrider",
+   "title": "Albany DriveShaft-Devanity"
+  },
+  "1091141": {
+   "desc": "**Ort:** Hängend an der Hand des Bonanza-Riesen mitten im Wald auf einem Hügel im Süden von Bonanza\n**Sammlung:** Pedal-Power #05\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Fahrrad\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Zustand:** Mittel",
+   "title": "Del Perro Mittsommer-Erode"
+  },
+  "1091142": {
+   "desc": "**Ort:** In der Garage eines kleinen Hauses am Fluss im Nordosten von Ambrosia an der Reservoir St\n**Sammlung:** Clout Chaser #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Standard\n**Verkaufswert:** $10,120\n**Anmeldekosten:** $28,400\n**Art:** Muscle\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Bravado Copperheads-Gauntlet"
+  },
+  "1091143": {
+   "desc": "**Ort:** In der Ecke des Parkplatzes des La Costa Hotel an der Küste von Capri\n**Sammlung:** Hot Rods #08\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $6,545\n**Anmeldekosten:** $6,550\n**Art:** Coupé\n**Baujahr:** 1930er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Hot Rods",
+   "title": "Vapid Brandheißer Hustler"
+  },
+  "1091144": {
+   "desc": "**Ort:** Unter dem Vordach über der Veranda eines kleinen Hauses an der Reservoir St am Wasser in Ambrosia\n**Sammlung:** Aufgebrezelt #08\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $17,160\n**Anmeldekosten:** $34,750\n**Art:** Supersport\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Goldketten-Infernus"
+  },
+  "1091145": {
+   "desc": "**Ort:** In einer freistehenden Garage neben einer weißen Villa an der Chastity Ave im Norden von Belville\n**Sammlung:** Street-Racer #03\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $10,615\n**Anmeldekosten:** $28,550\n**Art:** Limousine\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Ocelot Blutleerer Jugular"
+  },
+  "1091146": {
+   "desc": "**Ort:** Am Rand der Eisenbahnbrücke über das Wasser zwischen Moreau und South West Lummox County\n**Sammlung:** Leonida Man #20\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $935\n**Anmeldekosten:** $2,700\n**Art:** Dirtbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Dirtbikes",
+   "title": "Maibatsu MyWays-Manchez"
+  },
+  "1091147": {
+   "desc": "**Ort:** In einem gelben Frachtcontainer, umgeben von weiteren Frachtcontainern, auf einem Baugelände an der Südspitze des Breakwater Quarry in North Mariana County\n**Sammlung:** Hot Rods #05\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $7,520\n**Anmeldekosten:** $2,950\n**Art:** Muscle\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Declasse Caliente-Picador"
+  },
+  "1091148": {
+   "desc": "**Ort:** In der großen Scheune von Land of Plenty am Ende einer Nebenstraße, die von der Forest Mill Rd im Osten des Mount Kalaga National Park abzweigt\n**Sammlung:** Mobile Kunst #07\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $1,430\n**Anmeldekosten:** $1,400\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Declasse Flower-Power-Rancher"
+  },
+  "1091149": {
+   "desc": "**Ort:** In der Ecke des Vorgartens vor einem Wohnwagen abseits der Ignatius Rd im Westen von Port Gellhorn, nachdem du mehrmals hierhergekommen bist, um die Geschichte des Mannes zu erfahren, der seine Frau betrogen hat\n**Sammlung:** Leonida Man #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,035\n**Anmeldekosten:** $6,750\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
+   "title": "Karin In-Flagrante-Rebel"
+  },
   "1091150": {
    "desc": "**Ort:** Auf einem Feldweg den Berg hinunter in der Nähe eines toten Bikers südlich der Brücke des US-628 in East Lummox County\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Fahrrad\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Zustand:** Schlecht"
+  },
+  "1091151": {
+   "desc": "**Ort:** Unter einem Vordach an der Seite des verlassenen Grady's Family Store an der Rockledge Rd in Moreau\n**Sammlung:** Retro #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $5,225\n**Anmeldekosten:** $17,500\n**Art:** Muscle\n**Baujahr:** 1950er, antik\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Hot Rods",
+   "title": "Vapid Grady's-Slamvan"
+  },
+  "1091152": {
+   "desc": "**Ort:** In einer freistehenden Garage hinter einem heruntergekommenen Haus knapp außerhalb der Westseite von Ambrosia. Garagencode: ||120113||\n**Sammlung:** Ripped & Shredded #08\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $3,190\n**Anmeldekosten:** $10,650\n**Art:** Muscle\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Classique Befreier-Stallion"
+  },
+  "1091153": {
+   "desc": "**Ort:** In der freistehenden Garage am Anwesen von Anti Sugar, knapp südwestlich außerhalb von Ambrosia\n**Sammlung:** Retro #06\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $4,620\n**Anmeldekosten:** $15,500\n**Art:** Limousine\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Lowrider",
+   "title": "Sirius Widerstands-Sungrazer"
   },
   "1091154": {
    "desc": "**Ort:** In einer Garage unter einem Haus an der Nordseite von Watson Bay in Wassernähe\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $4,620\n**Anmeldekosten:** $15,500\n**Art:** Limousine\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Lowrider",
    "title": "Sirius Sungrazer (1961)"
+  },
+  "1091155": {
+   "desc": "**Ort:** In der Garage einer großen Villa abseits der Sabal Cir an der Südseite von Starfish Island\n**Sammlung:** Ultra-Luxe #02\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $23,375\n**Anmeldekosten:** $70,000\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Truffade Andrew Nodes Thrax"
+  },
+  "1091156": {
+   "desc": "**Ort:** In einem verlassenen Schuppen am Ende der Straße abseits der Rockledge Rd in Bonanza, neben einem verlassenen Haus auf einem Felsvorsprung\n**Sammlung:** Ripped & Shredded #10\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,510\n**Anmeldekosten:** $1,800\n**Art:** Muscle\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Declasse Marthas Vamos"
+  },
+  "1091157": {
+   "desc": "**Ort:** Vor einer kleinen Hütte am Pelican River unter einem überdachten Stellplatz an der Ostseite von Watson Bay\n**Sammlung:** All-Terrain #09\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $2,200\n**Anmeldekosten:** $6,250\n**Art:** Muscle\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Declasse Bergland-Yosemite"
+  },
+  "1091158": {
+   "desc": "**Ort:** In der Einfahrt des Hauses von Third Eye Psychic nahe der SR-45 im Zentrum von Grayson, nachdem du die Wahrsagerin mehrmals getroffen hast\n**Sammlung:** Mobile Kunst #15\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,595\n**Anmeldekosten:** $5,400\n**Art:** Transporter\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Bravado Third-Eye-Youga"
+  },
+  "1091159": {
+   "desc": "**Ort:** In der Halle von New Wave Customs an der Wand, an der Dolphin Dr im Norden von Key Lento\n**Sammlung:** Mobile Kunst #17\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,190\n**Anmeldekosten:** $3,200\n**Art:** Transporter\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Bravado Tropenmorgen-Youga"
+  },
+  "1091160": {
+   "desc": "**Ort:** Vor dem Circles-of-Hell-Haus an der Gellhorn Ave im Norden von Port Gellhorn\n**Sammlung:** Mobile Kunst #02\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,190\n**Anmeldekosten:** $3,200\n**Art:** Transporter\n**Baujahr:** 1970er, klassisch\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Bravado Circles-of-Hell-Youga"
+  },
+  "1091161": {
+   "desc": "**Ort:** An einem Zaun an einer Nebenstraße im Westen von South Kelly County, knapp nördlich von Capri, neben „Fort Acid“\n**Sammlung:** Mobile Kunst #04\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,190\n**Anmeldekosten:** $3,200\n**Art:** Transporter\n**Baujahr:** 1970er, klassisch\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Bravado Elfenkönigin-Youga"
+  },
+  "1091162": {
+   "desc": "**Ort:** In der Garage einer Villa im Süden von Peacock Estates\n**Sammlung:** Street-Racer #14\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $23,375\n**Anmeldekosten:** $87,400\n**Art:** Supersport\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Granforma Tsunami-Zorrusso"
   },
   "1091163": {
    "desc": "**Ort:** Im Parkhaus im Erdgeschoss der Hathaway Apartments in der östlichen Ecke\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $11,000\n**Anmeldekosten:** $87,400\n**Art:** Supersport\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus"
@@ -3602,6 +3843,38 @@
    "desc": "**Ort:** In der Garage an den Docks im Bereich der Leonida Customs and Border Protection im Süden von Draper Island\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Art:** Coupé\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Tuning",
    "title": "Karin Futo (1985)"
   },
+  "1091175": {
+   "desc": "**Ort:** In der großen Garage in der Halle des Nova-Auto-Schrottplatzes in Hamlet. Ein wertvoller Gegenstand der illegalen Operation von M7 auf dem Nova-Auto-Schrottplatz.\n**Sammlung:** Lowrider #04\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Standard\n**Verkaufswert:** $3,795\n**Anmeldekosten:** $1,450\n**Art:** Muscle\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Lowrider",
+   "title": "Albany Teniente-Manana"
+  },
+  "1091176": {
+   "desc": "**Ort:** In der Garage unter dem Watson-Bay-Safehouse in Watson Bay. Der Canis Black Moth Kamacho ist ein wertvoller Gegenstand der illegalen Operation von La Polilla Negra im Watson-Bay-Safehouse.\n**Sammlung:** All-Terrain #07\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $16,315\n**Anmeldekosten:** $6,700\n**Art:** SUV\n**Baujahr:** 2010er, modern\n**Sitze:** 6\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
+   "title": "Canis Black-Moth-Kamacho"
+  },
+  "1091177": {
+   "desc": "**Ort:** Hinten im Lager für illegale Waren (Krystal Inc. Electronics) abseits der SW 13th St im Norden von Southside. Die Tür an der südöstlichen Ladeseite des Gebäudes ist von außen verschlossen, aber du kannst auf die Frachtcontainer dort klettern und aufs Dach gelangen. Spring durch die südliche Öffnung direkt auf das Büro hinunter und such das Geländemotorrad direkt daneben. Das Maibatsu Tropical Manchez ist ein wertvoller Gegenstand der illegalen Operation von PTTYoungin$ im Lager für illegale Waren.\n**Sammlung:** Rennmotorräder #11\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,090\n**Anmeldekosten:** $800\n**Art:** Dirtbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Gut\n**Spezialist:** Dirtbikes",
+   "title": "Maibatsu Tropen-Manchez"
+  },
+  "1091178": {
+   "desc": "**Ort:** Unter einem Metalldach bei Slator Towing Inc, zwischen der SW 7th und der SW 8th Ave in Salton. Steig über die niedrige Mauer links vom Eingang an der SW 8th Ave. Der Imponte Bloodbath Phoenix ist ein wertvoller Gegenstand der illegalen Operation bei Slator Towing Inc.\n**Sammlung:** Ripped & Shredded #03\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $9,185\n**Anmeldekosten:** $3,550\n**Art:** Muscle\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Gut\n**Spezialist:** Muscle",
+   "title": "Imponte Blutbad-Phoenix"
+  },
+  "1091179": {
+   "desc": "**Ort:** Direkt hinter einem offenen Eingang an der Nordwestseite der Halle der Industriellen Grasplantage in North Mariana County bei Tola Bay. Der Vapid Cultivator Sandking ist ein wertvoller Gegenstand der illegalen Operation auf der Industriellen Grasplantage.\n**Sammlung:** All-Terrain #04\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $16,095\n**Anmeldekosten:** $6,300\n**Art:** Pick-up\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Gut\n**Spezialist:** Offroad",
+   "title": "Vapid Anbau-Sandking"
+  },
+  "1091180": {
+   "desc": "**Ort:** Direkt hinter dem Vordertor des Saber Shipping Yard abseits der Northbrook Drive in Little Cuba. Der Dundreary Cherry Bomb Chino ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers im Saber Shipping Yard.\n**Sammlung:** Ripped & Shredded #05\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $13,695\n**Anmeldekosten:** $5,300\n**Art:** Muscle\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Lowrider",
+   "title": "Dundreary Cherry-Bomb-Chino"
+  },
+  "1091181": {
+   "desc": "**Ort:** In der hinteren Ecke des Gartens von Casa Guardia, den du von der NW 3rd Ave in Little Cuba erreichst. Spring über einen Zaun in den verwilderten Seitengarten und nutze dann den Müllcontainer, um über den Zaun des hinteren Gartens zu klettern. Der Benefactor Nightlight Schafer ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers in Casa Guardia.\n**Sammlung:** Street-Racer #11\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $9,350\n**Anmeldekosten:** $3,650\n**Art:** Limousine\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Benefactor Nightlight-Schafter"
+  },
+  "1091182": {
+   "desc": "**Ort:** In einem Frachtcontainer (manchmal auch davor) am Wasser bei Chatfield Storage & Logistics auf Waxman Island. Der Progen Purple Drank Emerus ist ein wertvoller Gegenstand der illegalen Operation bei Chatfield Storage & Logistics.\n**Sammlung:** Ultra-Luxe #15\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $33,000\n**Anmeldekosten:** $29,900\n**Art:** Supersport\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Progen Purple-Drank-Emerus"
+  },
   "1091183": {
    "desc": "**Ort:** Mitten auf dem unbefestigten Kreisverkehr im Innenhof von Trader Union Industrial Supplies abseits der Gellhorn Ave im Norden von Port Gellhorn\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $845\n**Art:** SUV\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
    "title": "Canis Crawler (1982)"
@@ -3620,6 +3893,54 @@
   "1091187": {
    "desc": "**Ort:** Fährt auf den unbefestigten Straßen in der Nähe der Cottonmouth Rd im Nordosten von Buckskin Swamp herum\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,460\n**Art:** Offroad\n**Baujahr:** 1970er, restauriert\n**Sitze:** 1\n**Zustand:** Gut\n**Spezialist:** Offroad",
    "title": "BF Bandito (1977)"
+  },
+  "1091188": {
+   "desc": "**Ort:** In der kleinen Garage am Eingang der Vespucci Mansion abseits der Neptune Circle auf Vespucci Island, Teil der Rialto Islands. Der Progen Royal Ruby Emerus ist ein wertvoller Gegenstand der illegalen Operation in der Vespucci Mansion.\n**Sammlung:** Ultra-Luxe #17\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $33,000\n**Anmeldekosten:** $29,900\n**Art:** Supersport\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Progen Royal-Ruby-Emerus"
+  },
+  "1091189": {
+   "desc": "**Ort:** In der Garage im südöstlichen Teil des Leonida-Carrier-Lagerhauses in Balsero. Geh vom westlichen Garageneingang aus zu diesem Raum. Der Canis Gunrunner Kamacho ist ein wertvoller Gegenstand der illegalen Operation im Leonida-Carrier-Lagerhaus.\n**Sammlung:** All-Terrain #08\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $16,140\n**Anmeldekosten:** $6,700\n**Art:** SUV\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
+   "title": "Canis Waffenschmuggler-Kamacho"
+  },
+  "1091190": {
+   "desc": "**Ort:** Direkt hinter dem nördlichen Garageneingang in Janjak's Garage, knapp nördlich der Del Rio Blvd in La Perle. Etwas unauffälliger kommst du hinein, wenn du außen an der Westseite des Gebäudes die Leiter hochkletterst und vom Dach direkt neben das Auto springst. Der Declasse Pink Gin Tulip ist ein wertvoller Gegenstand der illegalen Operation von San4San in Janjak's Garage.\n**Sammlung:** Donks #05\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $6,325\n**Anmeldekosten:** $2,450\n**Art:** Muscle\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Declasse Pink-Gin-Tulip"
+  },
+  "1091191": {
+   "desc": "**Ort:** Im Vorgarten des La-Perle-Drogenhauses abseits der NW 10th Ave. Der Pegassi Verkohlter Toros ist ein wertvoller Gegenstand der illegalen Operation von San4San im La-Perle-Drogenhaus.\n**Sammlung:** Donks #03\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $22,835\n**Anmeldekosten:** $8,950\n**Art:** SUV\n**Baujahr:** 2010er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Verkohlter Toros"
+  },
+  "1091192": {
+   "desc": "**Ort:** Im Fotostudio im nordwestlichen Teil des Sound4Sound-Studios in Stockyard, nördlich von Vice City. Versuch es durch die Doppeltür an der Westseite des Gebäudes, links vom Vordach. Halte dich dann rechts, um das Fotostudio zu finden. Der Buckingam Bourbon Windsor ist ein wertvoller Gegenstand der illegalen Operation von San4San im Sound4Sound-Studio.\n**Sammlung:** Donks #02\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $24,000\n**Anmeldekosten:** $9,500\n**Art:** Coupé\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Luxus",
+   "title": "Buckingham Bourbon-Windsor"
+  },
+  "1091193": {
+   "desc": "**Ort:** Direkt hinter dem Eingang der Hog-Stars-Garage an der Acacia St. in Ambrosia im Kelly County. Du siehst es von außen, aber für einen womöglich unauffälligeren Weg gehst du durch ein offenes Dachfenster auf dem Dach hinein, indem du an der südwestlichen Seite des Gebäudes eine Leiter hochkletterst. Vorsicht vor Hunden. Drinnen steht das auffällige Fahrzeug direkt vor dir. Der Bravado Devil's Rope Gauntlet ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter in der Hog-Stars-Garage.\n**Sammlung:** Ripped & Shredded #07\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $21,890\n**Anmeldekosten:** $8,500\n**Art:** Muscle\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Muscle",
+   "title": "Bravado Teufelsschnur-Gauntlet"
+  },
+  "1091194": {
+   "desc": "**Ort:** In einem offenen Schuppen hinter dem nordwestlichen Teil von The Thirsty Wolf, einem Biker-Versteck, am SR-27 im Norden von Belville. Die LCC Monarch Avarus ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter im Biker-Versteck.\n**Sammlung:** Chopper #01\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $5,390\n**Anmeldekosten:** $2,100\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "LCC Royale Avarus"
+  },
+  "1091195": {
+   "desc": "**Ort:** Im Erdgeschoss im südöstlichen Teil des Farm Fix Meth Lab, abseits der Chastity Ave im ländlichen Norden von Belville. Die Western Searing Zombie Bobber ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter im Farm Fix Meth Lab.\n**Sammlung:** Chopper #07\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $9,625\n**Anmeldekosten:** $3,750\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "Western Glühende Zombie Bobber"
+  },
+  "1091196": {
+   "desc": "**Ort:** Auf der Ostseite des June Warehouse abseits der US-9 und der Glenwood Ave in Port Gellhorn draußen geparkt. Der Vapid Truth & Justice Caracara ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im June Warehouse.\n**Sammlung:** Patriotisch #11\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $6,490\n**Anmeldekosten:** $5,550\n**Art:** Pick-up\n**Baujahr:** 2010er, modern\n**Sitze:** 6\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Vapid Wahrheit-und-Gerechtigkeit-Caracara"
+  },
+  "1091197": {
+   "desc": "**Ort:** Vorne abseits der Gellhorn Ave beim verlassenen La Cascara Motel am Strand von Port Gellhorn geparkt. Der Vapid Firebug Dominator ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im La Cascara Motel.\n**Sammlung:** Ripped & Shredded #09\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $7,205\n**Anmeldekosten:** $2,950\n**Art:** Muscle\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Muscle",
+   "title": "Vapid Feuerteufel-Dominator"
+  },
+  "1091198": {
+   "desc": "**Ort:** Vorne an der Ostseite des Fischereigebäudes am Nordende von Port Gellhorn geparkt. Der Vapid Smuggler Caracara ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates bei Brooks Boatworks.\n**Sammlung:** All-Terrain #14\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $5,855\n**Anmeldekosten:** $5,550\n**Art:** Pick-up\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
+   "title": "Vapid Schmuggler-Caracara"
+  },
+  "1091199": {
+   "desc": "**Ort:** Vor der größten Halle bei M7's Weed Grow in Tallaloko geparkt. Der Albany Verdant Buccaneer ist ein wertvoller Gegenstand der illegalen Operation von M7 bei der Weed Grow.\n**Sammlung:** Lowrider #05\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $7,085\n**Anmeldekosten:** $2,800\n**Art:** Muscle\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Muscle",
+   "title": "Albany Pflanzlicher Buccaneer"
   },
   "1091200": {
    "desc": "**Stil:** Casual",
@@ -5321,6 +5642,650 @@
   },
   "1099483": {
    "desc": "**Ort:** Belohnung für das Abschließen einer Herausforderung an einem Lagerplatz abseits einer Nebenstraße in den Bergen im Westen von North Kelly County. Die Herausforderung wird ausgelöst, wenn du hier auf dem geschnitzten Holzthron etwas isst. Überlebe und schließe die Herausforderung ab, um das Circles-of-Hell-Shirt zu erhalten, und schnapp dir unbedingt die Comshot 12 „Höllenbrut“, die am Thron lehnt."
+  },
+  "1109656": {
+   "desc": "**Ort:** In einer verschlossenen Garage im Osten des Decor District\n**Sammlung:** Lowrider #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,550\n**Anmeldekosten:** $5,650\n**Art:** Limousine\n**Baujahr:** 1980er, restauriert\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Lowrider",
+   "title": "Albany Sonnenaufgangs-Emperor"
+  },
+  "1109657": {
+   "desc": "**Ort:** In der Gasse mit den Wandbildern im Viertel Stockyard geparkt\n**Sammlung:** Lowrider #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,550\n**Anmeldekosten:** $5,650\n**Art:** Limousine\n**Baujahr:** 1980er, restauriert\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Lowrider",
+   "title": "Albany Sonnenaufgangs-Emperor"
+  },
+  "1109658": {
+   "desc": "**Ort:** Auf der obersten Ebene des Parkhauses in Bayside\n**Sammlung:** Ripped & Shredded #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,725\n**Anmeldekosten:** $6,900\n**Art:** Muscle\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Vapid Anarchisten-Dominator"
+  },
+  "1109659": {
+   "desc": "**Ort:** In einer kleinen Garage der Feuerwache im Bezirk La Perle\n**Sammlung:** Hot Rods #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Anmeldekosten:** $6,150\n**Art:** Chopper\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "Western Wundbrand-Sovereign"
+  },
+  "1109660": {
+   "desc": "**Ort:** In der Del Rio Boulevard Garage neben Auntie's Place in La Perle. So kommst du in die Garage: ||Melde dich an Vanessas Laptop in deiner Bayside-Wohnung an und lies die WhatUp-Nachricht von „Unknown“.|| Der Code für die Garage lautet: ||92665||\n**Sammlung:** Girly Pop #16\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $20,600\n**Anmeldekosten:** $29,450\n**Art:** Sport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pfister Vanessas Growler"
+  },
+  "1109661": {
+   "desc": "**Ort:** Eingeschlossen in einem Scoop-Container auf dem Parkplatz hinter Ricardo's Auto & Tires in La Perle\n**Sammlung:** Retro #11\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $11,200\n**Anmeldekosten:** $29,150\n**Art:** Muscle\n**Baujahr:** 1960er, antik\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Invetero Oubliette-Coquette"
+  },
+  "1109662": {
+   "desc": "**Ort:** In der Gasse hinter [Palmis Liquor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090273) in La Perle\n**Sammlung:** Donks #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,000\n**Anmeldekosten:** $3,650\n**Art:** Limousine\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Vapid Pfefferminz-Stanier"
+  },
+  "1109663": {
+   "desc": "**Ort:** Auf dem Parkplatz knapp nördlich von Fleeca Field im Viertel Rockridge\n**Sammlung:** Donks #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $950\n**Anmeldekosten:** $3,400\n**Art:** Pick-up\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Declasse Blauer Seiden-Walton"
+  },
+  "1109664": {
+   "desc": "**Ort:** In der verschlossenen Garage am [Emilio's Auto Center, Lebensmittelladen](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090218) in Rockridge\n**Sammlung:** Rennmotorräder #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,450\n**Anmeldekosten:** $5,400\n**Art:** Supersportler\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Sportmotorräder",
+   "title": "Principe Emilios Lectro"
+  },
+  "1109665": {
+   "desc": "**Ort:** Von 2 Wachleuten bewacht, in einer unverschlossenen Garage im Norden, hinter dem [Little Cuba Payday Loans Store](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090141) im Norden von Little Cuba\n**Sammlung:** Pedal-Power #06\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Fahrrad\n**Baujahr:** 2010er, modern\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Tuff Millionärs-BMX"
+  },
+  "1109666": {
+   "desc": "**Ort:** Auf dem Hubschrauberlandeplatz auf dem Dach des Wolkenkratzers Leonida Point in Downtown geparkt\n**Sammlung:** Ultra-Luxe #09\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Hubschrauber\n**Baujahr:** 2010er, aktuell\n**Sitze:** 6\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Buckingham Libellen-Volatus"
+  },
+  "1109667": {
+   "desc": "**Ort:** Im VIP-Bereich des Parkhauses unter der [Sahara Arena](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091643) in Downtown geparkt\n**Sammlung:** Clout Chaser #07\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $4,150\n**Anmeldekosten:** $28,250\n**Art:** SUV\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Albany Narcos-Cavalcade"
+  },
+  "1109668": {
+   "desc": "**Ort:** Eingeschlossen in der Garage von Dantes Villa auf Starfish Island\n**Sammlung:** Ultra-Luxe #06\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $17,150\n**Anmeldekosten:** $43,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Dantes Vitello"
+  },
+  "1109669": {
+   "desc": "**Ort:** In der freistehenden Garage der Villa auf Starfish Island\n**Sammlung:** Aufgebrezelt #06\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,650\n**Anmeldekosten:** $20,750\n**Art:** SUV\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Benefactor Vergoldeter Dubsta"
+  },
+  "1109670": {
+   "desc": "**Ort:** In der Einfahrt der Villa auf Starfish Island geparkt\n**Sammlung:** Leonida Man #03\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $20,950\n**Anmeldekosten:** $66,250\n**Art:** Supersport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Piccia Raubkatzen-Furia"
+  },
+  "1109671": {
+   "desc": "**Ort:** In der Einfahrt der Villa auf Starfish Island geparkt\n**Sammlung:** Ultra-Luxe #11\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,650\n**Anmeldekosten:** $20,750\n**Art:** SUV\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Benefactor Fatstaks-Dubsta"
+  },
+  "1109672": {
+   "desc": "**Ort:** Auf dem Parkplatz von Dolos Exotic Car Rental in Crosstown geparkt\n**Sammlung:** Ultra-Luxe #13\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $19,900\n**Anmeldekosten:** $59,900\n**Art:** Supersport\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Progen Honigwaben-Emerus"
+  },
+  "1109673": {
+   "desc": "**Ort:** Auf dem Parkplatz von Dolos Exotic Car Rental in Crosstown geparkt\n**Sammlung:** Girly Pop #07\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $17,150\n**Anmeldekosten:** $43,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Lipgloss-Vitello"
+  },
+  "1109674": {
+   "desc": "**Ort:** In einer Einfahrt vor einer freistehenden Garage in Crosstown geparkt\n**Sammlung:** Street-Racer #01\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $6,000\n**Anmeldekosten:** $23,000\n**Art:** Coupé\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Schlecht\n**Spezialist:** Tuning",
+   "title": "Übermacht Bareback-Cypher"
+  },
+  "1109675": {
+   "desc": "**Ort:** Vor einer Luxusvilla auf Catalan Island geparkt\n**Sammlung:** Aufgebrezelt #12\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Roller\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Maibatsu Nugget-Boomazoom"
+  },
+  "1109676": {
+   "desc": "**Ort:** In der Garage einer Luxusvilla auf Catalan Island geparkt\n**Sammlung:** Girly Pop #12\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $7,350\n**Anmeldekosten:** $34,900\n**Art:** SUV\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Buckingham Prinzessinnen-Jubilee"
+  },
+  "1109677": {
+   "desc": "**Ort:** An der Luxusvilla auf Vespucci Island vertäut\n**Sammlung:** Mobile Kunst #03\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Yacht\n**Baujahr:** 2010er\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Calder Punktmatrix-Dibnah"
+  },
+  "1109678": {
+   "desc": "**Ort:** In der Garage der Luxusvilla auf Vespucci Island geparkt\n**Sammlung:** Girly Pop #03\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,700\n**Anmeldekosten:** $29,450\n**Art:** Sport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pfister Bubblegum-Growler"
+  },
+  "1109679": {
+   "desc": "**Ort:** In der Garage der Luxusvilla auf Vespucci Island geparkt\n**Sammlung:** Girly Pop #11\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $4,200\n**Anmeldekosten:** $15,500\n**Art:** SUV\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pfister Pink-Licorice-Astron"
+  },
+  "1109680": {
+   "desc": "**Ort:** In der verschlossenen Garage der Luxusvilla auf Vespucci Island geparkt\n**Sammlung:** Street-Racer #15\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $8,500\n**Anmeldekosten:** $28,150\n**Art:** Sport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Invetero Vice-Vinyl-Coquette"
+  },
+  "1109681": {
+   "desc": "**Ort:** In der verschlossenen Garage einer Luxusvilla auf Casanova Island geparkt\n**Sammlung:** Aufgebrezelt #11\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $13,250\n**Anmeldekosten:** $29,900\n**Art:** SUV\n**Baujahr:** 2010er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1109682": {
+   "desc": "**Ort:** Im Parkhaus auf der 4. Ebene in Ocean Beach\n**Sammlung:** Lowrider #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,700\n**Anmeldekosten:** $9,900\n**Art:** Muscle\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Declasse Seeschaum-Picador"
+  },
+  "1109683": {
+   "desc": "**Ort:** Auf dem Parkplatz nördlich des Baseballfelds in Ocean Beach geparkt\n**Sammlung:** Street-Racer #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $3,850\n**Anmeldekosten:** $14,250\n**Art:** Coupé\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Annis Chamäleon-Elegy"
+  },
+  "1109684": {
+   "desc": "**Ort:** In einem Scoop-Frachtcontainer knapp nördlich des Baseballfelds in Ocean Beach\n**Sammlung:** Street-Racer #08\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $3,300\n**Anmeldekosten:** $12,150\n**Art:** Limousine\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Benefactor Lagunen-Schafter"
+  },
+  "1109685": {
+   "desc": "**Ort:** Am Straßenrand neben [Cirque de Cuisine](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091483) in Ocean Beach geparkt\n**Sammlung:** Aufgebrezelt #09\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $16,300\n**Anmeldekosten:** $38,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Goldrausch-Tempesta"
+  },
+  "1109686": {
+   "desc": "**Ort:** Auf der 2. Ebene eines Parkhauses in Ocean Beach geparkt\n**Sammlung:** Street-Racer #06\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,700\n**Anmeldekosten:** $29,450\n**Art:** Sport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pfister Hornissen-Growler"
+  },
+  "1109687": {
+   "desc": "**Ort:** An der südlichen Marina auf Dalton Island vertäut\n**Sammlung:** Ultra-Luxe #14\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Yacht\n**Baujahr:** 2010er\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Calder Mosaik-Dibnah"
+  },
+  "1109688": {
+   "desc": "**Ort:** Vor dem Akio Hotel auf der Insel Tequesta Retreat geparkt\n**Sammlung:** Street-Racer #09\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $16,300\n**Anmeldekosten:** $38,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Mojito-Tempesta"
+  },
+  "1109689": {
+   "desc": "**Ort:** Am Steg vor dem Three Delegates Hotel in Tequesta vor Anker\n**Sammlung:** Girly Pop #08\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Yacht\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Calder Perle-des-Ozeans-CB69"
+  },
+  "1109690": {
+   "desc": "**Ort:** In der Garage des Minimarkts [RON Stop'N'Snack](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090232) in Southside\n**Sammlung:** All-Terrain #16\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,150\n**Anmeldekosten:** $4,250\n**Art:** Supersportler\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Keine"
+  },
+  "1109691": {
+   "desc": "**Ort:** An der Villa des Besitzers von Booty Bang auf der Insel Peacock Estates geparkt\n**Sammlung:** Clout Chaser #01\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $4,150\n**Anmeldekosten:** $28,250\n**Art:** SUV\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Albany Booty-Bang-Cavalcade"
+  },
+  "1109692": {
+   "desc": "**Ort:** In der unverschlossenen Garage im Sperrgebiet nahe dem VCIA\n**Sammlung:** Aufgebrezelt #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,200\n**Anmeldekosten:** $4,450\n**Art:** Supersportler\n**Baujahr:** 2010er, modern\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Sportmotorräder",
+   "title": "Übermacht Beute-FCR-1000"
+  },
+  "1109693": {
+   "desc": "**Ort:** Im Hangar im Sperrgebiet neben dem VCIA\n**Sammlung:** Ultra-Luxe #03\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Hubschrauber\n**Baujahr:** 2010er, aktuell\n**Sitze:** 6\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Buckingham Atlantik-Volatus"
+  },
+  "1109694": {
+   "desc": "**Ort:** Im privaten Hangar im Sperrgebiet neben dem VCIA\n**Sammlung:** Clout Chaser #02\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Fortgeschritten\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Jet\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Lapwing Booty-Bang-Nimbus"
+  },
+  "1109695": {
+   "desc": "**Ort:** Im verschlossenen Industriegebäude im Süden von Balsero\n**Sammlung:** Chopper #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,500\n**Anmeldekosten:** $9,250\n**Art:** Chopper\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "Western Kultisten-Nightblade"
+  },
+  "1109696": {
+   "desc": "**Ort:** Auf dem Schrottplatz im Süden von Hamlet\n**Sammlung:** DriveShaft-Stars #04\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $6,525\n**Anmeldekosten:** $24,500\n**Art:** Sport\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Schlecht\n**Spezialist:** Luxus",
+   "title": "Bravado DriveShaft-Banshee"
+  },
+  "1109697": {
+   "desc": "**Ort:** In einem Scoop-Frachtcontainer auf dem Schrottplatz im Süden von Hamlet\n**Sammlung:** All-Terrain #10\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $650\n**Anmeldekosten:** $4,750\n**Art:** Offroad\n**Baujahr:** 1970er, restauriert\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "BF Schlammspritzer-Bandito"
+  },
+  "1109698": {
+   "desc": "**Ort:** Vor dem Eingang des Boone Speedway im Süden von Hamlet geparkt\n**Sammlung:** Dreckschleuder #05\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Offroad\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Vapid Giftiger Marshall"
+  },
+  "1111055": {
+   "desc": "**Ort:** In einem Hangar nahe dem Südende der Boundary Road.\n**Sammlung:** Girly Pop #13\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flugzeug\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Lapwing Miezekatzen-Mammatus"
+  },
+  "1111056": {
+   "desc": "**Ort:** Am Straßenrand, den du gleich nach dem Abbiegen von der Seabell Avenue erreichst.\n**Sammlung:** Mobile Kunst #10\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,450\n**Anmeldekosten:** $5,400\n**Art:** Transporter\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Bravado King-of-Swing-Youga"
+  },
+  "1111057": {
+   "desc": "**Ort:** Am Ende einer kurzen Straße im Wohnmobilpark.\n**Sammlung:** Leonida Man #13\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Transporter\n**Baujahr:** 1970er, klassisch\n**Sitze:** 6\n**Stauraum:** 10\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Osprey Erotischer Journey"
+  },
+  "1111058": {
+   "desc": "**Ort:** Neben einem großen rosa Haus am Wasser.\n**Sammlung:** Girly Pop #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,300\n**Anmeldekosten:** $4,650\n**Art:** Quadbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Dirtbikes",
+   "title": "Nagasaki Azaleen-Street-Blazer"
+  },
+  "1111059": {
+   "desc": "**Ort:** Vor einem Haus an der Buckeye Road geparkt.\n**Sammlung:** DriveShaft-Stars #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Transporter\n**Baujahr:** 1970er, klassisch\n**Sitze:** 6\n**Stauraum:** 10\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Osprey DriveShaft-Journey"
+  },
+  "1111060": {
+   "desc": "**Ort:** In der alarmgesicherten Halle.\n**Sammlung:** Hot Rods #09\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $4,375\n**Anmeldekosten:** $17,500\n**Art:** Muscle\n**Baujahr:** 1950er, antik\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Hot Rods",
+   "title": "Vapid Raketen-Slamvan"
+  },
+  "1111061": {
+   "desc": "**Ort:** In einer verschlossenen Garage mit unverschlossenem Rolltor abseits der Beaumont Avenue in Watson Bay.\n**Sammlung:** Ripped & Shredded #12\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,250\n**Anmeldekosten:** $11,900\n**Art:** Muscle\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Imponte Gleitender Phoenix"
+  },
+  "1111062": {
+   "desc": "**Ort:** Im Sumpf südlich von Watson Bay treibend.\n**Sammlung:** Recht & Ordnung #02\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Motorboot\n**Baujahr:** 2000er, modern\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Lure Predator Cold-Case-L35P"
+  },
+  "1111063": {
+   "desc": "**Ort:** In der verschlossenen Garage eines Hauses nahe dem Ende der Dolphin Drive. Der Code für die Garage lautet: ||092319||, zu sehen auf einem ||Foto des Autos an der Wand neben der Küche des Hauses.||\n**Sammlung:** Retro #16\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $11,200\n**Anmeldekosten:** $8,750\n**Art:** Muscle\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Invetero Spinnennetz-Coquette"
+  },
+  "1111064": {
+   "desc": "**Ort:** Im umzäunten Vorgarten eines Hauses am Südende der Dolphin Drive.\n**Sammlung:** DriveShaft-Stars #08\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,700\n**Anmeldekosten:** $21,900\n**Art:** Coupé\n**Baujahr:** 1930er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Hot Rods",
+   "title": "Vapid DriveShaft-Hustler"
+  },
+  "1111065": {
+   "desc": "**Ort:** Vor einem Haus an der Surfside Drive.\n**Sammlung:** Hot Rods #10\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,750\n**Anmeldekosten:** $6,400\n**Art:** Coupé\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Imponte Turbo-Ruiner"
+  },
+  "1111066": {
+   "desc": "**Ort:** Vor einem Haus am Wasser an einem Abzweig der Sunset Drive.\n**Sammlung:** Mobile Kunst #13\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Motorboot\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Shitzu Street-Art-Squalo"
+  },
+  "1111067": {
+   "desc": "**Ort:** In der zur Straße gewandten Einfahrt eines Hauses an der Sunset Drive.\n**Sammlung:** Patriotisch #08\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Jetski\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Seashark Revolutions-Azure"
+  },
+  "1111068": {
+   "desc": "**Ort:** Nahe einem Schild „Boutique & Garden“ vor dem Laden einer Wahrsagerin am Sunbelt Highway geparkt.\n**Sammlung:** Mobile Kunst #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,000\n**Anmeldekosten:** $7,400\n**Art:** Limousine\n**Baujahr:** 1980er, klassisch\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Schyster Flower-Child-Woodland"
+  },
+  "1111069": {
+   "desc": "**Ort:** Vor dem Isla Tropical Private Club am Südende der Sunset Drive.\n**Sammlung:** Street-Racer #13\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $10,100\n**Anmeldekosten:** $28,750\n**Art:** Muscle\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Declasse Zwillingsstreifen-Vigero"
+  },
+  "1111070": {
+   "desc": "**Ort:** Neben dem Hangar des Henry J Edwards Airport in Bobcat Key geparkt, direkt an der Loggerhead Road\n**Sammlung:** Hot Rods #01\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flugzeug\n**Baujahr:** 1990er, restauriert\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Lapwing Lodernde Mallard"
+  },
+  "1111071": {
+   "desc": "**Ort:** Im Sand des südöstlichsten Strands von Belpoint, nahe einem Sonnenbadebereich.\n**Sammlung:** Leonida Man #14\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,700\n**Anmeldekosten:** $7,250\n**Art:** Pick-up\n**Baujahr:** 1980er, restauriert\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Declasse Flamingo-Bobcat"
+  },
+  "1111072": {
+   "desc": "**Ort:** In der verschlossenen Garage eines großen Hauses.\n**Sammlung:** Stockcar #06\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $19,900\n**Anmeldekosten:** $59,900\n**Art:** Supersport\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Progen Gischt-Emerus"
+  },
+  "1111073": {
+   "desc": "**Ort:** In der Einfahrt eines bunten Hauses am Ende einer Straße an der Vela Rota Drive.\n**Sammlung:** Mobile Kunst #12\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $17,150\n**Anmeldekosten:** $43,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Bespritzter Vitello"
+  },
+  "1111074": {
+   "desc": "**Ort:** In der Einfahrt eines großen Hauses.\n**Sammlung:** Girly Pop #05\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $15,100\n**Anmeldekosten:** $31,650\n**Art:** Coupé\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Buckingham GILF-Windsor"
+  },
+  "1111075": {
+   "desc": "**Ort:** In der unverschlossenen freistehenden Garage eines Hauses an der Coconut Cove Court.\n**Sammlung:** Ultra-Luxe #07\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $15,650\n**Anmeldekosten:** $34,900\n**Art:** SUV\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1111076": {
+   "desc": "**Ort:** In der verschlossenen Garage eines großen Hauses an der Coconut Cove Court. Ist die Tür blockiert, brichst du sie auf, indem du auf das Schloss schießt.\n**Sammlung:** Aufgebrezelt #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $15,500\n**Anmeldekosten:** $34,250\n**Art:** Sport\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning"
+  },
+  "1111077": {
+   "desc": "**Ort:** Am Straßenrand geparkt, genau dort, wo die Beacon Circle in die East Buckley Drive übergeht.\n**Sammlung:** Retro #17\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $4,200\n**Anmeldekosten:** $15,500\n**Art:** Limousine\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Lowrider",
+   "title": "Sirius Frühlings-Sungrazer"
+  },
+  "1111078": {
+   "desc": "**Ort:** Auf dem Parkplatz des Hotels Still Waters an der Vela Rota Drive.\n**Sammlung:** Girly Pop #09\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,150\n**Anmeldekosten:** $4,250\n**Art:** Coupé\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Maibatsu Partygirl-Penumbra"
+  },
+  "1111079": {
+   "desc": "**Ort:** Am Rand des Stadionfelds geparkt.\n**Sammlung:** Clout Chaser #05\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,000\n**Anmeldekosten:** $18,500\n**Art:** Pick-up\n**Baujahr:** 2010er, modern\n**Sitze:** 6\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Vapid Jackals-Caracara"
+  },
+  "1111080": {
+   "desc": "**Ort:** In der Garage hinten in einer Lagerhalle.\n**Sammlung:** Retro #12\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Anmeldekosten:** $6,150\n**Art:** Chopper\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Gut\n**Spezialist:** Chopper",
+   "title": "Western Pfauen-Sovereign"
+  },
+  "1111081": {
+   "desc": "**Ort:** Am Eingang einer Raststätte direkt abseits der US-82 geparkt, in der sich Gator Shack und Richardson Hunting Supplies befinden.\n**Sammlung:** Sumpf-Style #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,000\n**Anmeldekosten:** $7,400\n**Art:** Pick-up\n**Baujahr:** 1990er, klassisch\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
+   "title": "Bravado Gator-Shack-Bison"
+  },
+  "1111082": {
+   "desc": "**Ort:** Im Vorgarten eines Hauses mit einer amerikanischen Flagge.\n**Sammlung:** Ripped & Shredded #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,800\n**Anmeldekosten:** $6,500\n**Art:** Muscle\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Vapid Zitrus-Ganado"
+  },
+  "1111083": {
+   "desc": "**Ort:** In der Tiefgarage im Decor District\n**Sammlung:** Throwback #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,150\n**Anmeldekosten:** $2,400\n**Art:** Transporter\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Declasse Bugstars-Burrito"
+  },
+  "1111084": {
+   "desc": "**Ort:** In der Garage einer Luxusvilla auf der Insel Leaf Links\n**Sammlung:** Aufgebrezelt #15\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,650\n**Anmeldekosten:** $20,750\n**Art:** SUV\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Benefactor Rote-Königin-Dubsta"
+  },
+  "1111085": {
+   "desc": "**Ort:** In einer Garage der Megavilla auf der Insel Leaf Links. Die Garage ist durch Musikausrüstung blockiert, die du mit einem Fahrzeug wegrammen musst, um hineinzukommen\n**Sammlung:** Ultra-Luxe #07\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $7,350\n**Anmeldekosten:** $34,900\n**Art:** SUV\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1111086": {
+   "desc": "**Ort:** Auf dem hinteren Parkplatz in der Nähe der Luxusapartments in Washington Beach geparkt\n**Sammlung:** Aufgebrezelt #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $7,050\n**Anmeldekosten:** $27,600\n**Art:** SUV\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Gallivanter Hochkarätiger Baller ST-D"
+  },
+  "1111087": {
+   "desc": "**Ort:** Im Valet-Parkbereich im 1. Stock der Crimson Palms Condominiums in Washington Beach geparkt\n**Sammlung:** Aufgebrezelt #09\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $16,300\n**Anmeldekosten:** $38,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Goldrausch-Tempesta"
+  },
+  "1111240": {
+   "desc": "**Ort:** Auf dem Parkplatz hinter der [Washington Beach Fleeca Bank](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090131) unter der Brücke auf Oldby Island geparkt\n**Sammlung:** Hot Rods #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $3,400\n**Anmeldekosten:** $12,500\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "Western Sauerstoff-Zombie-Bobber"
+  },
+  "1111241": {
+   "desc": "**Ort:** Vor der Villa auf der Insel Vinewood Beach in Waning Sands geparkt\n**Sammlung:** Aufgebrezelt #14\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $15,050\n**Anmeldekosten:** $31,400\n**Art:** Coupé\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Ascot Bienenköniginnen-Paragon"
+  },
+  "1111242": {
+   "desc": "**Ort:** In der freistehenden Garage der bunten Villa auf der Insel Vinewood Beach in Waning Sands geparkt\n**Sammlung:** Girly Pop #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $5,900\n**Anmeldekosten:** $21,750\n**Art:** Muscle\n**Baujahr:** 1950er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Spezialist",
+   "title": "Albany Zuckerwatte-Devanity"
+  },
+  "1111243": {
+   "desc": "**Ort:** In der Garage der Villa mit dem großen Tennisplatz davor auf der Insel Vinewood Beach in Waning Sands geparkt\n**Sammlung:** Aufgebrezelt #10\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $15,100\n**Anmeldekosten:** $31,650\n**Art:** Coupé\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Buckingham Goldskarabäus-Windsor"
+  },
+  "1111244": {
+   "desc": "**Ort:** Vor einer Eigentumswohnung in Dwindle Wood auf der Insel Vinewood Beach in Waning Sands geparkt\n**Sammlung:** Leonida Man #18\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Lowrider-Caddy"
+  },
+  "1111245": {
+   "desc": "**Ort:** Vor einer Eigentumswohnung in Dwindle Wood auf der Insel Vinewood Beach in Waning Sands geparkt\n**Sammlung:** Leonida Man #09\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Roller\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Maibatsu Donk-Boomazoom"
+  },
+  "1111246": {
+   "desc": "**Ort:** Draußen vor den Eigentumswohnungen in Dwindle Wood auf der Insel Vinewood Beach in Waning Sands geparkt oder gefahren\n**Sammlung:** Leonida Man #17\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Roller\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Maibatsu Lowrider-Boomazoom"
+  },
+  "1111247": {
+   "desc": "**Ort:** Auf dem Gras in Dwindle Wood auf der Insel Vinewood Beach in Waning Sands geparkt\n**Sammlung:** Leonida Man #10\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Donk-Caddy"
+  },
+  "1111248": {
+   "desc": "**Ort:** Vor den Häusern in der Siedlung Lake Bonner Estates in Waning Sands geparkt\n**Sammlung:** Girly Pop #10\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Rosé-Champagner-Caddy"
+  },
+  "1111249": {
+   "desc": "**Ort:** In der privaten Bootshalle von Forbes Marine in Waning Sands\n**Sammlung:** Aufgebrezelt #01\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Motorboot\n**Baujahr:** 2020er\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Calder Ambra-Torlan"
+  },
+  "1111250": {
+   "desc": "**Ort:** In der Garage eines verschlossenen Hauses gegenüber dem Cellerica-Campus in Belville geparkt\n**Sammlung:** Aufgebrezelt #13\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $2,700\n**Anmeldekosten:** $10,000\n**Art:** SUV\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Gallivanter Abendlicht-Baller"
+  },
+  "1111251": {
+   "desc": "**Ort:** In der Garage des verschlossenen Hauses an der Harmony Dr, neben dem Markt The Grain of Truth in Belville\n**Sammlung:** Girly Pop #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,600\n**Anmeldekosten:** $6,000\n**Art:** Coupé\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Gut\n**Spezialist:** Tuning",
+   "title": "Übermacht Glitzerbomben-APOC"
+  },
+  "1111252": {
+   "desc": "**Ort:** Vor dem Haus am Ende der Landebahn in der privaten Siedlung Cellerica Chateau in Leonard County, knapp nördlich von Belville geparkt\n**Sammlung:** Ultra-Luxe #05\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Fortgeschritten\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Jet\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Buckingham Cellerica-Shamal"
+  },
+  "1111253": {
+   "desc": "**Ort:** In der Garage des Hauses in der Sackgasse in der Siedlung The Residencies At The Sabal Palms in Waning Sands geparkt. Schieb oder tritt den Bierwagen beiseite, der die Tür an der Seite der Garage versperrt\n**Sammlung:** Hot Rods #07\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $2,775\n**Anmeldekosten:** $10,650\n**Art:** Muscle\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Classique Ungezügelter Stallion"
+  },
+  "1111254": {
+   "desc": "**Ort:** An der [Ladestation](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1096729) am Südeingang des [Mount Hailes Country Club](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089562) in Waning Sands geparkt\n**Sammlung:** Aufgebrezelt #07\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Glamour-Caddy"
+  },
+  "1111255": {
+   "desc": "**Ort:** Vor dem verfallenen Gebäude an der Seite der Motocross-Strecke in Waning Sands geparkt\n**Sammlung:** Clout Chaser #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $500\n**Anmeldekosten:** $3,950\n**Art:** Dirtbike\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Dirtbikes",
+   "title": "Maibatsu Jackals-Sanchez"
+  },
+  "1111256": {
+   "desc": "**Ort:** Im Gras am Wegrand knapp nördlich des Hauptgebäudes des [Mount Hailes Country Club](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089562) in Waning Sand geparkt\n**Sammlung:** Leonida Man #25\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Punk-Putter-Caddy"
+  },
+  "1111257": {
+   "desc": "**Ort:** In der freistehenden Garage an der Ostseite der Driving Range im [Mount Hailes Country Club](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1089562) in Waning Sands geparkt. Schieb mit einem Caddy in der Nähe die Gegenstände vor der Tür weg, um hineinzukommen\n**Sammlung:** Leonida Man #07\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Feier-Caddy"
+  },
+  "1111258": {
+   "desc": "**Ort:** In der Einfahrt der Ranch abseits der US-628 in North Leonard County geparkt\n**Sammlung:** Hot Rods #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $1,900\n**Anmeldekosten:** $14,750\n**Art:** Muscle\n**Baujahr:** 1950er, restauriert\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Hot Rods",
+   "title": "Declasse Broken-Oak-Bobcat"
+  },
+  "1111259": {
+   "desc": "**Ort:** Schwimmend im Süden des Lake Leonida, nordwestlich von Ambrosia\n**Sammlung:** Patriotisch #05\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Motorboot\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Rugger Henshaw-Rhode"
+  },
+  "1111260": {
+   "desc": "**Ort:** Neben den Häusern am Strand geparkt.\n**Sammlung:** Mobile Kunst #05\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,900\n**Anmeldekosten:** $10,650\n**Art:** Transporter\n**Baujahr:** 1970er, klassisch\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Bravado LSD-Youga"
+  },
+  "1111261": {
+   "desc": "**Ort:** Vor einem Haus am Strand geparkt.\n**Sammlung:** DriveShaft-Stars #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Anmeldekosten:** $6,150\n**Art:** Chopper\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "Western DriveShaft-Sovereign"
+  },
+  "1111262": {
+   "desc": "**Ort:** In einer kleinen freistehenden Garage.\n**Sammlung:** Stockcar #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,700\n**Anmeldekosten:** $9,900\n**Art:** Muscle\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Muscle",
+   "title": "Declasse Kämpfer-Picador"
+  },
+  "1111263": {
+   "desc": "**Ort:** Im Wasser direkt am Startpunkt von Top-Fun-Drohnen - Buckskin Swamp geparkt.\n**Sammlung:** Sumpf-Style #02\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Hubschrauber\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Nagasaki Sumpflibellen-Sea-Sparrow"
+  },
+  "1111264": {
+   "desc": "**Ort:** In der Nähe eines Aussichtsturms im Norden von Buckskin Swamp geparkt\n**Sammlung:** Sumpf-Style #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flussboot\n**Baujahr:** 2010er, aktuell\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Airgator Kowaachobee-Airboat"
+  },
+  "1111265": {
+   "desc": "**Ort:** An einer unauffälligen Stelle in Buckskin Swamp vertäut.\n**Sammlung:** Sumpf-Style #10\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flussboot\n**Baujahr:** 2010er, aktuell\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Schrott\n**Spezialist:** Keine",
+   "title": "Airgator Irrlicht-Airboat"
+  },
+  "1111266": {
+   "desc": "**Ort:** Neben einer freistehenden Garage und einigen Gabelstaplern in einem Baugebiet.\n**Sammlung:** Sumpf-Style #09\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Maibatsu Swampy-Sal's-Caddy"
+  },
+  "1111267": {
+   "desc": "**Ort:** Im Sumpf knapp nördlich von The Chomp Stop geparkt.\n**Sammlung:** Sumpf-Style #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flussboot\n**Baujahr:** 2010er, aktuell\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Schrott\n**Spezialist:** Keine",
+   "title": "Airgator Großwild-Airboat"
+  },
+  "1111268": {
+   "desc": "**Ort:** Neben einer Hütte am Straßenrand geparkt.\n**Sammlung:** Sumpf-Style #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Camo-Caddy"
+  },
+  "1111269": {
+   "desc": "**Ort:** In einer Garage hinter dem Xero Food Mart - South Kelly County\n**Sammlung:** Rennmotorräder #07\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $700\n**Anmeldekosten:** $2,700\n**Art:** Dirtbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Dirtbikes",
+   "title": "Maibatsu Pazifik-Manchez"
+  },
+  "1111270": {
+   "desc": "**Ort:** Auf der Ladefläche eines Lastwagens am Straßenrand.\n**Sammlung:** Stockcar #07\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $16,475\n**Anmeldekosten:** $40,650\n**Art:** Supersport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Grotti Status-RSX"
+  },
+  "1111271": {
+   "desc": "**Ort:** Neben einem abgelegenen Wohnhaus am Ende der Landebahn.\n**Sammlung:** Rennmotorräder #08\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,050\n**Anmeldekosten:** $3,950\n**Art:** Dirtbike\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Gut\n**Spezialist:** Dirtbikes",
+   "title": "Maibatsu Pharao-Sanchez"
+  },
+  "1111272": {
+   "desc": "**Ort:** Neben einem abgelegenen Haus am Strand geparkt.\n**Sammlung:** Patriotisch #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,300\n**Anmeldekosten:** $4,750\n**Art:** Offroad\n**Baujahr:** 1970er, restauriert\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "BF Bierbuggy-Bandito"
+  },
+  "1111273": {
+   "desc": "**Ort:** In einem Hangar nahe dem Ende der Landebahn.\n**Sammlung:** Retro #15\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flugzeug\n**Baujahr:** 1990er, restauriert\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Lapwing Silberkugel-Mallard"
+  },
+  "1111274": {
+   "desc": "**Ort:** In einer verschlossenen Garage. Der Code für die Garage lautet: ||360782||, zu sehen auf ||dem Titelbild der Zeitschrift Manly Gaze in der Nähe.||\n**Sammlung:** Retro #01\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $4,000\n**Anmeldekosten:** $14,750\n**Art:** Muscle\n**Baujahr:** 1950er, restauriert\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Hot Rods",
+   "title": "Declasse Apfelmus-Bobcat"
+  },
+  "1111275": {
+   "desc": "**Ort:** Neben einigen Picknickbänken nahe einer öffentlichen Toilette geparkt.\n**Sammlung:** Sumpf-Style #08\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Roller\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Maibatsu Sondereinsatz-Boomazoom"
+  },
+  "1111276": {
+   "desc": "**Ort:** Vor einem Hangar an der Landebahn geparkt.\n**Sammlung:** Retro #09\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flugzeug\n**Baujahr:** 1930er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Bottcher Meteor-Duster"
+  },
+  "1111277": {
+   "desc": "**Ort:** Neben den Garagen an der Rennstrecke geparkt.\n**Sammlung:** Stockcar #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $1,850\n**Anmeldekosten:** $6,750\n**Art:** Coupé\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Maibatsu Blauer-Drache-Penumbra"
+  },
+  "1111278": {
+   "desc": "**Ort:** Neben den Garagen an der Rennstrecke geparkt.\n**Sammlung:** Stockcar #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $3,050\n**Anmeldekosten:** $11,250\n**Art:** Muscle\n**Baujahr:** 2000er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Vapid Murica-Dominator"
+  },
+  "1111279": {
+   "desc": "**Ort:** Zwischen anderen Fahrzeugen, an denen Mechaniker arbeiten, in einer Werkstatt nahe der Lakewood Way.\n**Sammlung:** Demolition-Derby #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $275\n**Anmeldekosten:** Keine\n**Art:** Limousine\n**Baujahr:** 1990er, klassisch\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Schrott\n**Spezialist:** Keine",
+   "title": "Willard Knastflucht-Grouse"
+  },
+  "1111280": {
+   "desc": "**Ort:** In der Einfahrt vor einem Haus mit Blick auf das Reservoir an der Lakewood Way.\n**Sammlung:** Chopper #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,900\n**Anmeldekosten:** $2,100\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "LCC Final-Chapter-Avarus"
+  },
+  "1111281": {
+   "desc": "**Ort:** An der Ecke eines Gebäudes am Wasser geparkt, direkt unter einem Banner „Vote Erin Henshaw“.\n**Sammlung:** Patriotisch #06\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Roller\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Maibatsu Unabhängigkeits-Boomazoom"
+  },
+  "1111282": {
+   "desc": "**Ort:** Direkt neben dem Markt abseits der SR-27 geparkt.\n**Sammlung:** Patriotisch #09\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Sweet-Land-Caddy"
+  },
+  "1111283": {
+   "desc": "**Ort:** Auf dem Industriegelände von Allied Crystal Co. geparkt.\n**Sammlung:** Patriotisch #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Truck\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "JoBuilt 1776-Phantom"
+  },
+  "1111284": {
+   "desc": "**Ort:** In der Ecke vor einer Handautowäsche an der Ash Lane geparkt.\n**Sammlung:** Patriotisch #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,100\n**Anmeldekosten:** $4,000\n**Art:** SUV\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Bravado Fahneneid-Dorado"
+  },
+  "1111285": {
+   "desc": "**Ort:** Neben einem Wohnwagen geparkt.\n**Sammlung:** Demolition-Derby #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,600\n**Anmeldekosten:** Keine\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Karin Trash-Rebel"
+  },
+  "1111286": {
+   "desc": "**Ort:** Im Gras hinter dem Haus in Millport geparkt\n**Sammlung:** DriveShaft-Stars #06\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,775\n**Anmeldekosten:** $10,650\n**Art:** Transporter\n**Baujahr:** 1970er, klassisch\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Bravado DriveShaft-Youga"
+  },
+  "1111287": {
+   "desc": "**Ort:** In der freistehenden verschlossenen Garage in der Nähe des [Schrottplatz-T-Rex](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091667) im Nordosten von South West Lummox County geparkt\n**Sammlung:** Demolition-Derby #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,275\n**Anmeldekosten:** Keine\n**Art:** Muscle\n**Baujahr:** 1960er, antik\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Classique Apokalypse-Stallion"
+  },
+  "1111288": {
+   "desc": "**Ort:** In der großen roten Scheune knapp nordwestlich von [Killtelligence Provisions](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090291) im Nordosten von South West Lummox County geparkt\n**Sammlung:** Dreckschleuder #05\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Offroad\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Gut\n**Spezialist:** Keine",
+   "title": "Vapid Giftiger Marshall"
+  },
+  "1111289": {
+   "desc": "**Ort:** Im Scoop-Frachtcontainer auf dem gesperrten Frachthof. Schieb mit einem Fahrzeug die Trümmer vor dem Container weg, um hineinzukommen\n**Sammlung:** Ripped & Shredded #04\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $16,650\n**Anmeldekosten:** $7,100\n**Art:** Muscle\n**Baujahr:** 1960er, antik\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Muscle",
+   "title": "Bravado Goldbarren-Gauntlet"
+  },
+  "1111290": {
+   "desc": "**Ort:** Vor [Jacob's Tavern](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091420) an der Jackson Lane in Millport geparkt\n**Sammlung:** Chopper #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,900\n**Anmeldekosten:** $7,000\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "LCC Höllenbrut-Avarus"
+  },
+  "1111291": {
+   "desc": "**Ort:** Am Rand der Klippe hinter dem Rangerposten im Südwesten des Mount Kalaga National Park geparkt\n**Sammlung:** Mobile Kunst #09\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,800\n**Anmeldekosten:** $1,600\n**Art:** Transporter\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Bravado Interdimensionaler Youga"
+  },
+  "1111292": {
+   "desc": "**Ort:** Im Scoop-Frachtcontainer auf der Baustelle im Nordwesten des Mount Kalaga National Park\n**Sammlung:** All-Terrain #06\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $650\n**Anmeldekosten:** $2,400\n**Art:** Dirtbike\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Mittel\n**Spezialist:** Dirtbikes",
+   "title": "Dinka Flipside-Enduro"
+  },
+  "1111293": {
+   "desc": "**Ort:** Vor dem roten Haus direkt an der Forest Mill Rd in South West Lummox County geparkt\n**Sammlung:** All-Terrain #05\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $3,400\n**Anmeldekosten:** $12,500\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "Western Schlammraketen-Zombie-Bobber"
+  },
+  "1111294": {
+   "desc": "**Ort:** Auf dem Behindertenparkplatz neben dem Grayson Motel abseits der Rockledge Rd im Süden von Moreau geparkt\n**Sammlung:** All-Terrain #15\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Maibatsu Taktischer Caddy"
+  },
+  "1111295": {
+   "desc": "**Ort:** In einer Kurve am nördlichsten Teil der Rockledge Rd, knapp nördlich der MacAlister-Goldmine in Moreau geparkt\n**Sammlung:** Leonida Man #24\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Transporter\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Schlecht\n**Spezialist:** Keine",
+   "title": "Willard Moocher der Predigerin"
+  },
+  "1111296": {
+   "desc": "**Ort:** In der verfallenen Holzgarage knapp unterhalb des Hügels mit dem Kirchenfriedhof in Bonanza\n**Sammlung:** Dreckschleuder #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,300\n**Anmeldekosten:** $4,650\n**Art:** Quadbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Dirtbikes",
+   "title": "Nagasaki Tormentor-Street-Blazer"
+  },
+  "1111297": {
+   "desc": "**Ort:** An der Zapfsäule des [Buck Creek Country Store](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090690) in Moreau geparkt\n**Sammlung:** Demolition-Derby #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $200\n**Anmeldekosten:** Keine\n**Art:** Limousine\n**Baujahr:** 1990er, klassisch\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Schlecht\n**Spezialist:** Donks"
+  },
+  "1111298": {
+   "desc": "**Ort:** Auf dem Hügel neben der Treppe des nördlichsten Hauses in Grayson geparkt\n**Sammlung:** Dreckschleuder #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $500\n**Anmeldekosten:** $3,950\n**Art:** Dirtbike\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Dirtbikes",
+   "title": "Maibatsu Sonnenuntergangs-Sanchez"
+  },
+  "1111299": {
+   "desc": "**Ort:** Im überdachten Carport hinter dem Haus abseits der SR-45 in Grayson geparkt\n**Sammlung:** DriveShaft-Stars #07\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $5,950\n**Anmeldekosten:** $23,750\n**Art:** Muscle\n**Baujahr:** 1960er, antik\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Bravado DriveShaft-Gauntlet"
+  },
+  "1111300": {
+   "desc": "**Ort:** Hinter dem Haus südlich der SR-45 und direkt westlich vom [Grayson Train Station](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1096671) in Grayson geparkt\n**Sammlung:** Demolition-Derby #04\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $575\n**Anmeldekosten:** Keine\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Declasse Grabwächter-Walton"
+  },
+  "1111301": {
+   "desc": "**Ort:** Hinter dem Haus an dem Feldweg, der zwischen der SR-45 in Grayson verläuft\n**Sammlung:** Chopper #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $3,400\n**Anmeldekosten:** $12,500\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
+   "title": "Western Smaragd-Zombie-Bobber"
+  },
+  "1115582": {
+   "desc": "**Ort:** Aus einer Garage in der Nähe von Moses abgeholt, einige Zeit nachdem du alle seine gewünschten Fahrzeuge gefunden und eine Nachricht erhalten hast.\n**Sammlung:** Street-Racer #10\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $3,800\n**Anmeldekosten:** $1,600\n**Art:** Sport\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Tuning"
+  },
+  "1115583": {
+   "desc": "**Ort:** In einem Lagergebäude.\n**Sammlung:** Mobile Kunst #16\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,700\n**Anmeldekosten:** $9,900\n**Art:** Muscle\n**Baujahr:** 1970er, antik\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Muscle",
+   "title": "Declasse Trippender Picador"
+  },
+  "1115584": {
+   "desc": "**Ort:** Gerade bei der Landung auf der Landebahn oder in deren Nähe geparkt, die du im Rahmen von Kyle McKittricks Missionen besuchst.\n**Sammlung:** Retro #07\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Flugzeug\n**Baujahr:** 1990er, klassisch\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Schrott\n**Spezialist:** Keine",
+   "title": "Lapwing Kyles Mallard"
+  },
+  "1115585": {
+   "desc": "**Ort:** In einer Scheune an der Sycamore Avenue geparkt.\n**Sammlung:** Ripped & Shredded #11\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $5,450\n**Anmeldekosten:** $23,750\n**Art:** Muscle\n**Baujahr:** 1960er, antik\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Schrott\n**Spezialist:** Muscle",
+   "title": "Bravado Untoter Gauntlet"
+  },
+  "1115586": {
+   "desc": "**Ort:** Auf einem Parkplatz abseits der Dogwood Street.\n**Sammlung:** Patriotisch #07\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $2,350\n**Anmeldekosten:** $18,500\n**Art:** Pick-up\n**Baujahr:** 2010er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Vapid Old-Glory-Caracara"
+  },
+  "1115587": {
+   "desc": "**Ort:** In einer freistehenden Garage an der Straße östlich von Rodgers Ranch & Shooting Range\n**Sammlung:** Demolition-Derby #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,850\n**Anmeldekosten:** Keine\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Karin Grinsekatzen-Rebel"
+  },
+  "1115588": {
+   "desc": "**Ort:** Im Vorgarten eines Hauses am nördlichen Ende der Gellhorn Avenue.\n**Sammlung:** Leonida Man #01\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $750\n**Anmeldekosten:** $5,750\n**Art:** Pick-up\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Declasse Biereier-Yosemite"
+  },
+  "1115589": {
+   "desc": "**Ort:** In der verschlossenen Garage eines Hauses am nördlichen Ende der Gellhorn Avenue.\n**Sammlung:** Dreckschleuder #01\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $2,200\n**Anmeldekosten:** $8,150\n**Art:** Offroad\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Offroad",
+   "title": "Mer-Can Love-Buggy-Outlaw"
+  },
+  "1115590": {
+   "desc": "**Ort:** In einer freistehenden Garage in der Ecke eines Feldes.\n**Sammlung:** Dreckschleuder #02\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $675\n**Anmeldekosten:** $4,750\n**Art:** Pick-up\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Declasse Mud-Crasher-Rancher"
+  },
+  "1115591": {
+   "desc": "**Ort:** Vor einem blauen Haus an der Gelhorn Avenue geparkt.\n**Sammlung:** DriveShaft-Stars #02\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Offroad\n**Baujahr:** 2020er, aktuell\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Vapid DriveShaft-Marshall"
+  },
+  "1115592": {
+   "desc": "**Ort:** Am nordöstlichen Ende der Brooks Boatworks Docks, die von Kolt & Associates kontrolliert werden, vertäut.\n**Sammlung:** Patriotisch #10\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Motorboot\n**Baujahr:** 2000er, modern\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Schrott\n**Spezialist:** Keine"
+  },
+  "1115593": {
+   "desc": "**Ort:** In einer verschlossenen Garage, die du hinter den Läden erreichst.\n**Sammlung:** Pedal-Power #03\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Fahrrad\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Del Perro Gletscher-Erode"
+  },
+  "1115594": {
+   "desc": "**Ort:** Vor Sarena's Bargain Store geparkt\n**Sammlung:** Leonida Man #23\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Nutzfahrzeug\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Keine",
+   "title": "Maibatsu Partytime-Caddy"
+  },
+  "1115595": {
+   "desc": "**Ort:** An einen Mast gelehnt vor Sarena's Bargain Store\n**Sammlung:** Pedal-Power #01\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Fahrrad\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Stauraum:** Keine\n**Zustand:** Mittel\n**Spezialist:** Keine",
+   "title": "Del Perro Straßenapotheker-Scorcher"
+  },
+  "1115596": {
+   "desc": "**Ort:** Vor dem Schönheitsfachgeschäft She's All That an der Chickweed Street geparkt.\n**Sammlung:** Girly Pop #15\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $750\n**Anmeldekosten:** $2,750\n**Art:** Coupé\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Dinka She's-All-That-Blista"
+  },
+  "1115597": {
+   "desc": "**Ort:** Hinter den Läden an der Orchard Avenue geparkt.\n**Sammlung:** Leonida Man #30\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** Keine\n**Anmeldekosten:** Keine\n**Art:** Roller\n**Baujahr:** 2000er, modern\n**Sitze:** 1\n**Stauraum:** 4\n**Zustand:** Schrott\n**Spezialist:** Keine",
+   "title": "Maibatsu Vergangenheits-Boomazoom"
+  },
+  "1115598": {
+   "desc": "**Ort:** In einer Garage an der Rennstrecke.\n**Sammlung:** Street-Racer #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $3,725\n**Anmeldekosten:** $14,250\n**Art:** Coupé\n**Baujahr:** 1990er, klassisch\n**Sitze:** 1\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Tuning",
+   "title": "Annis Drifter-Elegy"
+  },
+  "1115599": {
+   "desc": "**Ort:** In einer Garage an der Rennstrecke.\n**Sammlung:** Stockcar #05\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $2,925\n**Anmeldekosten:** $11,250\n**Art:** Muscle\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Muscle",
+   "title": "Vapid Zwielicht-Dominator"
+  },
+  "1115600": {
+   "desc": "**Ort:** Im gelben Scoop-Frachtcontainer auf dem gesperrten Frachthof im Südwesten von Draper Island. Schieb den roten Frachtcontainer mit dem großen Gabelstapler in der Nähe aus dem Weg, um hineinzukommen. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** Throwback #02\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $$5,850\n**Anmeldekosten:** $$21,650\n**Art:** Muscle\n**Baujahr:** 1950er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Hot Rods",
+   "title": "Albany Kubanischer Hermes"
+  },
+  "1115601": {
+   "desc": "**Ort:** Im gelben Scoop-Frachtcontainer, der hoch auf den blauen Frachtcontainern nahe den Bahngleisen im Zentrum von Draper Island gestapelt ist. Stell einen großen Lkw passend hin und klettere darauf, um zum Container zu gelangen. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** Retro #10\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Anmeldekosten:** $6,150\n**Art:** Chopper\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Mittel\n**Spezialist:** Chopper",
+   "title": "Western Obsidian-Sovereign"
+  },
+  "1115602": {
+   "desc": "**Ort:** Im gelben Scoop-Frachtcontainer hinter dem Haus in der Sackgasse abseits der Cavalry St in Port Gellhorn. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** Leonida Man #19\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $925\n**Anmeldekosten:** $4,750\n**Art:** Coupé\n**Baujahr:** 1980er, klassisch\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Tuning",
+   "title": "Monster-Futo"
+  },
+  "1115603": {
+   "desc": "**Ort:** Im gelben Scoop-Frachtcontainer in der ummauerten Einfriedung neben dem Gebäude im nördlichen Teil des [Gellhorn Raceway](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091721) knapp südlich von Port Gellhorn. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** Stockcar #3\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Standard\n**Verkaufswert:** $1,850\n**Anmeldekosten:** $6,750\n**Art:** Coupé\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Maibatsu Blauer-Drache-Penumbra"
+  },
+  "1115604": {
+   "desc": "**Ort:** Im gelben Scoop-Frachtcontainer auf der Baustelle knapp nördlich des Starlet Motel in Kelly County, östlich von Port Gellhorn, geparkt. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** All-Terrain #3\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,300\n**Anmeldekosten:** $4,650\n**Art:** Quadbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Schlecht\n**Spezialist:** Dirtbikes",
+   "title": "Nagasaki Chrom-Street-Blazer"
+  },
+  "1115605": {
+   "desc": "**Ort:** Im gelben Scoop-Frachtcontainer neben dem heruntergekommenen Backsteingebäude abseits der Seabell Ave in North Mariana County. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** Rennmotorräder #9\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $500\n**Anmeldekosten:** $3,950\n**Art:** Dirtbike\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Dirtbikes",
+   "title": "Maibatsu Königs-Sanchez"
+  },
+  "1115606": {
+   "desc": "**Ort:** Im gelben Scoop-Frachtcontainer auf dem gesperrten Baugelände vor dem Strand abseits der South Cunningham Dr in Capri geparkt. Räum mit einem Fahrzeug die Gegenstände vor dem Container weg, damit du hineinkommst. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** Street-Racer #12\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $10,000\n**Anmeldekosten:** $4,250\n**Art:** Coupé\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
+   "title": "Annis Pixel-Elegy"
   }
  }
 }
