@@ -1,0 +1,798 @@
+{
+ "categories": {
+  "ATM": "Geldautomat",
+  "Ammu-Nation": "Ammu-Nation",
+  "Club": "Club",
+  "Gym": "Fitnessstudio"
+ },
+ "groups": {
+  "Points of Interest": "Interessante Orte"
+ },
+ "language": "de",
+ "markers": {
+  "1089595": {
+   "desc": "**Mitgliedschaft:** $750\n**Ausstattung:**\n- Essen\n- Umkleide"
+  },
+  "1089596": {
+   "desc": "**Mitgliedschaft:** $450",
+   "title": "Vice Seven Condominiums, Gym"
+  },
+  "1089597": {
+   "desc": "**Mitgliedschaft:** $250\n**Ausstattung:**\n- Essen\n- Billardtisch"
+  },
+  "1089598": {
+   "desc": "**Mitgliedschaft:** $600\n**Ausstattung:**\n- Umkleide"
+  },
+  "1089599": {
+   "desc": "**Mitgliedschaft:** $600\n**Ausstattung:**\n- Umkleide"
+  },
+  "1089601": {
+   "desc": "**Ausstattung:**\n- Essen\n- Umkleide"
+  },
+  "1089602": {
+   "title": "Y Hotel, Fitnessclub"
+  },
+  "1089603": {
+   "desc": "**Mitgliedschaft:** $950",
+   "title": "Aichi Condominiums, Outdoor-Gym"
+  },
+  "1089604": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Bar"
+  },
+  "1089605": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Bar"
+  },
+  "1089606": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Bar"
+  },
+  "1089607": {
+   "desc": "**Ausstattung:**\n- Bar\n- Umkleide\n- Billardtisch\n- Spielautomat\n- Geldautomat"
+  },
+  "1089608": {
+   "desc": "**Ausstattung:**\n- Bar\n- Billardtisch\n- Geldautomat"
+  },
+  "1089807": {
+   "title": "Geldautomat"
+  },
+  "1089808": {
+   "title": "Geldautomat"
+  },
+  "1089809": {
+   "title": "Geldautomat"
+  },
+  "1089810": {
+   "title": "Geldautomat"
+  },
+  "1089811": {
+   "title": "Geldautomat"
+  },
+  "1089812": {
+   "title": "Geldautomat"
+  },
+  "1089813": {
+   "title": "Geldautomat"
+  },
+  "1089814": {
+   "title": "Geldautomat"
+  },
+  "1089815": {
+   "title": "Geldautomat"
+  },
+  "1089816": {
+   "title": "Geldautomat"
+  },
+  "1089817": {
+   "title": "Geldautomat"
+  },
+  "1089818": {
+   "title": "Geldautomat"
+  },
+  "1089819": {
+   "title": "Geldautomat"
+  },
+  "1089820": {
+   "title": "Geldautomat"
+  },
+  "1089821": {
+   "title": "Geldautomat"
+  },
+  "1089822": {
+   "title": "Geldautomat"
+  },
+  "1089823": {
+   "title": "Geldautomat"
+  },
+  "1089824": {
+   "title": "Geldautomat"
+  },
+  "1089825": {
+   "title": "Geldautomat"
+  },
+  "1089826": {
+   "title": "Geldautomat"
+  },
+  "1089827": {
+   "title": "Geldautomat"
+  },
+  "1089828": {
+   "title": "Geldautomat"
+  },
+  "1089829": {
+   "title": "Geldautomat"
+  },
+  "1089830": {
+   "title": "Geldautomat"
+  },
+  "1089831": {
+   "title": "Geldautomat"
+  },
+  "1089832": {
+   "title": "Geldautomat"
+  },
+  "1089833": {
+   "title": "Geldautomat"
+  },
+  "1089834": {
+   "title": "Geldautomat"
+  },
+  "1089835": {
+   "title": "Geldautomat"
+  },
+  "1089836": {
+   "title": "Geldautomat"
+  },
+  "1089837": {
+   "title": "Geldautomat"
+  },
+  "1089838": {
+   "title": "Geldautomat"
+  },
+  "1089839": {
+   "title": "Geldautomat"
+  },
+  "1089840": {
+   "title": "Geldautomat"
+  },
+  "1089841": {
+   "title": "Geldautomat"
+  },
+  "1089842": {
+   "title": "Geldautomat"
+  },
+  "1089843": {
+   "title": "Geldautomat"
+  },
+  "1089844": {
+   "title": "Geldautomat"
+  },
+  "1089845": {
+   "title": "Geldautomat"
+  },
+  "1089846": {
+   "title": "Geldautomat"
+  },
+  "1089847": {
+   "title": "Geldautomat"
+  },
+  "1089848": {
+   "title": "Geldautomat"
+  },
+  "1089849": {
+   "title": "Geldautomat"
+  },
+  "1089850": {
+   "title": "Geldautomat"
+  },
+  "1089851": {
+   "title": "Geldautomat"
+  },
+  "1089852": {
+   "title": "Geldautomat"
+  },
+  "1089853": {
+   "title": "Geldautomat"
+  },
+  "1089854": {
+   "title": "Geldautomat"
+  },
+  "1089855": {
+   "title": "Geldautomat"
+  },
+  "1089856": {
+   "title": "Geldautomat"
+  },
+  "1089857": {
+   "title": "Geldautomat"
+  },
+  "1089858": {
+   "title": "Geldautomat"
+  },
+  "1089859": {
+   "title": "Geldautomat"
+  },
+  "1089860": {
+   "title": "Geldautomat"
+  },
+  "1089861": {
+   "title": "Geldautomat"
+  },
+  "1089862": {
+   "title": "Geldautomat"
+  },
+  "1089863": {
+   "title": "Geldautomat"
+  },
+  "1089864": {
+   "title": "Geldautomat"
+  },
+  "1089865": {
+   "title": "Geldautomat"
+  },
+  "1089866": {
+   "title": "Geldautomat"
+  },
+  "1089867": {
+   "title": "Geldautomat"
+  },
+  "1089868": {
+   "title": "Geldautomat"
+  },
+  "1089869": {
+   "title": "Geldautomat"
+  },
+  "1089870": {
+   "title": "Geldautomat"
+  },
+  "1089871": {
+   "title": "Geldautomat"
+  },
+  "1089872": {
+   "title": "Geldautomat"
+  },
+  "1089873": {
+   "title": "Geldautomat"
+  },
+  "1089874": {
+   "title": "Geldautomat"
+  },
+  "1089875": {
+   "title": "Geldautomat"
+  },
+  "1089876": {
+   "title": "Geldautomat"
+  },
+  "1089877": {
+   "title": "Geldautomat"
+  },
+  "1089878": {
+   "title": "Geldautomat"
+  },
+  "1089879": {
+   "title": "Geldautomat"
+  },
+  "1089880": {
+   "title": "Geldautomat"
+  },
+  "1089881": {
+   "title": "Geldautomat"
+  },
+  "1089882": {
+   "title": "Geldautomat"
+  },
+  "1089883": {
+   "title": "Geldautomat"
+  },
+  "1089884": {
+   "title": "Geldautomat"
+  },
+  "1089885": {
+   "title": "Geldautomat"
+  },
+  "1089886": {
+   "title": "Geldautomat"
+  },
+  "1089887": {
+   "title": "Geldautomat"
+  },
+  "1089888": {
+   "title": "Geldautomat"
+  },
+  "1089889": {
+   "title": "Geldautomat"
+  },
+  "1089890": {
+   "title": "Geldautomat"
+  },
+  "1089891": {
+   "title": "Geldautomat"
+  },
+  "1089892": {
+   "title": "Geldautomat"
+  },
+  "1089893": {
+   "title": "Geldautomat"
+  },
+  "1089894": {
+   "title": "Geldautomat"
+  },
+  "1089895": {
+   "title": "Geldautomat"
+  },
+  "1089896": {
+   "title": "Geldautomat"
+  },
+  "1089897": {
+   "title": "Geldautomat"
+  },
+  "1089898": {
+   "title": "Geldautomat"
+  },
+  "1089899": {
+   "title": "Geldautomat"
+  },
+  "1089900": {
+   "title": "Geldautomat"
+  },
+  "1089901": {
+   "title": "Geldautomat"
+  },
+  "1089902": {
+   "title": "Geldautomat"
+  },
+  "1089903": {
+   "title": "Geldautomat"
+  },
+  "1089904": {
+   "title": "Geldautomat"
+  },
+  "1089905": {
+   "title": "Geldautomat"
+  },
+  "1089906": {
+   "title": "Geldautomat"
+  },
+  "1089907": {
+   "title": "Geldautomat"
+  },
+  "1089908": {
+   "title": "Geldautomat"
+  },
+  "1089909": {
+   "title": "Geldautomat"
+  },
+  "1089910": {
+   "title": "Geldautomat"
+  },
+  "1089911": {
+   "title": "Geldautomat"
+  },
+  "1089912": {
+   "title": "Geldautomat"
+  },
+  "1089913": {
+   "title": "Geldautomat"
+  },
+  "1089914": {
+   "title": "Geldautomat"
+  },
+  "1089915": {
+   "title": "Geldautomat"
+  },
+  "1089916": {
+   "title": "Geldautomat"
+  },
+  "1089917": {
+   "title": "Geldautomat"
+  },
+  "1089918": {
+   "title": "Geldautomat"
+  },
+  "1089919": {
+   "title": "Geldautomat"
+  },
+  "1089920": {
+   "title": "Geldautomat"
+  },
+  "1089921": {
+   "title": "Geldautomat"
+  },
+  "1089922": {
+   "title": "Geldautomat"
+  },
+  "1089923": {
+   "title": "Geldautomat"
+  },
+  "1089924": {
+   "title": "Geldautomat"
+  },
+  "1089925": {
+   "title": "Geldautomat"
+  },
+  "1089926": {
+   "title": "Geldautomat"
+  },
+  "1089927": {
+   "title": "Geldautomat"
+  },
+  "1089928": {
+   "title": "Geldautomat"
+  },
+  "1089929": {
+   "title": "Geldautomat"
+  },
+  "1089930": {
+   "title": "Geldautomat"
+  },
+  "1089931": {
+   "title": "Geldautomat"
+  },
+  "1089932": {
+   "title": "Geldautomat"
+  },
+  "1089933": {
+   "title": "Geldautomat"
+  },
+  "1089934": {
+   "title": "Geldautomat"
+  },
+  "1089935": {
+   "title": "Geldautomat"
+  },
+  "1089936": {
+   "title": "Geldautomat"
+  },
+  "1089937": {
+   "title": "Geldautomat"
+  },
+  "1089938": {
+   "title": "Geldautomat"
+  },
+  "1089939": {
+   "title": "Geldautomat"
+  },
+  "1089940": {
+   "title": "Geldautomat"
+  },
+  "1089941": {
+   "title": "Geldautomat"
+  },
+  "1089942": {
+   "title": "Geldautomat"
+  },
+  "1089943": {
+   "title": "Geldautomat"
+  },
+  "1089944": {
+   "title": "Geldautomat"
+  },
+  "1089945": {
+   "title": "Geldautomat"
+  },
+  "1089946": {
+   "title": "Geldautomat"
+  },
+  "1089947": {
+   "title": "Geldautomat"
+  },
+  "1089948": {
+   "title": "Geldautomat"
+  },
+  "1089949": {
+   "title": "Geldautomat"
+  },
+  "1089950": {
+   "title": "Geldautomat"
+  },
+  "1089951": {
+   "title": "Geldautomat"
+  },
+  "1089952": {
+   "title": "Geldautomat"
+  },
+  "1089953": {
+   "title": "Geldautomat"
+  },
+  "1089954": {
+   "title": "Geldautomat"
+  },
+  "1089955": {
+   "title": "Geldautomat"
+  },
+  "1089956": {
+   "title": "Geldautomat"
+  },
+  "1089957": {
+   "title": "Geldautomat"
+  },
+  "1089958": {
+   "title": "Geldautomat"
+  },
+  "1089959": {
+   "title": "Geldautomat"
+  },
+  "1089960": {
+   "title": "Geldautomat"
+  },
+  "1089961": {
+   "title": "Geldautomat"
+  },
+  "1089962": {
+   "title": "Geldautomat"
+  },
+  "1089963": {
+   "title": "Geldautomat"
+  },
+  "1089964": {
+   "title": "Geldautomat"
+  },
+  "1089965": {
+   "title": "Geldautomat"
+  },
+  "1089966": {
+   "title": "Geldautomat"
+  },
+  "1089967": {
+   "title": "Geldautomat"
+  },
+  "1089968": {
+   "title": "Geldautomat"
+  },
+  "1089969": {
+   "title": "Geldautomat"
+  },
+  "1089970": {
+   "title": "Geldautomat"
+  },
+  "1089971": {
+   "title": "Geldautomat"
+  },
+  "1089972": {
+   "title": "Geldautomat"
+  },
+  "1089973": {
+   "title": "Geldautomat"
+  },
+  "1089974": {
+   "title": "Geldautomat"
+  },
+  "1089975": {
+   "title": "Geldautomat"
+  },
+  "1089976": {
+   "title": "Geldautomat"
+  },
+  "1089977": {
+   "title": "Geldautomat"
+  },
+  "1089978": {
+   "title": "Geldautomat"
+  },
+  "1089979": {
+   "title": "Geldautomat"
+  },
+  "1089980": {
+   "title": "Geldautomat"
+  },
+  "1089981": {
+   "title": "Geldautomat"
+  },
+  "1089982": {
+   "title": "Geldautomat"
+  },
+  "1089983": {
+   "title": "Geldautomat"
+  },
+  "1089984": {
+   "title": "Geldautomat"
+  },
+  "1089985": {
+   "title": "Geldautomat"
+  },
+  "1089986": {
+   "title": "Geldautomat"
+  },
+  "1089987": {
+   "title": "Geldautomat"
+  },
+  "1089988": {
+   "title": "Geldautomat"
+  },
+  "1089989": {
+   "title": "Geldautomat"
+  },
+  "1089990": {
+   "title": "Geldautomat"
+  },
+  "1089991": {
+   "title": "Geldautomat"
+  },
+  "1089992": {
+   "title": "Geldautomat"
+  },
+  "1089993": {
+   "title": "Geldautomat"
+  },
+  "1089994": {
+   "title": "Geldautomat"
+  },
+  "1089995": {
+   "title": "Geldautomat"
+  },
+  "1089996": {
+   "title": "Geldautomat"
+  },
+  "1089997": {
+   "title": "Geldautomat"
+  },
+  "1089998": {
+   "title": "Geldautomat"
+  },
+  "1089999": {
+   "title": "Geldautomat"
+  },
+  "1090000": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Waffenschrank"
+  },
+  "1090001": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090002": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090003": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090004": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090005": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090006": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090007": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090008": {
+   "desc": "**Angebot:** Alltag – Standard\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090009": {
+   "desc": "**Angebot:** Alltag – begrenzt\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090010": {
+   "desc": "**Angebot:** Premium – erweitert\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090011": {
+   "desc": "**Angebot:** Premium – erweitert\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090012": {
+   "desc": "**Angebot:** Premium – erweitert\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090013": {
+   "desc": "**Angebot:** Premium – erweitert\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090014": {
+   "desc": "**Angebot:** Premium – erweitert\n**Ausstattung:**\n- Umkleide\n- Waffenschrank"
+  },
+  "1090015": {
+   "desc": "**Angebot:** Premium – erweitert\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090016": {
+   "desc": "**Angebot:** Jagd\n**Ausstattung:**\n- Geldautomat\n- Waffenschrank"
+  },
+  "1090017": {
+   "desc": "**Angebot:** Jagd\n**Ausstattung:**\n- Umkleide\n- Waffenschrank\n- Angelschein"
+  },
+  "1090018": {
+   "desc": "**Angebot:** Pfandleihe – Standard",
+   "title": "Pawn & Gun, Port Gellhorn"
+  },
+  "1090019": {
+   "desc": "**Angebot:** Pfandleihe – Standard"
+  },
+  "1090020": {
+   "desc": "**Angebot:** Pfandleihe – Standard"
+  },
+  "1090021": {
+   "desc": "**Angebot:** Pfandleihe – Standard"
+  },
+  "1090022": {
+   "desc": "**Angebot:** Pfandleihe – Standard\n**Ausstattung:**\n- Umkleide"
+  },
+  "1090023": {
+   "desc": "**Angebot:** Pfandleihe – Standard",
+   "title": "Pawn & Gun, Crosstown"
+  },
+  "1096627": {
+   "title": "Geldautomat"
+  },
+  "1096628": {
+   "title": "Geldautomat"
+  },
+  "1096629": {
+   "title": "Geldautomat"
+  },
+  "1096630": {
+   "title": "Geldautomat"
+  },
+  "1096631": {
+   "title": "Geldautomat"
+  },
+  "1096632": {
+   "title": "Geldautomat"
+  },
+  "1096633": {
+   "title": "Geldautomat"
+  },
+  "1096634": {
+   "title": "Geldautomat"
+  },
+  "1096635": {
+   "title": "Geldautomat"
+  },
+  "1096636": {
+   "title": "Geldautomat"
+  },
+  "1096637": {
+   "title": "Geldautomat"
+  },
+  "1096638": {
+   "title": "Geldautomat"
+  },
+  "1096639": {
+   "title": "Geldautomat"
+  },
+  "1096640": {
+   "title": "Geldautomat"
+  },
+  "1096641": {
+   "title": "Geldautomat"
+  },
+  "1096642": {
+   "title": "Geldautomat"
+  },
+  "1096643": {
+   "title": "Geldautomat"
+  },
+  "1096644": {
+   "title": "Geldautomat"
+  },
+  "1096645": {
+   "title": "Geldautomat"
+  },
+  "1096646": {
+   "title": "Geldautomat"
+  },
+  "1096647": {
+   "title": "Geldautomat"
+  },
+  "1096648": {
+   "title": "Geldautomat"
+  },
+  "1096649": {
+   "title": "Geldautomat"
+  },
+  "1096650": {
+   "title": "Geldautomat"
+  },
+  "1096651": {
+   "title": "Geldautomat"
+  },
+  "1096652": {
+   "title": "Geldautomat"
+  },
+  "1096653": {
+   "title": "Geldautomat"
+  },
+  "1096654": {
+   "title": "Geldautomat"
+  },
+  "1096655": {
+   "title": "Geldautomat"
+  },
+  "1096656": {
+   "title": "Geldautomat"
+  }
+ }
+}
