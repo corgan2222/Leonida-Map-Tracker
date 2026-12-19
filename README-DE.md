@@ -87,7 +87,7 @@ Enthält deine Version schon Deutsch, genügt der letzte Schritt.
 | MapGenie | alle Kategorien und Beschreibungen. Titel, die Eigennamen sind, bleiben unverändert |
 | Gamersky | alle Kategorien, dazu die 204 Zufallsereignisse und 83 Easter Eggs. Die übrigen Texte bleiben chinesisch |
 
-Die Gamersky-Texte und das Theme „Glut“ brauchen neben den Dateien auch die Mod aus diesem Fork, siehe [Selbst bauen](#selbst-bauen).
+Die Gamersky-Texte, das Theme „Glut“ und die zusätzlichen Symbole brauchen neben den Dateien auch die Mod aus diesem Fork, siehe [Selbst bauen](#selbst-bauen).
 
 Einen Fehler in der Übersetzung gefunden? Eröffne gern ein [Issue](https://github.com/corgan2222/Leonida-Map-Tracker/issues) oder einen Pull Request.
 
@@ -109,6 +109,13 @@ Laufen die Symbole beim Verschieben der Karte voraus oder hinterher? Dann probie
 ## Funktionen
 
 - **Eigene Symbole**, eines je Art von Objekt, in **vier Themes**: Neon, Arcade, Sticker und Glut. Menü, Detailkarten und Sammelstand nehmen denselben Stil an. Du wechselst mit einem Klick ganz oben in den Einstellungen.
+- **Symbole unabhängig vom Design:** Die Einstellung „Symbole“ bietet „Wie Design“, „Spielstil“ (wie die Orte im Spiel), „Farbpunkte“ (rund, kräftige Farben) und „Dunkel“.
+
+<p align="center">
+  <img src="docs/images/icon-packs.webp" alt="Die drei Symbolsätze Spielstil, Farbpunkte und Dunkel" width="720">
+  <br><sub>Von oben: Spielstil, Farbpunkte, Dunkel.</sub>
+</p>
+
 - **Einrichtung beim ersten Öffnen der Karte:** Sprache, Markierungen, erster Filter, Minimap, Ton. Du kannst sie in den Einstellungen erneut öffnen.
 - **Auf der Pausenkarte:** über 4.000 Markierungen von MapGenie, dazu die von Gamersky. Sie sitzen auch im Ultrawide-Format richtig. Beim Überfahren erscheint eine Detailkarte mit Titel, Ort, Entfernung und Status, **mit der Maus oder dem Auswahlkreis des Controllers**.
 - **Filter und Vorlagen:** Filter bleiben bis zur nächsten Sitzung erhalten. Bis zu acht eigene Zusammenstellungen speicherst du unter einem Namen.
@@ -199,6 +206,6 @@ Wie du eine weitere Sprache hinzufügst, steht in [TRADUIRE.md](TRADUIRE.md#tran
 
 Der Code steht unter der [MIT-Lizenz](LICENSE): ursprüngliches Projekt © LeonidaInteractiveMap Contributors, Leonida-Map-Tracker © Dimouch-Mod. `assets/data/game_items.txt` beruht auf [Save Garage](https://github.com/NotHGM/save-garage) und steht unter [GPL-3.0](assets/data/game_items.LICENSE.md).
 
-Die Kartendaten stammen von [MapGenie](https://mapgenie.io/grand-theft-auto-6/maps/leonida) und [Gamersky](https://www.gamersky.com/tools/map/gta6/). Die deutschen Texte sind Übersetzungen davon, die Namen im Spiel sind mit [gta6-text-lang](https://github.com/psviethoa/gta6-text-lang) abgeglichen. Die vollständige Liste der Quellen und Beitragenden steht in der [README](README.md#licences-and-credits).
+Die Kartendaten stammen von [MapGenie](https://mapgenie.io/grand-theft-auto-6/maps/leonida) und [Gamersky](https://www.gamersky.com/tools/map/gta6/). Die deutschen Texte sind Übersetzungen davon, die Namen im Spiel sind mit [gta6-text-lang](https://github.com/psviethoa/gta6-text-lang) abgeglichen. Die flachen Symbolsätze nutzen Motive aus [Material Design Icons](https://pictogrammers.com/library/mdi/) (© Pictogrammers, [Apache-2.0](licenses/Material-Design-Icons-Apache-2.0.txt)). Die vollständige Liste der Quellen und Beitragenden steht in der [README](README.md#licences-and-credits).
 
 Kartendaten, Symbole und Grafiken gehören ihren jeweiligen Eigentümern (MapGenie, Gamersky, Rockstar Games). Das Projekt enthält keine Spieldateien. Es steht in keiner Verbindung zu Rockstar Games, Take-Two Interactive, MapGenie oder Gamersky. Benutzung auf eigene Gefahr.

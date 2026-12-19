@@ -64,9 +64,10 @@ private:
     void drawThemeButtons(ID2D1DeviceContext* dc, OverlayAppState& st, IconAtlasManager& icons, float x0, float x1, float y);
 
     UiLook m_look = UiLook::Neon;
-    Microsoft::WRL::ComPtr<ID2D1BitmapBrush> m_dots;              // Ember: the ground of the large panels
-    Microsoft::WRL::ComPtr<ID2D1RadialGradientBrush> m_emberGlow;  // and the light in their corner
-    Microsoft::WRL::ComPtr<ID2D1LinearGradientBrush> m_emberLine;  // and along their top
+    // Ember's textures, small pictures rather than brushes: the PengVIn build only draws pictures and plain colours
+    Microsoft::WRL::ComPtr<ID2D1Bitmap1> m_dots;       // the ground of the large panels
+    Microsoft::WRL::ComPtr<ID2D1Bitmap1> m_emberGlow;  // the light in their corner, stretched
+    Microsoft::WRL::ComPtr<ID2D1Bitmap1> m_emberLine;  // and along their top, stretched
     void initEmber(ID2D1DeviceContext* dc);
     void drawEmberPanel(ID2D1DeviceContext* dc, const D2D1_RECT_F& r, float alpha, uint32_t edge, float fade, bool marked);
     float m_backdrop = 0.0f;
