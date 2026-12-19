@@ -6,21 +6,26 @@
   "All-Terrain": "All-Terrain",
   "America's Next Top Hooker": "America's Next Top Hooker",
   "Ammu-Nation": "Ammu-Nation",
+  "Armchair": "Sessel",
   "B.A.M. Backyard Wrestling": "B.A.M. Backyard Wrestling",
   "Bank": "Bank",
   "Bar": "Bar",
   "Big Bank": "Große Bank",
   "Blinged Up": "Aufgebrezelt",
   "Book Swap": "Buchtausch",
+  "Bucket": "Eimer",
   "Bus Stop": "Bushaltestelle",
   "Cafes & Takeout": "Cafés & Take-away",
   "Car Wash": "Autowaschanlage",
   "Casual & Street": "Casual & Street",
+  "Chair": "Stuhl",
   "Chopper": "Chopper",
   "Clout Chaser": "Clout Chaser",
   "Club": "Club",
   "Cocaine Flamingo": "Kokainflamingo",
+  "Cone": "Pylone",
   "Contact": "Kontakt",
+  "Container": "Container",
   "Convenience Store": "Minimarkt",
   "Curiosity": "Kuriosität",
   "Delights": "Delights",
@@ -35,6 +40,7 @@
   "Fine Art": "Mobile Kunst",
   "Footwear": "Schuhe",
   "Formal": "Elegant",
+  "Fridge": "Kühlschrank",
   "Garage": "Garage",
   "Gas Station": "Tankstelle",
   "Girly Pop": "Girly Pop",
@@ -63,12 +69,14 @@
   "Lucia's Magazine Style": "Lucias Magazinstyles",
   "Magazine Tattoo": "Tattoos aus Magazinen",
   "Magazine, Book, or Comic": "Magazin, Buch oder Comic",
+  "Mattress": "Matratze",
   "Meteorite": "Meteorit",
   "Mod Shop": "Tuningwerkstatt",
   "Moses Vehicle": "Fahrzeug für Moses",
   "Mudder": "Dreckschleuder",
   "Nine1Nine": "NINE1NINE",
   "NoFlusher Tag": "Nichtspüler-Tag",
+  "Pallet": "Palette",
   "Patriot": "Patriotisch",
   "Pawn Shop": "Pfandleihhaus",
   "Pay 'N' Spray": "Pay 'n' Spray",
@@ -92,9 +100,11 @@
   "Street Food": "Streetfood",
   "Street Racer": "Street-Racer",
   "Swamp Style": "Sumpf-Style",
+  "TV": "Fernseher",
   "Tattoos": "Tattoos",
   "Thrift": "Secondhandladen",
   "Throwback": "Throwback",
+  "Tire": "Reifen",
   "Topper": "Topper",
   "Train Station": "Bahnhof",
   "Ultra-Luxe": "Ultra-Luxe",
@@ -107,10 +117,12 @@
   "Vice City Manatees": "Vice City Manatees",
   "Vice City Narcos": "Vice City Narcos",
   "Watch": "Uhr",
+  "Wheel": "Rad",
   "Wyman's Untowables": "Wymans Autoteile",
   "Yellow Box": "Gelbe Kiste"
  },
  "groups": {
+  "AHOL Street Art - Geographies of Trash": "Streetart von Ahol",
   "Collectible Cards": "Sammelkarten",
   "Exploration": "Erkundung",
   "Food & Drink": "Essen & Trinken",
@@ -7760,6 +7772,262 @@
    "desc": "**Ort:** Oben auf einem schwarzen Stuhl an der Wand des zentralen Terminals im VCIA",
    "title": "Otis Adams – Petrol"
   },
+  "1098772": {
+   "desc": "**Ort:** An einem Zaun neben einem Müllplatz in der Ecke des Parkplatzes an der Seite des weiß-türkisen Apartmenthauses an der Nelo Fino Dr in Bayside.",
+   "title": "Sessel 489, Bayside"
+  },
+  "1098773": {
+   "desc": "**Ort:** Neben einer Mülltonne auf der Terrasse an der Seite des Gebäudes Cospace am Catalan Blvd im Süden von Bayside.",
+   "title": "Sessel 295, Bayside"
+  },
+  "1098774": {
+   "desc": "**Ort:** Unter einem Baum auf einem leeren Grundstück an der Ecke von NE 3rd Ave und NW 4th Ave im Norden von Little Cuba.",
+   "title": "Sessel 215, Little Cuba"
+  },
+  "1098775": {
+   "desc": "**Ort:** Neben dem Müllplatz zwischen den Maritime Court Luxury Apartments und dem weiß-blauen Apartmenthaus in der Sackgasse an der Harborside Ave im Nordwesten von Ocean Beach.",
+   "title": "Sessel 205, Ocean Beach"
+  },
+  "1098776": {
+   "desc": "**Ort:** In der Ecke eines Parkplatzes in der Gasse hinter dem New Shores Apartment Complex an der Indigo St in Ocean Beach.",
+   "title": "Sessel 11, Ocean Beach"
+  },
+  "1098777": {
+   "desc": "**Ort:** In der Ecke einer Gasse zwischen einem rosa-weißen Apartmenthaus und dem Blue Hamlet an der D St im Norden von Ocean Beach.",
+   "title": "Sessel 251, Ocean Beach"
+  },
+  "1098778": {
+   "desc": "**Ort:** An der äußersten linken Ecke der Wand vor dem Venture Apartment Complex an der Santiago Ave in Rockridge.",
+   "title": "Sessel 487, Rockridge"
+  },
+  "1098779": {
+   "desc": "**Ort:** Zwischen einer Stehleiter und einem Eimer in der vorderen Ecke der Xero-Tankstelle an der Bayside Dr im Nordwesten von Tequesta.",
+   "title": "Eimer 394, Tequesta"
+  },
+  "1098780": {
+   "desc": "**Ort:** Auf einem Müllcontainer am Gehweg vor dem Laden Têtes à Claques im Bau an der NE 19th St im Decor District.",
+   "title": "Eimer 212, Decor District"
+  },
+  "1098781": {
+   "desc": "**Ort:** Auf einem Stromkasten an der Ecke vor einem verlassenen Gebäude an der Saltbank Rd und Del Rio Blvd in La Perle.",
+   "title": "Eimer 314, La Perle"
+  },
+  "1098782": {
+   "desc": "**Ort:** Neben einem Schaltschrank unter einem Vordach vor einem weiß-türkisen Apartmenthaus an der Huevo St im Westen von Ocean Beach.",
+   "title": "Eimer 271, Ocean Beach"
+  },
+  "1098783": {
+   "desc": "**Ort:** Zwischen der Seite eines Gebäudes und einer Treppe in der Gasse hinter der Ava Addair Gallery an der Grape St in Ocean Beach.",
+   "title": "Eimer 310, Ocean Beach"
+  },
+  "1098784": {
+   "desc": "**Ort:** Oben auf einem Mauervorsprung am Ende einer Treppe in der Gasse hinter Mart Nouveau an der Atlantic Ct im Norden von Ocean Beach.",
+   "title": "Eimer 274, Ocean Beach"
+  },
+  "1098785": {
+   "desc": "**Ort:** Auf einer Öffnung ins Erdgeschoss des Gebäudes von Palus Developments im Bau an der Jasmina Blvd im Süden von Ocean Beach.",
+   "title": "Eimer 195, Ocean Beach"
+  },
+  "1098786": {
+   "desc": "**Ort:** An der Seite eines Wartungsraums an der Straße, die zum Parkplatz hinter dem Peacock Bay Playhouse an der SW 5th Ave in Peacock Bay führt.",
+   "title": "Eimer 129, Peacock Bay"
+  },
+  "1098787": {
+   "desc": "**Ort:** Unter einem Klapptisch auf der Veranda eines alten Apartmenthauses an der Ecke von SW 8th Ave und SW 4th St im Süden von Salton.",
+   "title": "Eimer 171, Salton"
+  },
+  "1098788": {
+   "desc": "**Ort:** Unter einem Busch neben einer halbhohen Mauer vor einem gelben Apartmenthaus an der SW 7th Ave im Süden von Salton.",
+   "title": "Eimer 304, Salton"
+  },
+  "1098789": {
+   "desc": "**Ort:** Auf der Straße unter einem grünen Müllcontainer neben dem Gebäude Hoopla im Bau an der Shorebeach Rd im Süden von Washington Beach.",
+   "title": "Eimer 437, Washington Beach"
+  },
+  "1098790": {
+   "desc": "**Ort:** An den Eingang einer Seitentür des Gebäudes Pizzazz an der NE 17th St im Süden des Decor District gelehnt.",
+   "title": "Stuhl 337, Decor District"
+  },
+  "1098791": {
+   "desc": "**Ort:** An die Rückseite eines beige-roten Apartmenthauses neben einem Sofa an der NE 4th Ave in Crosstown gelehnt.",
+   "title": "Stuhl 436, Crosstown"
+  },
+  "1098792": {
+   "desc": "**Ort:** An eine Tür gelehnt, in einer kleinen Gasse zwischen dem Gebäude New Quay Plaza und den Petra Apartments an der East Royale St in Downtown.",
+   "title": "Stuhl 135, Downtown"
+  },
+  "1098793": {
+   "desc": "**Ort:** An das Geländer oben an der Treppe zum Hinterausgang im 1. Stock von The Vault an der NW 6th St im Nordwesten von Downtown gelehnt.",
+   "title": "Stuhl 169, Downtown"
+  },
+  "1098794": {
+   "desc": "**Ort:** An einen Durchgang oben an einer kleinen Treppe zu einer Seitentür der Banquet Bay Marina am Wasser, an der SW 3rd Ave in Peacock Bay gelehnt.",
+   "title": "Stuhl 370, Peacock Bay"
+  },
+  "1098795": {
+   "desc": "**Ort:** An den abgesperrten Seiteneingang der kleinen Mini-Mall an der NW 11th St im Südwesten von La Perle gelehnt.",
+   "title": "Stuhl 98 – La Perle"
+  },
+  "1098796": {
+   "desc": "**Ort:** An die Wand von Mine Sweeper auf dem Gehweg an der Bayside Dr in Tequesta gelehnt.",
+   "title": "Stuhl 286, Tequesta"
+  },
+  "1098797": {
+   "desc": "**Ort:** An die Wand unter einer grünen Treppe neben Fast Eddie's Pizza an der SW 4th St auf Oldby Island gelehnt.",
+   "title": "Stuhl 99, Washington Beach"
+  },
+  "1098798": {
+   "desc": "**Ort:** An die Außenwand von Josefina Perfect Image gelehnt, in einem Durchgang durch das Gebäude zwischen Josefina's und Dream Shoes an der Shorefront Ave in Ocean Beach.",
+   "title": "Stuhl 145, Ocean Beach"
+  },
+  "1098799": {
+   "desc": "**Ort:** Unter einem Strommast an einer Betonwand rund um die Fabrik von Mastodon U.S.A., an der Ecke von NE 14th St und NE 5th Ave an der Grenze zwischen Bayside und Crosstown.",
+   "title": "Warnkegel 246, Crosstown"
+  },
+  "1098800": {
+   "desc": "**Ort:** Neben einem Haufen großer Rohre und der South Vice Ave, an der Ecke der Straße, die um das Gebäude der bam1 Condominiums im Süden von Downtown herumführt.",
+   "title": "Warnkegel 29, Downtown"
+  },
+  "1098801": {
+   "desc": "**Ort:** Neben dem nördlichen Eingang zur Baustelle des Opulence Condominium am Catalan Blvd im Decor District.",
+   "title": "Warnkegel 435, Decor District"
+  },
+  "1098802": {
+   "desc": "**Ort:** An einer Wand im Bau auf dem Gehweg entlang einer Baustelle an der NW 4th St in Downtown.",
+   "title": "Warnkegel 492, Downtown"
+  },
+  "1098803": {
+   "desc": "**Ort:** In einem kleinen Baubereich an der Seite des Gebäudes der Climax Condominiums im Bau an der Thompson Ave in Ocean Beach.",
+   "title": "Warnkegel 344, Ocean Beach"
+  },
+  "1098804": {
+   "desc": "**Ort:** Neben dem Hintereingang des Accum Tower an der Thompson Ct in Ocean Beach.",
+   "title": "Warnkegel 162, Ocean Beach"
+  },
+  "1098805": {
+   "desc": "**Ort:** Unter dem Stützpfosten unter den Bahngleisen an der Ecke von NE 5th St und NE 1st Ave in Downtown.",
+   "title": "Warnkegel 200, Downtown"
+  },
+  "1098806": {
+   "desc": "**Ort:** An der Seite der Backsteinmauer um die Fabrik von Grey Matter Ready-Mix Cement auf dem Gehweg entlang der NE 4th St im Nordosten von La Perle.",
+   "title": "Warnkegel 183, La Perle"
+  },
+  "1098807": {
+   "desc": "**Ort:** In der Ecke eines Parkplatzes hinter dem Gebäude von Bailey's Bail Bons an der NW 5th St in Rockridge.",
+   "title": "Warnkegel 399, Rockridge"
+  },
+  "1098808": {
+   "desc": "**Ort:** Am Fuß des Pfeilers, der die Bahngleise trägt, an der Ecke von SW 6th Ave und einer kleinen Seitenstraße in Salton.",
+   "title": "Warnkegel 163, Salton"
+  },
+  "1098809": {
+   "desc": "**Ort:** An dem Zaun auf einem Grundstück im Bau, an der Ecke von SW 10th Ave und SW 11th St im Zentrum von Southside.",
+   "title": "Warnkegel 395, Southside"
+  },
+  "1098810": {
+   "desc": "**Ort:** Unter einem Laternenpfahl vor der Baustelle von Ryder Construction, an der Ecke von South Vice Ave und Harbor Sound Dr im Süden von Tequesta.",
+   "title": "Warnkegel 293, Starfish Island"
+  },
+  "1098811": {
+   "desc": "**Ort:** Am Fuß eines Pfostens unter der I-97-Brücke auf dem Gehweg entlang der NW 4th Ct an der Grenze zwischen Little Cuba und Downtown.",
+   "title": "Warnkegel 12, Downtown"
+  },
+  "1098812": {
+   "desc": "**Ort:** In einer kleinen Gasse neben einer Leiter zwischen Perfect Arch Vice City und der Leonida National Bank am Oleander Blvd auf Washington Island.",
+   "title": "Behälter 241, Washington Beach"
+  },
+  "1098813": {
+   "desc": "**Ort:** In der Ecke neben der Eingangstür des verlassenen Ladens Sloppy Seconds an der North Vice Ave in Downtown.",
+   "title": "Behälter 453, Downtown"
+  },
+  "1098814": {
+   "desc": "**Ort:** Neben dem Opulens-Schild am Eingang einer Gasse neben dem Parkplatz von Opulens an der North Vice Ave in Downtown.",
+   "title": "Behälter 451, Downtown"
+  },
+  "1098815": {
+   "desc": "**Ort:** Auf einer Bank unter einem Vordach an der Seite eines weißen Gebäudes mit Flagge auf dem Dach, neben der Casa del Sol an der NW 3rd Ave im Osten von Little Cuba.",
+   "title": "Behälter 415, Little Cuba"
+  },
+  "1098816": {
+   "desc": "**Ort:** In der Ecke der Bushaltestelle Coral Ave - B an der Coral Ave in Stockyard.",
+   "title": "Behälter 338, Stockyard"
+  },
+  "1098817": {
+   "desc": "**Ort:** Auf einem Stromkasten am Gehweg vor dem Gebäude Vice Decor District Optometrist an der NE 20th St im Westen des Decor District.",
+   "title": "Behälter 410, Decor District"
+  },
+  "1098818": {
+   "desc": "**Ort:** Auf einer Steinmauer neben einer Hecke nahe dem Gehweg an der Shore Dr neben den Positano Towers im Süden von Ocean Beach.",
+   "title": "Behälter 23, Ocean Beach"
+  },
+  "1098819": {
+   "desc": "**Ort:** Auf einem Stromkasten neben einer Mülltonne an der Seite des Gebäudes mit dem Salon Celosa Hair & Nail an der Thompson Ct in Ocean Beach.",
+   "title": "Behälter 313, Ocean Beach"
+  },
+  "1098820": {
+   "desc": "**Ort:** An der Ecke einer Mauer, die einen Vorsprung um den Parkplatz der Vice-Dale Health Clinic bildet, neben einer Gasse, die von der Indigo St abgeht, in Ocean Beach.",
+   "title": "Behälter 290, Ocean Beach"
+  },
+  "1098821": {
+   "desc": "**Ort:** Neben einer großen blauen Mülltonne im Sand nahe dem Strand an der Barlow St im Südosten von Washington Beach.",
+   "title": "Behälter 474, Washington Beach"
+  },
+  "1098822": {
+   "desc": "**Ort:** Unter einem Garagentor mitten in einer Gasse zwischen Grape St und Fig St hinter dem Palm Leaf Cafe in Ocean Beach.",
+   "title": "Behälter 259, Ocean Beach"
+  },
+  "1098823": {
+   "desc": "**Ort:** Auf einem verschlossenen Müllcontainer am Rand der NW 13th St neben der Fabrik von Grey Matter Ready-Mix Cement in La Perle.",
+   "title": "Behälter 97, La Perle"
+  },
+  "1098824": {
+   "desc": "**Ort:** Auf dem Gehweg hinter dem Lebensmittelladen Basix, über dem Steg nahe der Brücke der SW 4th St über den Fluss in Washington Beach.",
+   "title": "Behälter 211, Washington Beach"
+  },
+  "1098825": {
+   "desc": "**Ort:** Auf einem Stromkasten unter der nordwestlichen Treppe zum Bahnhof Peacock Bay nahe der Barentine Dr, an der Grenze zwischen Tequesta und Peacock Bay.",
+   "title": "Behälter 54, Tequesta"
+  },
+  "1098826": {
+   "desc": "**Ort:** Unter der Treppe zum 1. Stock eines grünen Apartmenthauses an der Mirimar Dr nahe der Bushaltestelle Mirimar Dr - C, an der Grenze zwischen Crosstown und Bayside.",
+   "title": "Behälter 73, Bayside"
+  },
+  "1098828": {
+   "desc": "**Ort:** Am Fuß einer Werbetafel auf dem leeren Eckgrundstück von NE 10th St und Mirimar Dr im Nordosten von Crosstown.",
+   "title": "Kühlschrank 442, Crosstown"
+  },
+  "1098829": {
+   "desc": "**Ort:** An der Seite des Tropical Thrift Store neben einem Tor zum hinteren Teil des Grundstücks an der Del Rio Blvd in La Perle.",
+   "title": "Kühlschrank 136, La Perle"
+  },
+  "1098830": {
+   "desc": "**Ort:** Neben einer Mülltonne mitten in einer Gasse, die westlich der Westbrook Dr parallel verläuft, zwischen zwei Häuserreihen in Salton.",
+   "title": "Kühlschrank 207, Ocean Beach"
+  },
+  "1098831": {
+   "desc": "**Ort:** Im Innenhof an der Seite der Gasse zwischen dem Trinity Theater und Lickety Split, neben einer Mülltonne im Norden von Ocean Beach.",
+   "title": "Kühlschrank 53, Ocean Beach"
+  },
+  "1098832": {
+   "desc": "**Ort:** Neben einer Mülltonne auf dem Lieferhof neben dem Spirituosenladen Hoochie Mama's an der Atlantic Ave im Norden von Ocean Beach.",
+   "title": "Kühlschrank 25, Ocean Beach"
+  },
+  "1098833": {
+   "desc": "**Ort:** Neben einem Stromkasten in einer kleinen Gasse neben einem Parkplatz hinter dem Cafe Peacock und den Ariadne Apartments an der SW 7th St im Norden von Peacock Bay.",
+   "title": "Kühlschrank 187, Peacock Bay"
+  },
+  "1098834": {
+   "desc": "**Ort:** In der Ecke einer Wand vor einem weiß-pfirsichfarbenen Apartmenthaus an der South Vice Ave in Peacock Bay.",
+   "title": "Kühlschrank 199, Peacock Bay"
+  },
+  "1098835": {
+   "desc": "**Ort:** Unter einem Telefonmast an der Seite von Logan's Machien Shop an der NW 17th St im Südosten von Balsero.",
+   "title": "Kühlschrank 49, Balsero"
+  },
+  "1098836": {
+   "desc": "**Ort:** Auf dem Gehweg an einer Treppe zu einem Garagentor, die Straße hinunter vom Club Vault an der NW 6th St im Nordwesten von Downtown.",
+   "title": "Kühlschrank 319, Downtown"
+  },
   "1098837": {
    "desc": "**Ort:** Am Bug des gesunkenen Schiffs",
    "title": "Antike Schnupftabakdose"
@@ -8016,6 +8284,158 @@
    "desc": "**Ort:** Scanne die Werbetafel zwischen der Bahnstrecke und dem SR-27 im Nordwesten von Waning Sands",
    "title": "Werbetafel, Leonard County"
   },
+  "1098901": {
+   "desc": "**Ort:** An die Seite des El Gran Salón gelehnt, neben dem Müll, an der NE 1st Ave im Südosten von Crosstown.",
+   "title": "Palette 346, Crosstown"
+  },
+  "1098902": {
+   "desc": "**Ort:** In einer kleinen Gasse an den Eingangsbereich der Golden Palms Suites gelehnt, an der South Vice Ave in Downtown.",
+   "title": "Palette 353, Downtown"
+  },
+  "1098903": {
+   "desc": "**Ort:** An eine Wand gelehnt, auf dem Seitenparkplatz an der Rampe zum MVP Park, an der Ecke von Catalan Blvd und der Auffahrt zum Mariner's Hwy im Süden von Downtown.",
+   "title": "Palette 307, Downtown"
+  },
+  "1098904": {
+   "desc": "**Ort:** An die Seite der Cafeteria Sofia gelehnt, am Nordende der Mini-Mall von Morale's, an der Ecke von SW 3rd Ave und SW 11th Way in Southside.",
+   "title": "Palette 50, Southside"
+  },
+  "1098905": {
+   "desc": "**Ort:** An einen blauen Seecontainer gelehnt, auf einem Feldweg am Hummingbird Park Baseball Stadium im Norden von Ocean Beach.",
+   "title": "Palette 234, Ocean Beach"
+  },
+  "1098906": {
+   "desc": "**Ort:** An die Seite der verlassenen 247 gelehnt, an der Ecke von Harborside Ave und Indigo St in Ocean Beach.",
+   "title": "Palette 113, Ocean Beach"
+  },
+  "1098907": {
+   "desc": "**Ort:** An die Seite des Kundenparkplatzes von Cruda y Asi gelehnt, hinter einem rosa Apartmenthaus an der Huevo St in Ocean Beach.",
+   "title": "Palette 253, Ocean Beach"
+  },
+  "1098908": {
+   "desc": "**Ort:** An einen blauen Seecontainer gelehnt, neben einer Sackgasse am Ende einer Straße, die von der Barlow St abgeht, neben den Aruna Apartments im Nordwesten von Ocean Beach.",
+   "title": "Palette 328, Ocean Beach"
+  },
+  "1098909": {
+   "desc": "**Ort:** An die Westseite des Dominion Hotel gelehnt, unter einem Telefonmast an der Shore Ct im Norden von Ocean Beach.",
+   "title": "Palette 134, Ocean Beach"
+  },
+  "1098910": {
+   "desc": "**Ort:** An die Seite der Leonida National Bank gelehnt, unter einer Leiter nahe Totemica an der SW 5th Ave in Peacock Bay.",
+   "title": "Palette 432, Peacock Bay"
+  },
+  "1098911": {
+   "desc": "**Ort:** An einen Metallzaun gelehnt, der den Erotikladen Lusting Sensations vom Eingang von Waterway Coastal Supply trennt, an der Westbrook Dr im Süden von Salton.",
+   "title": "Palette 108, Salton"
+  },
+  "1098912": {
+   "desc": "**Ort:** An die Nordwand der RON-Tankstelle gelehnt, an der Ecke von SW 9th Ave und El Joven Blvd im Norden von Southside.",
+   "title": "Palette 154, Southside"
+  },
+  "1098913": {
+   "desc": "**Ort:** An das zweite Garagentor von links gelehnt, entlang des Wegs im Park nahe dem Strand im Süden von Ocean Beach.",
+   "title": "Palette 434, Ocean Beach"
+  },
+  "1098916": {
+   "desc": "**Ort:** An der Außenecke eines verlassenen Gebäudes an der Ecke von Rialto Cswy und Mirimar Dr im Süden von Bayside.",
+   "title": "Fernseher 355, Bayside"
+  },
+  "1098917": {
+   "desc": "**Ort:** Auf dem Gehweg neben einem Stapel alter Fernseher vor Best Priced Electrical Supplies am Del Rio Blvd in La Perle.",
+   "title": "Fernseher 317, La Perle"
+  },
+  "1098918": {
+   "desc": "**Ort:** Unter dem Vordach über dem Eingang eines türkis-schwarzen Gebäudes an der Crockett Ter am Westrand des Decor District.",
+   "title": "Fernseher 367, Decor District"
+  },
+  "1098919": {
+   "desc": "**Ort:** Im Müll- und Elektrobereich neben dem Gehweg zwischen Prestiege Firearms und der Leonida National Bank an der Barlow St im Norden von Ocean Beach.",
+   "title": "Fernseher 240, Ocean Beach"
+  },
+  "1098920": {
+   "desc": "**Ort:** Neben einer Mülltonne in einer Gasse neben dem Gebäude Hobbs Milford an der Thompson Ct in Ocean Beach.",
+   "title": "Fernseher 458, Ocean Beach"
+  },
+  "1098921": {
+   "desc": "**Ort:** Neben einer Mülltonne nahe dem Seiteneingang des Gebäudes Pleonex Real Estate & Brokerage an der SW 5th St im Südwesten von Tequesta.",
+   "title": "Fernseher 422, Tequesta"
+  },
+  "1098922": {
+   "desc": "**Ort:** Neben einem Müllhaufen und einem kleinen Wartungsgebäude hinter dem Laden Caliber Watches & Jewelry am Oleander Blvd auf Washington Island.",
+   "title": "Fernseher 121, Washington Beach"
+  },
+  "1098923": {
+   "desc": "**Ort:** In einer Gasse neben einer Mülltonne zwischen dem Ring of Fire Chili House und dem blauen Apartmenthaus an der Portside Ln in Ocean Beach.",
+   "title": "Fernseher 170, Washington Beach"
+  },
+  "1098925": {
+   "desc": "**Ort:** An die Wand neben dem Garagentor an der Seite des Gebäudes Euroform Automotive an der Papaya Ln in Little Cuba gelehnt.",
+   "title": "Felge 498, Little Cuba"
+  },
+  "1098926": {
+   "desc": "**Ort:** An eine halbhohe Mauer gelehnt, zwischen der Cornerback Sports Bar and Grill und der Xero-Tankstelle, unter einem mit Graffiti besprühten GAS-Schild, an der NW 10th Ave in Rockridge.",
+   "title": "Felge 429, Rockridge"
+  },
+  "1098927": {
+   "desc": "**Ort:** An die Seite des Gebäudes Going Spare Imports & Exports gelehnt, in der Gasse nahe dem LPL-Umspannwerk an der NE 5th Ave im Norden von Crosstown.",
+   "title": "Felge 78, Crosstown"
+  },
+  "1098928": {
+   "desc": "**Ort:** An Pedro's Paint & Body Shop gelehnt, auf dem Gehweg der NW 2nd Ave in Crosstown.",
+   "title": "Felge 114, Crosstown"
+  },
+  "1098929": {
+   "desc": "**Ort:** An einen Telefonmast gelehnt, in der Ecke des Geländes von VCA Motorsports an der NW 8th St im Süden von Rockridge.",
+   "title": "Felge 216, Rockridge"
+  },
+  "1098930": {
+   "desc": "**Ort:** An die Seite der Xero-Tankstelle gelehnt, an der Ecke von Coral Ave und Del Rio Blvd im Norden von La Perle.",
+   "title": "Felge 71, La Perle"
+  },
+  "1098931": {
+   "desc": "**Ort:** An eine eingelassene Wand neben der Baustelle gelehnt, zwischen der Alvaro Auto Shop und der Farmacia Tu Salud an der Northbrook Dr in Little Cuba.",
+   "title": "Felge 468, Little Cuba"
+  },
+  "1098932": {
+   "desc": "**Ort:** In der Gasse zwischen Simon's Tires und Victor's Autocare am Del Rio Blvd im Süden von La Perle.",
+   "title": "Felge 296, La Perle"
+  },
+  "1098933": {
+   "desc": "**Ort:** In einer Gasse an die Seite des Ladens Clinkers Family Jewels gelehnt, an der NE 1st St im Zentrum von Downtown.",
+   "title": "Felge 379, Downtown"
+  },
+  "1098934": {
+   "desc": "**Ort:** In der Gasse hinter dem Gebäude J&M Multi Services an der NW 9th St in Rockridge.",
+   "title": "Reifen 186, Rockridge"
+  },
+  "1098935": {
+   "desc": "**Ort:** Um einen Poller gewickelt, am Rand eines Parkplatzes nahe der Baustelle an der North Vice Ave im Zentrum von Crosstown.",
+   "title": "Reifen 262, Crosstown"
+  },
+  "1098936": {
+   "desc": "**Ort:** An einen Pfeiler gelehnt, unter der Rampenbrücke des Mariner's Hwy entlang der NW 4th Ct im Südwesten von Downtown.",
+   "title": "Reifen 311, Downtown"
+  },
+  "1098937": {
+   "desc": "**Ort:** Neben einer großen Mülltonne auf dem Seitenparkplatz des Gebäudes Auto Repair & Collision an der NW 9th Ave an der Südecke von La Perle.",
+   "title": "Reifen 460, La Perle"
+  },
+  "1098938": {
+   "desc": "**Ort:** Auf dem Außengelände von Jeff's Discount Center unter dem Schild Dicount Jeff's Center an der NW 11th St im Südwesten von La Perle.",
+   "title": "Reifen 51, La Perle"
+  },
+  "1098939": {
+   "desc": "**Ort:** Mitten auf dem leeren Grundstück neben der Arrow-Tankstelle an der Ecke von Bayside Dr und El Joven Blvd im Osten von VCIA.",
+   "title": "Reifen 140, Vice-Dale County"
+  },
+  "1098940": {
+   "desc": "**Ort:** In der Ecke zwischen zwei Betonbarrieren auf dem leeren Baugelände an der Harbor Sound Dr in Tequesta.",
+   "title": "Reifen 44, Tequesta"
+  },
+  "1098941": {
+   "desc": "**Ort:** Zwischen zwei Mülltonnen in der Ecke des Parkplatzes hinter den Beach Rose Apartments an der Ecke von Portside Ln und Harborside Ave in Ocean Beach.",
+   "title": "Reifen 188, Vice Beach"
+  },
   "1098942": {
    "desc": "Eine gesunkene spanische Galeone vor den Leonida Keys."
   },
@@ -8117,6 +8537,46 @@
   },
   "1098982": {
    "title": "Bobcat-Tauchspot"
+  },
+  "1098984": {
+   "desc": "**Ort:** An eine Treppe zum 1. Stock eines Apartmenthauses an der SW 4th St im Westen von Tequesta gelehnt.",
+   "title": "Matratze 72, Tequesta"
+  },
+  "1098985": {
+   "desc": "**Ort:** An eine kaputte Betonwand gelehnt, auf einem verlassenen Parkplatz im Bau am Catalan Blvd und der NE 4th Ave in Bayside.",
+   "title": "Matratze 168, Bayside"
+  },
+  "1098986": {
+   "desc": "**Ort:** An ein rot-beige-gelbes Gebäude gelehnt, gegenüber einem Parkplatz an der SW 6th Ave im Süden von Salton.",
+   "title": "Matratze 433, Balsero"
+  },
+  "1098987": {
+   "desc": "**Ort:** An die Wand im Müllbereich der Imperial Plaza Apartments an der Mirimar Dr in La Perle gelehnt.",
+   "title": "Matratze 318, La Perle"
+  },
+  "1098988": {
+   "desc": "**Ort:** In einer Gasse an die Wand eines Apartmenthauses gelehnt, hinter einem Zaun an der NW 5th St in Little Cuba.",
+   "title": "Matratze 292, Little Cuba"
+  },
+  "1098989": {
+   "desc": "**Ort:** In der Gasse hinter Cirque de Cuisine an der Fig St in Ocean Beach.",
+   "title": "Matratze 74, Ocean Beach"
+  },
+  "1098990": {
+   "desc": "**Ort:** An eine halbhohe Mauer gelehnt, in der kleinen Gasse zwischen zwei Apartmenthäusern an der Shore Ct in Ocean Beach.",
+   "title": "Matratze 62, Ocean Beach"
+  },
+  "1098991": {
+   "desc": "**Ort:** An einen großen roten Müllcontainer gelehnt, auf dem Parkplatz an der Seite eines Gebäudes im Bau an der NW 11th Pl und Del Rio Blvd in La Perle.",
+   "title": "Matratze 181, La Perle"
+  },
+  "1098992": {
+   "desc": "**Ort:** Im kleinen Müllbereich vor dem Tor der abgeschlossenen Wohnanlage Violet Villas an der SW 3rd Ave in Southside.",
+   "title": "Matratze 133, Southside"
+  },
+  "1098993": {
+   "desc": "**Ort:** An die Brücke der SR-25 gelehnt, am Ende eines Parkplatzes neben Expresso Cafe & Liquor in Salton.",
+   "title": "Matratze 252, Salton"
   },
   "1099294": {
    "desc": "**Ort:** Verkauft bei Phil's Ammunation.\n**Preis:** $3,050"
