@@ -4,8 +4,10 @@
   "ATM (Towable)": "Geldautomat (abschleppbar)",
   "Ammu-Nation": "Ammu-Nation",
   "Bank": "Bank",
+  "Bar": "Bar",
   "Big Bank": "Große Bank",
   "Bus Stop": "Bushaltestelle",
+  "Cafes & Takeout": "Cafés & Take-away",
   "Car Wash": "Autowaschanlage",
   "Casual & Street": "Casual & Street",
   "Club": "Club",
@@ -40,6 +42,7 @@
   "Safe": "Tresor",
   "Souvenir & Swimwear": "Souvenirs & Badebekleidung",
   "Sportswear": "Sportkleidung",
+  "Street Food": "Streetfood",
   "Tattoos": "Tattoos",
   "Thrift": "Secondhandladen",
   "Train Station": "Bahnhof",
@@ -48,6 +51,7 @@
   "Wyman's Untowables": "Wymans Autoteile"
  },
  "groups": {
+  "Food & Drink": "Essen & Trinken",
   "Points of Interest": "Interessante Orte",
   "Robberies": "Überfälle",
   "Style": "Style",
@@ -3974,6 +3978,526 @@
   "1091327": {
    "desc": "**Ausstattung:**\n- Spielautomat"
   },
+  "1091332": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Alderney Joe's, Waning Sands"
+  },
+  "1091333": {
+   "title": "Tasty Temaki, Waning Sands"
+  },
+  "1091334": {
+   "title": "Mezzasega Espresso, Waning Sands"
+  },
+  "1091335": {
+   "title": "Milk King, Waning Sands"
+  },
+  "1091338": {
+   "title": "Robinson's Bakery"
+  },
+  "1091341": {
+   "title": "Mezzasega Espresso, Decor District"
+  },
+  "1091342": {
+   "desc": "**Ausstattung:**\n- Billardtisch",
+   "title": "Kowaachobee Café & Bar"
+  },
+  "1091347": {
+   "desc": "**Ausstattung:**\n- Billardtisch",
+   "title": "Kubanische Imbisstheke"
+  },
+  "1091349": {
+   "title": "Chido!, Stockyard"
+  },
+  "1091354": {
+   "title": "Alderney Joe's, Bayside"
+  },
+  "1091357": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Galina-Ballet-Opernhaus, Deli"
+  },
+  "1091360": {
+   "title": "Torreri Bread, Downtown"
+  },
+  "1091361": {
+   "title": "Torreri Bread, Downtown"
+  },
+  "1091363": {
+   "title": "Alderney Joe's, Downtown"
+  },
+  "1091364": {
+   "title": "Brewtiful Coffee Co., Downtown"
+  },
+  "1091365": {
+   "title": "Spin-Itch!, Downtown"
+  },
+  "1091367": {
+   "title": "Mamma Cita's Café, Downtown"
+  },
+  "1091368": {
+   "title": "Volcano Coffee Co., Downtown"
+  },
+  "1091370": {
+   "title": "Milk King, Downtown"
+  },
+  "1091371": {
+   "title": "Torreri Bread, Ocean Beach"
+  },
+  "1091372": {
+   "title": "Homeslice, Ocean Beach"
+  },
+  "1091375": {
+   "title": "Mezzasega Espresso, Ocean Beach"
+  },
+  "1091376": {
+   "title": "Mamma Cita's Café, Downtown"
+  },
+  "1091378": {
+   "title": "Chido!, Ocean Beach"
+  },
+  "1091379": {
+   "title": "Mamma Cita's Café, Ocean Beach"
+  },
+  "1091381": {
+   "title": "Mezzasega Espresso, Capri"
+  },
+  "1091382": {
+   "title": "Volcano Coffee Co., Capri"
+  },
+  "1091384": {
+   "title": "Milk King, Ocean Beach"
+  },
+  "1091386": {
+   "title": "Brewtiful Coffee Co., Capri"
+  },
+  "1091388": {
+   "title": "Homeslice, Ocean Beach"
+  },
+  "1091389": {
+   "title": "VIVI'S Vegan Deli & Bakery"
+  },
+  "1091390": {
+   "title": "Mamma Cita's Café, Tequesta"
+  },
+  "1091393": {
+   "title": "Tasty Temaki, Tequesta"
+  },
+  "1091394": {
+   "title": "Mezzasega Espresso, Tequesta"
+  },
+  "1091396": {
+   "title": "Los Bollos, Tequesta"
+  },
+  "1091397": {
+   "title": "Spin-Itch!, Tequesta"
+  },
+  "1091400": {
+   "title": "Milk King, Ocean Beach"
+  },
+  "1091401": {
+   "title": "Tasty Temaki, Ocean Beach"
+  },
+  "1091403": {
+   "title": "Milk King, Peacock Bay"
+  },
+  "1091405": {
+   "title": "Los Bollos, Peacock Bay"
+  },
+  "1091409": {
+   "title": "Milk King, Ocean Beach"
+  },
+  "1091414": {
+   "desc": "**Ausstattung:**\n- Geldautomat"
+  },
+  "1091417": {
+   "title": "Thrillbilly Mud Club, Getränkezelt"
+  },
+  "1091418": {
+   "title": "Thrillbilly Mud Club, Bar"
+  },
+  "1091419": {
+   "desc": "**Ausstattung:**\n- Getränke\n- Billardtisch\n- Spielautomat"
+  },
+  "1091420": {
+   "desc": "**Ausstattung:**\n- Getränke\n- Billardtisch\n- Spielautomat"
+  },
+  "1091421": {
+   "desc": "**Ausstattung:**\n- Spielautomat"
+  },
+  "1091422": {
+   "title": "Conch King, Outdoor-Bar"
+  },
+  "1091424": {
+   "desc": "**Ausstattung:**\n- Billardtisch"
+  },
+  "1091430": {
+   "desc": "**Ausstattung:**\n- Geldautomat"
+  },
+  "1091432": {
+   "title": "Future Leonida Art Museum, Bar"
+  },
+  "1091434": {
+   "title": "Brandy Carmine Hotel, Poolbar"
+  },
+  "1091437": {
+   "title": "Jagua Club, Lounge"
+  },
+  "1091441": {
+   "title": "Wildland Zoo, Strandbar"
+  },
+  "1091443": {
+   "title": "Hotel Sapphire, Lounge-Bar"
+  },
+  "1091444": {
+   "title": "Zaffre, Poolbar"
+  },
+  "1091445": {
+   "title": "Spicy Mermaid, Outdoor-Bar"
+  },
+  "1091446": {
+   "title": "Hotel Sapphire, Poolbar"
+  },
+  "1091447": {
+   "title": "Beach Rose Apartments, Poolbar"
+  },
+  "1091450": {
+   "title": "La Villette, Poolbar"
+  },
+  "1091451": {
+   "title": "La Villette, Rooftop-Bar"
+  },
+  "1091454": {
+   "title": "High Tide Hotel, Rooftop-Bar"
+  },
+  "1091455": {
+   "title": "High Tide Hotel, Restaurant"
+  },
+  "1091456": {
+   "title": "High Tide Hotel, Poolbar"
+  },
+  "1091457": {
+   "title": "Hotel Valetta, Poolbar"
+  },
+  "1091458": {
+   "title": "Albany Hotel, Poolbar"
+  },
+  "1091459": {
+   "title": "Albany Hotel, Outdoor-Bar"
+  },
+  "1091460": {
+   "title": "Rico Huxley Hotels, Rooftop-Bar"
+  },
+  "1091461": {
+   "title": "Rico Huxley Hotels, Poolbar"
+  },
+  "1091462": {
+   "title": "Beach Rose Apartments, Poolbar"
+  },
+  "1091463": {
+   "title": "Y Hotel, Lobbybar"
+  },
+  "1091465": {
+   "title": "Neo Paloma, Rooftop-Bar"
+  },
+  "1091467": {
+   "title": "Y Hotel, Outdoor-Bar"
+  },
+  "1091468": {
+   "title": "The Emerald, Rooftop-Bar"
+  },
+  "1091469": {
+   "title": "Ocean West, Poolbar"
+  },
+  "1091470": {
+   "title": "Vice Seven Condominiums, Bar"
+  },
+  "1091472": {
+   "title": "Crystal Beach Club, Outdoor-Bar"
+  },
+  "1091474": {
+   "title": "Hamilton Hotel, Rooftop-Bar"
+  },
+  "1091475": {
+   "title": "Vesper, Rooftop-Bar"
+  },
+  "1091477": {
+   "title": "Harrison Harbor, Rooftop-Bar"
+  },
+  "1091478": {
+   "title": "Calique, Rooftop-Bar"
+  },
+  "1091479": {
+   "title": "Calique, Rooftop-Poolbar"
+  },
+  "1091480": {
+   "title": "The Shores, Poolbar"
+  },
+  "1091481": {
+   "title": "Golden Sands, Poolbar"
+  },
+  "1091482": {
+   "title": "Ocean Bay Apartments, Rooftop-Bar"
+  },
+  "1091483": {
+   "title": "Cirque De Cuisine"
+  },
+  "1091484": {
+   "title": "Grand Majestic, Lobbybar"
+  },
+  "1091485": {
+   "title": "Glamis Hotel, Rooftop-Bar"
+  },
+  "1091486": {
+   "title": "Ocean View, Rooftop-Bar"
+  },
+  "1091488": {
+   "title": "Ocean View, Poolbar"
+  },
+  "1091490": {
+   "title": "The Banana Hole, Hauptbar"
+  },
+  "1091492": {
+   "title": "Akio Hotel, Poolbar"
+  },
+  "1091499": {
+   "title": "The Sumerian, Poolbar"
+  },
+  "1091500": {
+   "title": "The Fitz-Gerald, Rooftop-Bar"
+  },
+  "1091501": {
+   "title": "Romeo Cole, Strandbar"
+  },
+  "1091502": {
+   "title": "Romeo Cole, Cocktailhütte"
+  },
+  "1091503": {
+   "title": "Romeo Cole, Restaurantbar"
+  },
+  "1091504": {
+   "title": "Peacock Bay North Tower, Rooftop-Bar"
+  },
+  "1091506": {
+   "title": "Peacock Bay South Tower, Rooftop-Bar"
+  },
+  "1091507": {
+   "title": "Acai Dreams, Rooftop-Poolbar"
+  },
+  "1091508": {
+   "title": "Acai Dreams, Indoor-Bar"
+  },
+  "1091510": {
+   "title": "Acai Dreams, Rooftop-Bar"
+  },
+  "1091511": {
+   "title": "Acai Dreams, Rooftop-Bar"
+  },
+  "1091512": {
+   "title": "Acai Dreams, VIP-Balkonbar"
+  },
+  "1091513": {
+   "title": "Barra Rosa, Getränkestand"
+  },
+  "1091514": {
+   "title": "Acai Dreams, VIP-Bar"
+  },
+  "1091515": {
+   "title": "Barra Rosa, Poolbar"
+  },
+  "1091517": {
+   "title": "Vice Rowing Club, Balkonbar"
+  },
+  "1091520": {
+   "title": "Paradise-Wohnmobilpark-Bar"
+  },
+  "1091523": {
+   "desc": "**Ausstattung:**\n- Spielautomat\n- Billardtisch"
+  },
+  "1091524": {
+   "title": "The Rusty Anchor, Outdoor-Bar"
+  },
+  "1091525": {
+   "desc": "**Ausstattung:**\n- Getränke\n- Umkleide\n- Billardtisch\n- Spielautomat\n- Geldautomat"
+  },
+  "1091527": {
+   "desc": "**Ausstattung:**\n- Getränke\n- Billardtisch"
+  },
+  "1091529": {
+   "title": "The Wonder Whale, Picknickplatz"
+  },
+  "1091530": {
+   "title": "Crastenburg Hotel, Poolbar"
+  },
+  "1091533": {
+   "title": "Erdnussstand"
+  },
+  "1091536": {
+   "title": "Produkte aus Eigenanbau"
+  },
+  "1091537": {
+   "title": "Erfrischungsstand"
+  },
+  "1091538": {
+   "title": "Chihuahua Hotdogs, Emerald Springs"
+  },
+  "1091539": {
+   "title": "Orangensaftstand"
+  },
+  "1091541": {
+   "title": "Saftstand"
+  },
+  "1091542": {
+   "title": "Obst- und Gemüsestand"
+  },
+  "1091543": {
+   "title": "Weinstand"
+  },
+  "1091544": {
+   "title": "Obst- und Gemüsestand"
+  },
+  "1091545": {
+   "title": "Erdnussstand"
+  },
+  "1091546": {
+   "title": "Kaffeestand"
+  },
+  "1091547": {
+   "title": "Obst- und Gemüsestand"
+  },
+  "1091548": {
+   "title": "The Toss Spot, Decor District"
+  },
+  "1091549": {
+   "title": "Burgerstand"
+  },
+  "1091550": {
+   "title": "Saftstand"
+  },
+  "1091551": {
+   "title": "Weinstand"
+  },
+  "1091552": {
+   "title": "Backwarenstand"
+  },
+  "1091555": {
+   "title": "Crust Fund, Stockyard"
+  },
+  "1091557": {
+   "title": "Erdnussstand"
+  },
+  "1091561": {
+   "title": "Obststände, Flohmarkt"
+  },
+  "1091563": {
+   "title": "Chihuahua Hotdogs, Balsero"
+  },
+  "1091565": {
+   "title": "Flohmarkt (Grillstand)"
+  },
+  "1091568": {
+   "title": "La Sombrilla, Washington Beach"
+  },
+  "1091569": {
+   "title": "Erfrischungsstand"
+  },
+  "1091571": {
+   "title": "Crust Fund, Downtown"
+  },
+  "1091572": {
+   "title": "Basic Beach, Washington Beach"
+  },
+  "1091573": {
+   "title": "Volcano Coffee Co., Salton"
+  },
+  "1091574": {
+   "title": "Tamarro, Washington Beach"
+  },
+  "1091575": {
+   "title": "Chihuahua Hotdogs, Downtown"
+  },
+  "1091576": {
+   "title": "Big City Coconuts, Waxman Island"
+  },
+  "1091578": {
+   "title": "Chihuahua Hotdogs, Waxman Island"
+  },
+  "1091583": {
+   "title": "Cody's Famous Fresh Road Grill – Gellhorn"
+  },
+  "1091585": {
+   "title": "Brodies Snack Bar, Downtown"
+  },
+  "1091590": {
+   "title": "Chihuahua Hotdogs, Downtown"
+  },
+  "1091591": {
+   "title": "Thrillbilly Mud Club, Grillzelt"
+  },
+  "1091592": {
+   "title": "Juice Hut, Washington Beach"
+  },
+  "1091593": {
+   "title": "La Sombrilla, Washington Beach"
+  },
+  "1091594": {
+   "title": "Basic Beach, Washington Beach"
+  },
+  "1091596": {
+   "title": "Y Hotel, Strandbar"
+  },
+  "1091599": {
+   "title": "Juice Hut, Ocean Beach"
+  },
+  "1091600": {
+   "title": "Chihuahua Hotdogs, Salton"
+  },
+  "1091601": {
+   "title": "Basic Beach, Ocean Beach"
+  },
+  "1091602": {
+   "title": "Juice Hut, Ocean Beach"
+  },
+  "1091603": {
+   "title": "Erfrischungsstand"
+  },
+  "1091605": {
+   "title": "Basic Beach, Ocean Beach"
+  },
+  "1091607": {
+   "title": "La Sombrilla, Ocean Beach"
+  },
+  "1091608": {
+   "title": "Chihuahua Hotdogs, Southside"
+  },
+  "1091610": {
+   "title": "Juice Hut, Ocean Beach"
+  },
+  "1091611": {
+   "title": "Tamarro, Ocean Beach"
+  },
+  "1091612": {
+   "title": "Brodies Snack Bar, Catalan Key"
+  },
+  "1091617": {
+   "title": "Chihuahua Hotdogs, Grassrivers"
+  },
+  "1091618": {
+   "title": "Handtücher & Erfrischungen"
+  },
+  "1091619": {
+   "title": "Fruchtsaftstand"
+  },
+  "1091620": {
+   "title": "Obst- und Gemüsestand"
+  },
+  "1091621": {
+   "title": "Erdnussstand"
+  },
+  "1091626": {
+   "title": "Lucky Longhorn"
+  },
+  "1091627": {
+   "title": "Chihuahua Hotdogs, Key Lento"
+  },
   "1096599": {
    "title": "Geldautomat (abschleppbar)"
   },
@@ -4195,6 +4719,45 @@
   },
   "1096685": {
    "title": "ShoreFront, Watson Bay"
+  },
+  "1096692": {
+   "title": "La Costa, Poolbar"
+  },
+  "1096693": {
+   "title": "The Pier Hotel, Poolbar"
+  },
+  "1096694": {
+   "title": "VYB, Bar"
+  },
+  "1096695": {
+   "title": "Doigt d'Or, Lobbybar"
+  },
+  "1096700": {
+   "title": "The Toss Spot, Capri"
+  },
+  "1096705": {
+   "title": "Erdnussstand"
+  },
+  "1096706": {
+   "title": "Erdnussstand"
+  },
+  "1096708": {
+   "title": "Erdnussstand"
+  },
+  "1096709": {
+   "title": "Big City Coconuts, Waning Sands"
+  },
+  "1096710": {
+   "title": "Brodies Snack Bar, Waning Sands"
+  },
+  "1096714": {
+   "title": "Fruchtsaftstand"
+  },
+  "1096717": {
+   "title": "Cody's Famous Fresh Road Grill – Ambrosia"
+  },
+  "1096719": {
+   "title": "Erdnussstand"
   },
   "1096720": {
    "title": "Ladestation"
