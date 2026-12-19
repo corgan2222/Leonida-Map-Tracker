@@ -4,8 +4,10 @@
   "ATM": "Geldautomat",
   "ATM (Towable)": "Geldautomat (abschleppbar)",
   "All-Terrain": "All-Terrain",
+  "Ambrosia Raceway": "Ambrosia Raceway",
   "America's Next Top Hooker": "America's Next Top Hooker",
   "Ammu-Nation": "Ammu-Nation",
+  "Animal Crackers": "Animal Crackers",
   "Arcade Machine": "Arcade-Automat",
   "Armchair": "Sessel",
   "B.A.M. Backyard Wrestling": "B.A.M. Backyard Wrestling",
@@ -47,12 +49,15 @@
   "Fridge": "Kühlschrank",
   "Garage": "Garage",
   "Gas Station": "Tankstelle",
+  "Gellhorn Raceway": "Gellhorn Raceway",
   "Girly Pop": "Girly Pop",
   "Gold Doubloon": "Golddublone",
   "Golf Course": "Golfplatz",
   "Gym": "Fitnessstudio",
   "Hair & Beauty": "Haar & Kosmetik",
+  "Hamlet Boone Speedway": "Hamlet Boone Speedway",
   "High-End Jewelry Store": "Edeljuwelier",
+  "Hit 'n' Run VC": "Hit 'n' Run VC",
   "Hot Rods": "Hot Rods",
   "Jack of Hearts": "Jack of Hearts",
   "Jason's Magazine Style": "Jasons Magazinstyles",
@@ -94,6 +99,8 @@
   "Pool Table": "Billardtisch",
   "Purchasable Garage": "Kaufbare Garage",
   "Race Bikes": "Rennmotorräder",
+  "Racing Challenge": "Rennherausforderung",
+  "Racing Introduction": "Einführung ins Rennfahren",
   "Randy Vehicle": "Fahrzeug für Randy",
   "Rare Vehicle": "Seltenes Fahrzeug",
   "Rental Vehicle": "Mietfahrzeug",
@@ -114,8 +121,10 @@
   "TV": "Fernseher",
   "Tattoos": "Tattoos",
   "Thrift": "Secondhandladen",
+  "Thrillbilly Mud Club": "Thrillbilly Mud Club",
   "Throwback": "Throwback",
   "Tire": "Reifen",
+  "Top Fun Drones": "Top-Fun-Drohnen",
   "Topper": "Topper",
   "Train Station": "Bahnhof",
   "Ultra-Luxe": "Ultra-Luxe",
@@ -141,6 +150,7 @@
   "Food & Drink": "Essen & Trinken",
   "Kenton's Treasures": "Kentons Schätze",
   "Points of Interest": "Interessante Orte",
+  "Racing": "Rennen",
   "Robberies": "Überfälle",
   "Sports": "Sport",
   "Standout Vehicles": "Außergewöhnliche Fahrzeuge",
@@ -7451,6 +7461,347 @@
   "1091718": {
    "desc": "**Ort:** Scanne das mittlere Gebäude mit der Glocke in den Ruinen eines Amphitheaters im Osten des Mount Kalaga National Park."
   },
+  "1091719": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 00:15.000\n- Silber: 00:20.000\n- Bronze: 00:35.000",
+   "title": "Ambrosia Raceway – Zeitrennen"
+  },
+  "1091720": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 00:11.000\n- Silber: 00:15.000\n- Bronze: 00:20.000",
+   "title": "Gellhorn Raceway – Zeitrennen: Dragway"
+  },
+  "1091721": {
+   "desc": "**Streckenposten:** Beau\n**Zu schlagende Zeit:** 01:00.00",
+   "title": "Gellhorn Raceway – Einführung"
+  },
+  "1091722": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 03:15.000\n- Silber: 03:45.000\n- Bronze: 04:15.000",
+   "title": "Gellhorn Raceway – Zeitrennen"
+  },
+  "1091723": {
+   "desc": "**Art:** Stuntrennen\n**Medaillen:**\n- Gold: 3,000\n- Silber: 2,000\n- Bronze: 1,000",
+   "title": "Hamlet – Stuntrennen: BMX"
+  },
+  "1091724": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 00:21.000\n- Silber: 00:32.000\n- Bronze: 00:55.000",
+   "title": "Boone Speedway – Zeitrennen"
+  },
+  "1091725": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 01:05.000\n- Silber: 01:15.000\n- Bronze: 01:25.000",
+   "title": "Mount Kalaga – Radzeitrennen"
+  },
+  "1091726": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 00:20.000\n- Silber: 00:30.000\n- Bronze: 01:00.000",
+   "title": "Thrillbilly Mud Club – Zeitrennen: Hill Climb"
+  },
+  "1091727": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 00:32.000\n- Silber: 00:45.000\n- Bronze: 01:00.000",
+   "title": "Thrillbilly Mud Club – Zeitrennen: Sumpf"
+  },
+  "1091728": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 00:08.000\n- Silber: 00:10.000\n- Bronze: 00:12.000",
+   "title": "Thrillbilly Mud Club – Zeitrennen: Dragster"
+  },
+  "1091729": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 00:20.000\n- Silber: 00:25.000\n- Bronze: 00:30.000",
+   "title": "Thrillbilly Mud Club – Zeitrennen: Ovalstrecke"
+  },
+  "1091730": {
+   "desc": "**Art:** Stuntrennen\n**Medaillen:**\n- Gold: 1,600\n- Silber: 800\n- Bronze: 400",
+   "title": "Thrillbilly Mud Club – Stuntrennen: Zeit in der Luft"
+  },
+  "1091731": {
+   "desc": "**Art:** Zeitrennen\n**Medaillen:**\n- Gold: 02:45.000\n- Silber: 03:15.000\n- Bronze: 04:00.000",
+   "title": "Thrillbilly Mud Club – Zeitrennen: Dirt Track"
+  },
+  "1091732": {
+   "desc": "**Art:** Stuntrennen\n**Medaillen:**\n- Gold: 3,000\n- Silber: 2,000\n- Bronze: 1,000",
+   "title": "Waning Sands – Stuntrennen: Motocross"
+  },
+  "1091733": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $190\n- Kapitel 3+: $380\n**Leihfahrzeug:** $150+\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,900\n- 2. Platz: $950\n- 3. Platz: $475\n- Kapitel 3+:\n- 1. Platz: $3,800\n- 2. Platz: $1,900\n- 3. Platz: $950\n**Runden:** 6\n**Fahrer:** 12\n**Fahrzeug:** Nur Leihfahrzeuge"
+  },
+  "1091734": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Leihfahrzeug:** $150+\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 8\n**Fahrer:** 12\n**Fahrzeug:** Nur Leihfahrzeuge"
+  },
+  "1091735": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $250\n- Kapitel 3+: $500\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780 Car\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,500\n- 2. Platz: $1,250\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n**Runden:** 5\n**Fahrer:** 16"
+  },
+  "1091736": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $250\n- Kapitel 3+: $500\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780 Car\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,500\n- 2. Platz: $1,250\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n**Runden:** 3\n**Fahrer:** 16"
+  },
+  "1091737": {
+   "desc": "**Rennen Nr.:** 3\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780 Car\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 3\n**Fahrer:** 16"
+  },
+  "1091738": {
+   "desc": "**Rennen Nr.:** 4\n**Einsatz:**\n- Kapitel 1 & 2: $375\n- Kapitel 3+: $750\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,750\n- 2. Platz: $1,875\n- 3. Platz: $938\n- Kapitel 3+:\n- 1. Platz: $7,500\n- 2. Platz: $3,750\n- 3. Platz: $1,875\n**Runden:** 2\n**Fahrer:** 16"
+  },
+  "1091739": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $400\n- Kapitel 3+: $800\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $4,000\n- 2. Platz: $2,000\n- 3. Platz: $1,000\n- Kapitel 3+:\n- 1. Platz: $8,000\n- 2. Platz: $4,000\n- 3. Platz: $2,000\n**Runden:** 3\n**Fahrer:** 16"
+  },
+  "1091740": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $500\n- Kapitel 3+: $1,000\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n- Kapitel 3+:\n- 1. Platz: $10,000\n- 2. Platz: $5,000\n- 3. Platz: $2,500\n**Runden:** 2\n**Fahrer:** 16"
+  },
+  "1091741": {
+   "desc": "**Rennen Nr.:** 3\n**Einsatz:**\n- Kapitel 1 & 2: $600\n- Kapitel 3+: $1,200\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $6,000\n- 2. Platz: $3,000\n- 3. Platz: $1,500\n- Kapitel 3+:\n- 1. Platz: $12,000\n- 2. Platz: $6,000\n- 3. Platz: $3,000\n**Runden:** 2\n**Fahrer:** 16"
+  },
+  "1091742": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $400\n- Kapitel 3+: $800\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $4,000\n- 2. Platz: $2,000\n- 3. Platz: $1,000\n- Kapitel 3+:\n- 1. Platz: $8,000\n- 2. Platz: $4,000\n- 3. Platz: $2,000\n**Runden:** 5\n**Fahrer:** 16"
+  },
+  "1091743": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $500\n- Kapitel 3+: $1,000\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n- Kapitel 3+:\n- 1. Platz: $10,000\n- 2. Platz: $5,000\n- 3. Platz: $2,500\n**Runden:** 3\n**Fahrer:** 16"
+  },
+  "1091744": {
+   "desc": "**Rennen Nr.:** 3\n**Einsatz:**\n- Kapitel 1 & 2: $600\n- Kapitel 3+: $1,200\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $6,000\n- 2. Platz: $3,000\n- 3. Platz: $1,500\n- Kapitel 3+:\n- 1. Platz: $12,000\n- 2. Platz: $6,000\n- 3. Platz: $3,000\n**Runden:** 2\n**Fahrer:** 16"
+  },
+  "1091745": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $190\n- Kapitel 3+: $380\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,900\n- 2. Platz: $950\n- 3. Platz: $475\n- Kapitel 3+:\n- 1. Platz: $3,800\n- 2. Platz: $1,900\n- 3. Platz: $950\n**Runden:** 5\n**Fahrer:** 12"
+  },
+  "1091746": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $150\n- Kapitel 3+: $300\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 700-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,500\n- 2. Platz: $750\n- 3. Platz: $375\n- Kapitel 3+:\n- 1. Platz: $3,000\n- 2. Platz: $1,500\n- 3. Platz: $750\n**Runden:** 6\n**Fahrer:** 12"
+  },
+  "1091747": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $250\n- Kapitel 3+: $500\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,500\n- 2. Platz: $1,250\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n**Runden:** 2\n**Fahrer:** 8"
+  },
+  "1091748": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091749": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $250\n- Kapitel 3+: $500\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,500\n- 2. Platz: $1,250\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n**Runden:** 1\n**Fahrer:** 8"
+  },
+  "1091750": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091751": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $400\n- Kapitel 3+: $800\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $4,000\n- 2. Platz: $2,000\n- 3. Platz: $1,000\n- Kapitel 3+:\n- 1. Platz: $8,000\n- 2. Platz: $4,000\n- 3. Platz: $2,000\n**Runden:** 1\n**Fahrer:** 8"
+  },
+  "1091752": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $500\n- Kapitel 3+: $1,000\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n- Kapitel 3+:\n- 1. Platz: $10,000\n- 2. Platz: $5,000\n- 3. Platz: $2,500\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091753": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $400\n- Kapitel 3+: $800\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $4,000\n- 2. Platz: $2,000\n- 3. Platz: $1,000\n- Kapitel 3+:\n- 1. Platz: $8,000\n- 2. Platz: $4,000\n- 3. Platz: $2,000\n**Runden:** 1\n**Fahrer:** 8"
+  },
+  "1091754": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $500\n- Kapitel 3+: $1,000\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n- Kapitel 3+:\n- 1. Platz: $10,000\n- 2. Platz: $5,000\n- 3. Platz: $2,500\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091755": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $150\n- Kapitel 3+: $300\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,500\n- 2. Platz: $750\n- 3. Platz: $375\n- Kapitel 3+:\n- 1. Platz: $3,000\n- 2. Platz: $1,500\n- 3. Platz: $750\n**Runden:** 2\n**Fahrer:** 12"
+  },
+  "1091756": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $190\n- Kapitel 3+: $380\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,900\n- 2. Platz: $950\n- 3. Platz: $475\n- Kapitel 3+:\n- 1. Platz: $3,800\n- 2. Platz: $1,900\n- 3. Platz: $950\n**Runden:** 2\n**Fahrer:** 12"
+  },
+  "1091757": {
+   "desc": "**Rennen Nr.:** 3\n**Einsatz:**\n- Kapitel 1 & 2: $250\n- Kapitel 3+: $500\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,500\n- 2. Platz: $1,250\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n**Runden:** 3\n**Fahrer:** 12"
+  },
+  "1091758": {
+   "desc": "**Rennen Nr.:** 4\n**Einsatz:**\n- Kapitel 1 & 2: $400\n- Kapitel 3+: $800\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $4,000\n- 2. Platz: $2,000\n- 3. Platz: $1,000\n- Kapitel 3+:\n- 1. Platz: $8,000\n- 2. Platz: $4,000\n- 3. Platz: $2,000\n**Runden:** 1\n**Fahrer:** 12"
+  },
+  "1091759": {
+   "desc": "**Rennen Nr.:** 5\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 2\n**Fahrer:** 12"
+  },
+  "1091760": {
+   "desc": "**Rennen Nr.:** 6\n**Einsatz:**\n- Kapitel 1 & 2: $600\n- Kapitel 3+: $1,200\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $6,000\n- 2. Platz: $3,000\n- 3. Platz: $1,500\n- Kapitel 3+:\n- 1. Platz: $12,000\n- 2. Platz: $6,000\n- 3. Platz: $3,000\n**Runden:** 1\n**Fahrer:** 12"
+  },
+  "1091761": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $190\n- Kapitel 3+: $380\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,900\n- 2. Platz: $950\n- 3. Platz: $475\n- Kapitel 3+:\n- 1. Platz: $3,800\n- 2. Platz: $1,900\n- 3. Platz: $950\n**Runden:** 3\n**Fahrer:** 8"
+  },
+  "1091762": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Leihwagen:** $100+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 4\n**Fahrer:** 8"
+  },
+  "1091763": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $250\n- Kapitel 3+: $500\n**Fahrzeugklasse:** 500-850\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,500\n- 2. Platz: $1,250\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n**Runden:** 1\n**Fahrer:** 4"
+  },
+  "1091764": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Fahrzeugklasse:** 500-850\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 1\n**Fahrer:** 4"
+  },
+  "1091765": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $500\n- Kapitel 3+: $1,000\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n- Kapitel 3+:\n- 1. Platz: $10,000\n- 2. Platz: $5,000\n- 3. Platz: $2,500\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091766": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $600\n- Kapitel 3+: $1,200\n**Leihwagen:** $300+\n**Fahrzeugklasse:** 500-999\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $6,000\n- 2. Platz: $3,000\n- 3. Platz: $1,500\n- Kapitel 3+:\n- 1. Platz: $12,000\n- 2. Platz: $6,000\n- 3. Platz: $3,000\n**Runden:** 2\n**Fahrer:** 4"
+  },
+  "1091767": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $150\n- Kapitel 3+: $300\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,500\n- 2. Platz: $750\n- 3. Platz: $375\n- Kapitel 3+:\n- 1. Platz: $3,000\n- 2. Platz: $1,500\n- 3. Platz: $750\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091768": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $190\n- Kapitel 3+: $380\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $1,900\n- 2. Platz: $950\n- 3. Platz: $475\n- Kapitel 3+:\n- 1. Platz: $3,800\n- 2. Platz: $1,900\n- 3. Platz: $950\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091769": {
+   "desc": "**Rennen Nr.:** 3\n**Einsatz:**\n- Kapitel 1 & 2: $225\n- Kapitel 3+: $450\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,250\n- 2. Platz: $1,125\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $4,500\n- 2. Platz: $2,250\n- 3. Platz: $1,125\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091770": {
+   "desc": "**Rennen Nr.:** 1\n**Einsatz:**\n- Kapitel 1 & 2: $250\n- Kapitel 3+: $500\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-850\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $2,500\n- 2. Platz: $1,250\n- 3. Platz: $625\n- Kapitel 3+:\n- 1. Platz: $5,000\n- 2. Platz: $2,500\n- 3. Platz: $1,250\n**Runden:** 1\n**Fahrer:** 6"
+  },
+  "1091771": {
+   "desc": "**Rennen Nr.:** 2\n**Einsatz:**\n- Kapitel 1 & 2: $315\n- Kapitel 3+: $630\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-850\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,150\n- 2. Platz: $1,575\n- 3. Platz: $788\n- Kapitel 3+:\n- 1. Platz: $6,300\n- 2. Platz: $3,150\n- 3. Platz: $1,575\n**Runden:** 1\n**Fahrer:** 8"
+  },
+  "1091772": {
+   "desc": "**Art:** Ambrosia\n**Rennen Nr.:** 1\n**Zielzeit:** 02:03.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Captain O'Malley Marina"
+  },
+  "1091773": {
+   "desc": "**Art:** Ambrosia\n**Rennen Nr.:** 2\n**Zielzeit:** 02:02.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Allied Crystal"
+  },
+  "1091774": {
+   "desc": "**Art:** Ambrosia\n**Rennen Nr.:** 3\n**Zielzeit:** 01:55.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Waste Transfer Services"
+  },
+  "1091775": {
+   "desc": "**Art:** Balsero\n**Rennen Nr.:** 1\n**Zielzeit:** 01:29.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Navitrak"
+  },
+  "1091776": {
+   "desc": "**Art:** Balsero\n**Rennen Nr.:** 2\n**Zielzeit:** 01:27.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Apollo Aggregates"
+  },
+  "1091777": {
+   "desc": "**Art:** Balsero\n**Rennen Nr.:** 3\n**Zielzeit:** 01:08.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Tisha-Wocka Flea Market"
+  },
+  "1091778": {
+   "desc": "**Art:** Buckskin Swamp\n**Rennen Nr.:** 1\n**Zielzeit:** 01:24.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Kowaachobee Village"
+  },
+  "1091779": {
+   "desc": "**Art:** Buckskin Swamp\n**Rennen Nr.:** 2\n**Zielzeit:** 01:40.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Swampy Sal's Safari Park"
+  },
+  "1091780": {
+   "desc": "**Art:** Buckskin Swamp\n**Rennen Nr.:** 3\n**Zielzeit:** 01:48.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Camp Moonflower"
+  },
+  "1091781": {
+   "desc": "**Art:** Capri\n**Rennen Nr.:** 1\n**Zielzeit:** 01:50.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Capri Train Station"
+  },
+  "1091782": {
+   "desc": "**Art:** Capri\n**Rennen Nr.:** 2\n**Zielzeit:** 01:51.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Ravella Drive"
+  },
+  "1091783": {
+   "desc": "**Art:** Capri\n**Rennen Nr.:** 3\n**Zielzeit:** 02:01.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Capri Lake"
+  },
+  "1091784": {
+   "desc": "**Art:** Dalton Island\n**Rennen Nr.:** 1\n**Zielzeit:** 01:53.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Avarice Petroleum"
+  },
+  "1091785": {
+   "desc": "**Art:** Dalton Island\n**Rennen Nr.:** 2\n**Zielzeit:** 01:16.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – The Jamaica"
+  },
+  "1091786": {
+   "desc": "**Art:** Dalton Island\n**Rennen Nr.:** 3\n**Zielzeit:** 01:42.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Ivory Tower"
+  },
+  "1091787": {
+   "desc": "**Art:** Downtown\n**Rennen Nr.:** 1\n**Zielzeit:** 01:47.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Future Leonida Art Museum"
+  },
+  "1091788": {
+   "desc": "**Art:** Downtown\n**Rennen Nr.:** 2\n**Zielzeit:** 02:01.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Shoreline Market"
+  },
+  "1091789": {
+   "desc": "**Art:** Downtown\n**Rennen Nr.:** 3\n**Zielzeit:** 01:30.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Wildland Zoo"
+  },
+  "1091790": {
+   "desc": "**Art:** Draper Island\n**Rennen Nr.:** 1\n**Zielzeit:** 01:49.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Draper Island Terminal"
+  },
+  "1091791": {
+   "desc": "**Art:** Draper Island\n**Rennen Nr.:** 2\n**Zielzeit:** 01:44.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Draper Refinery East"
+  },
+  "1091792": {
+   "desc": "**Art:** Draper Island\n**Rennen Nr.:** 3\n**Zielzeit:** 01:51.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Draper Refinery West"
+  },
+  "1091793": {
+   "desc": "**Art:** Hamlet\n**Rennen Nr.:** 1\n**Zielzeit:** 01:31.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Deep Roots"
+  },
+  "1091794": {
+   "desc": "**Art:** Hamlet\n**Rennen Nr.:** 2\n**Zielzeit:** 01:26.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Power Station South"
+  },
+  "1091795": {
+   "desc": "**Art:** Hamlet\n**Rennen Nr.:** 3\n**Zielzeit:** 02:04.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Power Station North"
+  },
+  "1091796": {
+   "desc": "**Art:** Millport\n**Rennen Nr.:** 1\n**Zielzeit:** 01:31.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Millport"
+  },
+  "1091797": {
+   "desc": "**Art:** Millport\n**Rennen Nr.:** 2\n**Zielzeit:** 02:08.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Rushwood Logging"
+  },
+  "1091798": {
+   "desc": "**Art:** Millport\n**Rennen Nr.:** 3\n**Zielzeit:** 02:05.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Tallaloko Lakeside Resort"
+  },
+  "1091799": {
+   "desc": "**Art:** Moreau\n**Rennen Nr.:** 1\n**Zielzeit:** 01:03.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Abandoned Mining Pit"
+  },
+  "1091800": {
+   "desc": "**Art:** Moreau\n**Rennen Nr.:** 2\n**Zielzeit:** 01:21.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Adler Creek"
+  },
+  "1091801": {
+   "desc": "**Art:** Moreau\n**Rennen Nr.:** 3\n**Zielzeit:** 00:59.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – MacAlister Gold Mine"
+  },
+  "1091802": {
+   "desc": "**Art:** Port Gellhorn\n**Rennen Nr.:** 1\n**Zielzeit:** 01:28.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Manifest Canyon"
+  },
+  "1091803": {
+   "desc": "**Art:** Port Gellhorn\n**Rennen Nr.:** 2\n**Zielzeit:** 01:12.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Red Apple Orchard"
+  },
+  "1091804": {
+   "desc": "**Art:** Port Gellhorn\n**Rennen Nr.:** 3\n**Zielzeit:** 01:39.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Port Gellhorn"
+  },
+  "1091805": {
+   "desc": "**Art:** Vice Beach\n**Rennen Nr.:** 1\n**Zielzeit:** 01:30.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Leaf Links"
+  },
+  "1091806": {
+   "desc": "**Art:** Vice Beach\n**Rennen Nr.:** 2\n**Zielzeit:** 01:41.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Vice Regal Hotel"
+  },
+  "1091807": {
+   "desc": "**Art:** Vice Beach\n**Rennen Nr.:** 3\n**Zielzeit:** 02:00.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – St. Vitus Medical Center"
+  },
+  "1091808": {
+   "desc": "**Art:** Waning Sands\n**Rennen Nr.:** 1\n**Zielzeit:** 01:39.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Hot Skidz"
+  },
+  "1091809": {
+   "desc": "**Art:** Waning Sands\n**Rennen Nr.:** 2\n**Zielzeit:** 01:57.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Thundergolf"
+  },
+  "1091810": {
+   "desc": "**Art:** Waning Sands\n**Rennen Nr.:** 3\n**Zielzeit:** 01:52.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Evergreen Mall"
+  },
+  "1091811": {
+   "desc": "**Art:** Watson Bay\n**Rennen Nr.:** 1\n**Zielzeit:** 01:27.000\n**Belohnung:** $750",
+   "title": "Top-Fun-Drohnen – Leonida RC Raceway"
+  },
+  "1091812": {
+   "desc": "**Art:** Watson Bay\n**Rennen Nr.:** 2\n**Zielzeit:** 01:34.000\n**Belohnung:** $1,500",
+   "title": "Top-Fun-Drohnen – Watson Bay"
+  },
+  "1091813": {
+   "desc": "**Art:** Watson Bay\n**Rennen Nr.:** 3\n**Zielzeit:** 01:17.000\n**Belohnung:** $3,000",
+   "title": "Top-Fun-Drohnen – Marshland Animal Park"
+  },
   "1091814": {
    "desc": "**Ort:** Vor einem weißen Haus mit Flagge und einem Schild an der Vorderseite, an der Ecke von Beaumont Ave und Longship Dr in Watson Bay.\n**Buch:** The Wizard's Ruin: Loud Clap of the Night",
    "title": "Buchtausch 1"
@@ -13682,6 +14033,9 @@
   "1102855": {
    "desc": "**Ort:** Auf dem Nachttisch im Schlafzimmer im Obergeschoss der verschlossenen Blockhütte „Woodland Whisper“ im Tallaloko Resort",
    "title": "Angriff mit Fernsteuerung: Moderne Militärmemoiren"
+  },
+  "1102905": {
+   "desc": "**Rennen Nr.:** 5\n**Einsatz:**\n- Kapitel 1 & 2: $375\n- Kapitel 3+: $750\n**Leihwagen:** $150+\n**Fahrzeugklasse:** 500-780\n**Gewinn:**\n- Kapitel 1 & 2:\n- 1. Platz: $3,750\n- 2. Platz: $1,875\n- 3. Platz: $938\n- Kapitel 3+:\n- 1. Platz: $7,500\n- 2. Platz: $3,750\n- 3. Platz: $1,875\n**Runden:** 3\n**Fahrer:** 10"
   },
   "1109656": {
    "desc": "**Ort:** In einer verschlossenen Garage im Osten des Decor District\n**Sammlung:** Lowrider #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,550\n**Anmeldekosten:** $5,650\n**Art:** Limousine\n**Baujahr:** 1980er, restauriert\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Lowrider",
