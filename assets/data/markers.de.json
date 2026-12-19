@@ -5,22 +5,38 @@
   "Ammu-Nation": "Ammu-Nation",
   "Bank": "Bank",
   "Big Bank": "Große Bank",
+  "Bus Stop": "Bushaltestelle",
+  "Car Wash": "Autowaschanlage",
   "Club": "Club",
   "Contact": "Kontakt",
   "Convenience Store": "Minimarkt",
+  "Electric Charger": "Ladestation",
   "Fast Food": "Fastfood",
+  "Ferry Terminal": "Fährterminal",
+  "Garage": "Garage",
+  "Gas Station": "Tankstelle",
   "Gym": "Fitnessstudio",
   "High-End Jewelry Store": "Edeljuwelier",
   "Kitty Litter Lab": "Katzenstreulabor",
   "Liquor Store": "Spirituosenladen",
   "Low-End Jewelry Store": "Einfacher Juwelier",
+  "Mod Shop": "Tuningwerkstatt",
+  "Moses Vehicle": "Fahrzeug für Moses",
   "Pawn Shop": "Pfandleihhaus",
+  "Pay 'N' Spray": "Pay 'n' Spray",
   "Payday Loans": "Payday Loans",
-  "Safe": "Tresor"
+  "Purchasable Garage": "Kaufbare Garage",
+  "Randy Vehicle": "Fahrzeug für Randy",
+  "Rare Vehicle": "Seltenes Fahrzeug",
+  "Rental Vehicle": "Mietfahrzeug",
+  "Safe": "Tresor",
+  "Train Station": "Bahnhof",
+  "Wyman's Untowables": "Wymans Autoteile"
  },
  "groups": {
   "Points of Interest": "Interessante Orte",
-  "Robberies": "Überfälle"
+  "Robberies": "Überfälle",
+  "Vehicles": "Fahrzeuge"
  },
  "language": "de",
  "markers": {
@@ -1763,6 +1779,1829 @@
    "desc": "**Ort:** Direkt links hinter dem südöstlichen Haupteingang des Carter Mining Boathouse. Dieser verschlossene Tresor ist der wertvolle Gegenstand der illegalen Operation im Carter Mining Boathouse.",
    "title": "Verschlossener Tresor – Carter Mining Boathouse"
   },
+  "1090601": {
+   "title": "Pay 'n' Spray, Downtown"
+  },
+  "1090602": {
+   "title": "Pay 'n' Spray, Waxman Island"
+  },
+  "1090603": {
+   "title": "Pay 'n' Spray, Balsero"
+  },
+  "1090604": {
+   "title": "Pay 'n' Spray, La Perle"
+  },
+  "1090605": {
+   "title": "Pay 'n' Spray, Salton"
+  },
+  "1090606": {
+   "title": "Pay 'n' Spray, Stockyard"
+  },
+  "1090607": {
+   "title": "Pay 'n' Spray, Ocean Beach"
+  },
+  "1090608": {
+   "title": "Pay 'n' Spray, Washington Beach"
+  },
+  "1090609": {
+   "title": "Pay 'n' Spray, West Vice-Dale County"
+  },
+  "1090610": {
+   "title": "Pay 'n' Spray, Waning Sands"
+  },
+  "1090611": {
+   "title": "Pay 'n' Spray, Hamlet"
+  },
+  "1090612": {
+   "title": "Pay 'n' Spray, Ambrosia"
+  },
+  "1090613": {
+   "title": "Pay 'n' Spray, Watson Bay"
+  },
+  "1090614": {
+   "title": "Pay 'n' Spray, Grassrivers"
+  },
+  "1090615": {
+   "title": "Pay 'n' Spray, Key Lento"
+  },
+  "1090616": {
+   "title": "Pay 'n' Spray, Millport"
+  },
+  "1090617": {
+   "title": "Pay 'n' Spray, Port Gellhorn"
+  },
+  "1090618": {
+   "title": "Pay 'n' Spray, Grayson"
+  },
+  "1090619": {
+   "title": "Pay 'n' Spray, Southwind"
+  },
+  "1090620": {
+   "desc": "**Spezialgebiet:** Retro\n**Ausstattung:**\n- Umkleide"
+  },
+  "1090621": {
+   "desc": "**Spezialgebiet:** Sportmotorräder"
+  },
+  "1090622": {
+   "desc": "**Spezialgebiet:** Luxus"
+  },
+  "1090623": {
+   "desc": "**Spezialgebiet:** Lowrider"
+  },
+  "1090624": {
+   "desc": "**Spezialgebiet:** Tuning"
+  },
+  "1090625": {
+   "desc": "**Spezialgebiet:** Donks"
+  },
+  "1090626": {
+   "desc": "**Spezialgebiet:** Muscle"
+  },
+  "1090627": {
+   "desc": "**Spezialgebiet:** Vinyl\n**Ausstattung:**\n- Umkleide"
+  },
+  "1090628": {
+   "desc": "**Spezialgebiet:** Hot Rods"
+  },
+  "1090629": {
+   "desc": "**Spezialgebiet:** Rennsport"
+  },
+  "1090630": {
+   "desc": "**Spezialgebiet:** Dirtbikes\n**Ausstattung:**\n- Umkleide"
+  },
+  "1090631": {
+   "desc": "**Spezialgebiet:** Offroad"
+  },
+  "1090632": {
+   "desc": "**Spezialgebiet:** Offroad"
+  },
+  "1090633": {
+   "desc": "**Spezialgebiet:** Chopper"
+  },
+  "1090634": {
+   "title": "247 Gas, Key Lento"
+  },
+  "1090635": {
+   "title": "Arrow Gas, Hamlet"
+  },
+  "1090636": {
+   "title": "Globe Oil Gas, Hamlet"
+  },
+  "1090637": {
+   "title": "LTD Gas, Hamlet"
+  },
+  "1090638": {
+   "title": "Xero Gas, Hamlet"
+  },
+  "1090639": {
+   "title": "Xero Gas, Southside"
+  },
+  "1090640": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Globe Oil Gas, Watson Bay"
+  },
+  "1090641": {
+   "title": "Xero Gas, Grassrivers"
+  },
+  "1090642": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "RON Gas, Southside"
+  },
+  "1090643": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Xero Gas, Southwind"
+  },
+  "1090644": {
+   "title": "Xero Gas, Tequesta"
+  },
+  "1090645": {
+   "title": "Arrow Gas, VCIA"
+  },
+  "1090646": {
+   "title": "Xero Gas, Salton"
+  },
+  "1090647": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "RON Gas, Salton"
+  },
+  "1090648": {
+   "title": "RON Gas, Little Cuba"
+  },
+  "1090649": {
+   "title": "247 Gas, West Vice-Dale County"
+  },
+  "1090650": {
+   "title": "Xero Gas, Grassrivers"
+  },
+  "1090652": {
+   "title": "Globe Oil Gas, Crosstown"
+  },
+  "1090653": {
+   "title": "Xero Gas, Buckskin Swamp"
+  },
+  "1090654": {
+   "title": "RON Gas, Balsero"
+  },
+  "1090655": {
+   "title": "Xero Gas, Buckskin Swamp"
+  },
+  "1090657": {
+   "title": "Xero Gas, Rockridge"
+  },
+  "1090658": {
+   "title": "RON Gas, Balsero"
+  },
+  "1090659": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Xero Gas, Crosstown"
+  },
+  "1090660": {
+   "title": "Xero Gas, Capri"
+  },
+  "1090661": {
+   "title": "LTD Gas, Ocean Beach"
+  },
+  "1090662": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Arrow Gas, La Perle"
+  },
+  "1090663": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Xero Gas, South Kelly County"
+  },
+  "1090664": {
+   "title": "Xero Gas, La Perle"
+  },
+  "1090665": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "LTD Gas, Capri"
+  },
+  "1090666": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "RON Gas, Bayside"
+  },
+  "1090668": {
+   "title": "Xero Gas, Belville"
+  },
+  "1090669": {
+   "title": "Arrow Gas, Decor District"
+  },
+  "1090670": {
+   "title": "247 Gas, Belville"
+  },
+  "1090671": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "RON Gas, Washington Beach"
+  },
+  "1090672": {
+   "title": "247 Gas, Emerald Springs"
+  },
+  "1090673": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Arrow Gas, Belville"
+  },
+  "1090674": {
+   "title": "Alpha Gas, Belville"
+  },
+  "1090675": {
+   "title": "Xero Gas, Washington Beach"
+  },
+  "1090676": {
+   "desc": "**Ausstattung:**\n- Geldautomat"
+  },
+  "1090677": {
+   "title": "Alpha Gas, Gellhorn"
+  },
+  "1090679": {
+   "title": "Xero Gas, Ambrosia"
+  },
+  "1090681": {
+   "title": "Xero Gas, Waning Sands"
+  },
+  "1090682": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Arrow Gas, Waning Sands"
+  },
+  "1090683": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Arrow Gas, Port Gellhorn"
+  },
+  "1090685": {
+   "title": "247 Gas, Millport"
+  },
+  "1090686": {
+   "desc": "**Ausstattung:**\n- Geldautomat",
+   "title": "Xero Gas, Millport"
+  },
+  "1090688": {
+   "title": "Globe Oil Gas, Grayson"
+  },
+  "1090689": {
+   "title": "247 Gas, West Kalaga"
+  },
+  "1090691": {
+   "title": "Xero Car Wash, Southside"
+  },
+  "1090693": {
+   "title": "RON Car Wash, Salton"
+  },
+  "1090694": {
+   "title": "RON Car Wash, Balsero"
+  },
+  "1090695": {
+   "title": "Xero Car Wash, La Perle"
+  },
+  "1090696": {
+   "title": "RON Car Wash, Bayside"
+  },
+  "1090697": {
+   "title": "Ladestation"
+  },
+  "1090698": {
+   "title": "Ladestation"
+  },
+  "1090699": {
+   "title": "Ladestation"
+  },
+  "1090700": {
+   "title": "Ladestation"
+  },
+  "1090701": {
+   "title": "Ladestation"
+  },
+  "1090702": {
+   "title": "Ladestation"
+  },
+  "1090703": {
+   "title": "Ladestation"
+  },
+  "1090704": {
+   "title": "Ladestation"
+  },
+  "1090705": {
+   "title": "Ladestation"
+  },
+  "1090706": {
+   "title": "Ladestation"
+  },
+  "1090707": {
+   "title": "Ladestation"
+  },
+  "1090708": {
+   "title": "Ladestation"
+  },
+  "1090709": {
+   "title": "Ladestation"
+  },
+  "1090710": {
+   "title": "Ladestation"
+  },
+  "1090711": {
+   "title": "Ladestation"
+  },
+  "1090712": {
+   "title": "Ladestation"
+  },
+  "1090713": {
+   "title": "Ladestation"
+  },
+  "1090714": {
+   "title": "Ladestation"
+  },
+  "1090715": {
+   "title": "Ladestation"
+  },
+  "1090716": {
+   "title": "Ladestation"
+  },
+  "1090717": {
+   "title": "Ladestation"
+  },
+  "1090718": {
+   "title": "Ladestation"
+  },
+  "1090719": {
+   "title": "Ladestation"
+  },
+  "1090720": {
+   "title": "Ladestation"
+  },
+  "1090721": {
+   "title": "Ladestation"
+  },
+  "1090722": {
+   "title": "Ladestation"
+  },
+  "1090723": {
+   "title": "Ladestation"
+  },
+  "1090724": {
+   "title": "Ladestation"
+  },
+  "1090725": {
+   "title": "Ladestation"
+  },
+  "1090726": {
+   "title": "Ladestation"
+  },
+  "1090727": {
+   "title": "Ladestation"
+  },
+  "1090728": {
+   "title": "Ladestation"
+  },
+  "1090729": {
+   "title": "Ladestation"
+  },
+  "1090730": {
+   "title": "Ladestation"
+  },
+  "1090731": {
+   "title": "Ladestation"
+  },
+  "1090732": {
+   "title": "Ladestation"
+  },
+  "1090733": {
+   "title": "Ladestation"
+  },
+  "1090734": {
+   "title": "Ladestation"
+  },
+  "1090735": {
+   "title": "Ladestation"
+  },
+  "1090736": {
+   "title": "Ladestation"
+  },
+  "1090737": {
+   "title": "Ladestation"
+  },
+  "1090738": {
+   "title": "Ladestation"
+  },
+  "1090739": {
+   "title": "Ladestation"
+  },
+  "1090740": {
+   "title": "Ladestation"
+  },
+  "1090741": {
+   "title": "Ladestation"
+  },
+  "1090742": {
+   "title": "Ladestation"
+  },
+  "1090743": {
+   "title": "Ladestation"
+  },
+  "1090744": {
+   "title": "Ladestation"
+  },
+  "1090745": {
+   "title": "Ladestation"
+  },
+  "1090746": {
+   "title": "Ladestation"
+  },
+  "1090747": {
+   "title": "Ladestation"
+  },
+  "1090748": {
+   "title": "Ladestation"
+  },
+  "1090749": {
+   "title": "Ladestation"
+  },
+  "1090750": {
+   "title": "Ladestation"
+  },
+  "1090751": {
+   "title": "Ladestation"
+  },
+  "1090752": {
+   "title": "Ladestation"
+  },
+  "1090753": {
+   "title": "Ladestation"
+  },
+  "1090754": {
+   "title": "Ladestation"
+  },
+  "1090755": {
+   "title": "Ladestation"
+  },
+  "1090756": {
+   "title": "Ladestation"
+  },
+  "1090757": {
+   "title": "Ladestation"
+  },
+  "1090758": {
+   "title": "Ladestation"
+  },
+  "1090759": {
+   "title": "Ladestation"
+  },
+  "1090760": {
+   "title": "Ladestation"
+  },
+  "1090761": {
+   "title": "Ladestation"
+  },
+  "1090762": {
+   "title": "Ladestation"
+  },
+  "1090763": {
+   "title": "Ladestation"
+  },
+  "1090764": {
+   "title": "Ladestation"
+  },
+  "1090765": {
+   "title": "Ladestation"
+  },
+  "1090766": {
+   "title": "Ladestation"
+  },
+  "1090767": {
+   "title": "Ladestation"
+  },
+  "1090768": {
+   "title": "Ladestation"
+  },
+  "1090769": {
+   "title": "Ladestation"
+  },
+  "1090770": {
+   "title": "Ladestation"
+  },
+  "1090771": {
+   "title": "Ladestation"
+  },
+  "1090772": {
+   "title": "Ladestation"
+  },
+  "1090773": {
+   "title": "Ladestation"
+  },
+  "1090774": {
+   "title": "Ladestation"
+  },
+  "1090775": {
+   "title": "Ladestation"
+  },
+  "1090776": {
+   "title": "Ladestation"
+  },
+  "1090777": {
+   "title": "Ladestation"
+  },
+  "1090778": {
+   "title": "Ladestation"
+  },
+  "1090779": {
+   "title": "Ladestation"
+  },
+  "1090780": {
+   "title": "Ladestation"
+  },
+  "1090781": {
+   "title": "Ladestation"
+  },
+  "1090782": {
+   "title": "Ladestation"
+  },
+  "1090783": {
+   "title": "Ladestation"
+  },
+  "1090784": {
+   "title": "Ladestation"
+  },
+  "1090785": {
+   "title": "Ladestation"
+  },
+  "1090786": {
+   "desc": "**Strecke:**\n- 69 - Salton nach Port Vice City"
+  },
+  "1090787": {
+   "desc": "**Strecke:**\n- 69 - Salton nach Port Vice City"
+  },
+  "1090788": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, B"
+  },
+  "1090789": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, A"
+  },
+  "1090790": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, D"
+  },
+  "1090791": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, C"
+  },
+  "1090792": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Harbor Sound Dr, B"
+  },
+  "1090793": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 420 - Rockridge nach Peacock Bay",
+   "title": "South Vice Ave, I"
+  },
+  "1090794": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero"
+  },
+  "1090795": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 420 - Rockridge nach Peacock Bay",
+   "title": "South Vice Ave, H"
+  },
+  "1090796": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, E"
+  },
+  "1090797": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key"
+  },
+  "1090798": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach"
+  },
+  "1090799": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "South Vice Ave, F"
+  },
+  "1090800": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1029 - Southside nach Washington Beach",
+   "title": "South Vice Ave, G"
+  },
+  "1090801": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "Mariner's Hwy, B"
+  },
+  "1090802": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- A55 - Downtown nach Balsero",
+   "title": "Mariner's Hwy, A"
+  },
+  "1090803": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 3rd St, A"
+  },
+  "1090804": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 2nd St, A"
+  },
+  "1090805": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "South Vice Ave – J"
+  },
+  "1090806": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Catalan Blvd, F"
+  },
+  "1090807": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Harbor Sound Dr, A"
+  },
+  "1090808": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- N02 - VCIA nach Washington Beach",
+   "title": "North Vice Ave, A"
+  },
+  "1090809": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1029 - Southside nach Washington Beach",
+   "title": "South Vice Ave, E"
+  },
+  "1090810": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero\n- N02 - VCIA nach Washington Beach",
+   "title": "NE 1st St, B"
+  },
+  "1090811": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "West Royale St, G"
+  },
+  "1090812": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 4th Ave, B"
+  },
+  "1090813": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach\n- 1618 - Decor District nach Washington Beach\n- A55 - Downtown nach Balsero\n- N02 - VCIA nach Washington Beach",
+   "title": "Catalan Blvd, G"
+  },
+  "1090814": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "West Royale St, F"
+  },
+  "1090815": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 4th Ave, A"
+  },
+  "1090816": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NE 1st St, A"
+  },
+  "1090817": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 5th Ave, H"
+  },
+  "1090818": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 4th St, A"
+  },
+  "1090819": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, B"
+  },
+  "1090820": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "Ocean Sound Rd, B"
+  },
+  "1090821": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1029 - Southside nach Washington Beach",
+   "title": "South Vice Ave, D"
+  },
+  "1090822": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "South Vice Ave, C"
+  },
+  "1090823": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, C"
+  },
+  "1090824": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "Gloriana Key Rd – A"
+  },
+  "1090825": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 5th Ave, G"
+  },
+  "1090826": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, A"
+  },
+  "1090827": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, B"
+  },
+  "1090828": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "I-97 – B"
+  },
+  "1090829": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Admiral Cswy – A"
+  },
+  "1090830": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Admiral Cswy – B"
+  },
+  "1090831": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, C"
+  },
+  "1090832": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, A"
+  },
+  "1090833": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, B"
+  },
+  "1090834": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key"
+  },
+  "1090835": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 1st Ave, A"
+  },
+  "1090836": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach\n- N02 - VCIA nach Washington Beach",
+   "title": "Catalan Blvd, H"
+  },
+  "1090837": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, D"
+  },
+  "1090838": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, D"
+  },
+  "1090839": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 5th Ave, F"
+  },
+  "1090840": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Admiral Dr, B"
+  },
+  "1090841": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, E"
+  },
+  "1090842": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "Gloriana Key Rd – B"
+  },
+  "1090843": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside"
+  },
+  "1090844": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Admiral Dr, A"
+  },
+  "1090845": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 1st Ave, B"
+  },
+  "1090846": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside"
+  },
+  "1090847": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, C"
+  },
+  "1090848": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, E"
+  },
+  "1090849": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach"
+  },
+  "1090850": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, D"
+  },
+  "1090851": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "South Vice Ave, B"
+  },
+  "1090852": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 5th Ave, C"
+  },
+  "1090853": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, F"
+  },
+  "1090854": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay"
+  },
+  "1090855": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, E"
+  },
+  "1090856": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 3rd St, C"
+  },
+  "1090857": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach\n- N02 - VCIA nach Washington Beach",
+   "title": "Catalan Blvd, I"
+  },
+  "1090858": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, F"
+  },
+  "1090859": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 5th Ave, B"
+  },
+  "1090860": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, F"
+  },
+  "1090861": {
+   "desc": "**Strecke:**\n- 69 - Salton nach Port Vice City",
+   "title": "West Royale St, D"
+  },
+  "1090862": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, G"
+  },
+  "1090863": {
+   "desc": "**Strecke:**\n- Keys Loop",
+   "title": "NW 18th Ave, A"
+  },
+  "1090864": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "West Royale St, C"
+  },
+  "1090865": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 1st Ave, A"
+  },
+  "1090866": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 3rd St, B"
+  },
+  "1090867": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach\n- 420 - Rockridge nach Peacock Bay",
+   "title": "South Vice Ave, A"
+  },
+  "1090868": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "NW 16th Ave, C"
+  },
+  "1090869": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "El Joven Blvd, A"
+  },
+  "1090870": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "El Joven Blvd, B"
+  },
+  "1090871": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 16th Ave, B"
+  },
+  "1090872": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "Westbrook Dr, G"
+  },
+  "1090873": {
+   "desc": "**Strecke:**\n- 69 - Salton nach Port Vice City",
+   "title": "NW 16th Ave, A"
+  },
+  "1090874": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "West Royale St, B"
+  },
+  "1090875": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, G"
+  },
+  "1090876": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, J"
+  },
+  "1090877": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, K"
+  },
+  "1090878": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 1032 - Balsero nach Southside",
+   "title": "NW 20th St, A"
+  },
+  "1090879": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "NW 20th St, B"
+  },
+  "1090880": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 1st Ave, B"
+  },
+  "1090881": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "NW 18th Ave, B"
+  },
+  "1090882": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, H"
+  },
+  "1090883": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "NE 1st Ave, D"
+  },
+  "1090884": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 5th Ave, A"
+  },
+  "1090885": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "SR-25 – E"
+  },
+  "1090886": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, I"
+  },
+  "1090887": {
+   "desc": "**Strecke:**\n- Keys Loop\n- State Loop",
+   "title": "NE 1st Ave – E"
+  },
+  "1090888": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Koko Blvd, A"
+  },
+  "1090889": {
+   "desc": "**Strecke:**\n- 420 - Rockridge nach Peacock Bay",
+   "title": "NW 4th Ave, I"
+  },
+  "1090890": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Delphino Cir, A"
+  },
+  "1090891": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero\n- 69 - Salton nach Port Vice City",
+   "title": "SR-25, C"
+  },
+  "1090892": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach\n- 420 - Rockridge nach Peacock Bay",
+   "title": "SW 3rd Ave, D"
+  },
+  "1090893": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Koko Blvd, B"
+  },
+  "1090894": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 19th St, C"
+  },
+  "1090895": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Delphino Cir, B"
+  },
+  "1090896": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Thompson Ave, B"
+  },
+  "1090897": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 1032 - Balsero nach Southside",
+   "title": "Westbrook Dr, I"
+  },
+  "1090898": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 9th Ave, D"
+  },
+  "1090899": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, L"
+  },
+  "1090900": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba",
+   "title": "NW 8th St, A"
+  },
+  "1090901": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba",
+   "title": "NW 8th St, B"
+  },
+  "1090902": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "I-97 – A"
+  },
+  "1090903": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, L"
+  },
+  "1090904": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 19th St, B"
+  },
+  "1090905": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, M"
+  },
+  "1090906": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key",
+   "title": "North Vice Ave, K"
+  },
+  "1090907": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 9th Ave, C"
+  },
+  "1090908": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 19th St, A"
+  },
+  "1090909": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, J"
+  },
+  "1090910": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach"
+  },
+  "1090911": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Thompson Ave, A"
+  },
+  "1090912": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, K"
+  },
+  "1090913": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, I"
+  },
+  "1090914": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Delphino Cir, C"
+  },
+  "1090915": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 9th Ave, A"
+  },
+  "1090916": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, C"
+  },
+  "1090917": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, D"
+  },
+  "1090918": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 17th St, D"
+  },
+  "1090919": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Shore Dr, A"
+  },
+  "1090920": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- LC - Crosstown nach Little Cuba",
+   "title": "NW 9th St, C"
+  },
+  "1090921": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, G"
+  },
+  "1090922": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 9th Ave, B"
+  },
+  "1090923": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, F"
+  },
+  "1090924": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 9th St, B"
+  },
+  "1090925": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, M"
+  },
+  "1090926": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 420 - Rockridge nach Peacock Bay",
+   "title": "Northbrook Dr, B"
+  },
+  "1090927": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 17th St, C"
+  },
+  "1090928": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "Northbrook Dr, A"
+  },
+  "1090929": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "VCIA Circular – B"
+  },
+  "1090930": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, N"
+  },
+  "1090931": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Shore Dr, B"
+  },
+  "1090932": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, E"
+  },
+  "1090933": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, A"
+  },
+  "1090934": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba"
+  },
+  "1090935": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "VCIA Circular – A"
+  },
+  "1090936": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, B"
+  },
+  "1090937": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 420 - Rockridge nach Peacock Bay",
+   "title": "Northbrook Dr, C"
+  },
+  "1090938": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 3rd Ave, C"
+  },
+  "1090939": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, D"
+  },
+  "1090940": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, E"
+  },
+  "1090941": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 9th Ave, A"
+  },
+  "1090942": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Mirimar Dr, C"
+  },
+  "1090943": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, F"
+  },
+  "1090944": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 3rd Ave, B"
+  },
+  "1090945": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 9th Ave, B"
+  },
+  "1090946": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 9th St, A"
+  },
+  "1090947": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, O"
+  },
+  "1090948": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Mirimar Dr, B"
+  },
+  "1090949": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 10th Ave, C"
+  },
+  "1090950": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Cicada Ave, C"
+  },
+  "1090951": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- LC - Crosstown nach Little Cuba\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, C"
+  },
+  "1090952": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Cicada Ave, D"
+  },
+  "1090953": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, G"
+  },
+  "1090954": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 3rd Ave, A"
+  },
+  "1090955": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 1071 - Rockridge nach Virginia Key\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, B"
+  },
+  "1090956": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, P"
+  },
+  "1090957": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Cicada Ave, B"
+  },
+  "1090958": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Mirimar Dr, A"
+  },
+  "1090959": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, N"
+  },
+  "1090960": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside",
+   "title": "SW 10th Ave, B"
+  },
+  "1090961": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, D"
+  },
+  "1090962": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- LC - Crosstown nach Little Cuba",
+   "title": "NW 8th Ave, A"
+  },
+  "1090963": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, H"
+  },
+  "1090964": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba",
+   "title": "NW 8th Ave, B"
+  },
+  "1090965": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1050 - Balsero nach Washington Beach",
+   "title": "Northbrook Dr, D"
+  },
+  "1090966": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 9th Ave, D"
+  },
+  "1090967": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Northbrook Dr, E"
+  },
+  "1090968": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 4th Ave, A"
+  },
+  "1090969": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside\n- 1029 - Southside nach Washington Beach",
+   "title": "SW 10th Ave, A"
+  },
+  "1090970": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 17th St, B"
+  },
+  "1090971": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, Q"
+  },
+  "1090972": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, I"
+  },
+  "1090973": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, O"
+  },
+  "1090974": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 4th Ave, B"
+  },
+  "1090975": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba",
+   "title": "Del Rio Blvd, H"
+  },
+  "1090976": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 420 - Rockridge nach Peacock Bay",
+   "title": "Rialto Cswy, A"
+  },
+  "1090977": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "SR-25, B"
+  },
+  "1090978": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero",
+   "title": "NW 17th St, A"
+  },
+  "1090979": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 9th Ave, E"
+  },
+  "1090980": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, E"
+  },
+  "1090981": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, R"
+  },
+  "1090982": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, P"
+  },
+  "1090983": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba",
+   "title": "Del Rio Blvd, G"
+  },
+  "1090984": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba",
+   "title": "Del Rio Blvd, J"
+  },
+  "1090985": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Del Rio Blvd, E"
+  },
+  "1090986": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero\n- 1050 - Balsero nach Washington Beach",
+   "title": "NW 15th Ave, B"
+  },
+  "1090987": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, J"
+  },
+  "1090988": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, Q"
+  },
+  "1090989": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1050 - Balsero nach Washington Beach",
+   "title": "Del Rio Blvd, D"
+  },
+  "1090990": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, K"
+  },
+  "1090991": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 5th Ave, A"
+  },
+  "1090992": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Del Rio Blvd, C"
+  },
+  "1090993": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 12th St, B"
+  },
+  "1090994": {
+   "desc": "**Strecke:**\n- 1071 - Rockridge nach Virginia Key\n- 1050 - Balsero nach Washington Beach",
+   "title": "Del Rio Blvd, A"
+  },
+  "1090995": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Del Rio Blvd, B"
+  },
+  "1090996": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NW 12th St, A"
+  },
+  "1090997": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, R"
+  },
+  "1090998": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, F"
+  },
+  "1090999": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, L"
+  },
+  "1091000": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 5th Ave, C"
+  },
+  "1091001": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba"
+  },
+  "1091002": {
+   "desc": "**Strecke:**\n- A55 - Downtown nach Balsero\n- 1050 - Balsero nach Washington Beach",
+   "title": "NW 15th Ave, A"
+  },
+  "1091003": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba"
+  },
+  "1091004": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Catalan Blvd, S"
+  },
+  "1091005": {
+   "desc": "**Strecke:**\n- LC - Crosstown nach Little Cuba",
+   "title": "Del Rio Blvd, I"
+  },
+  "1091006": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, M"
+  },
+  "1091007": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- LC - Crosstown nach Little Cuba",
+   "title": "Del Rio Blvd, K"
+  },
+  "1091008": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 5th Ave, D"
+  },
+  "1091009": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, N"
+  },
+  "1091010": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District"
+  },
+  "1091011": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "Coral Ave, B"
+  },
+  "1091012": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "Del Rio Blvd, L"
+  },
+  "1091013": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, S"
+  },
+  "1091014": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "NE 5th Ave, E"
+  },
+  "1091015": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "Del Rio Blvd, M"
+  },
+  "1091016": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District",
+   "title": "Coral Ave, A"
+  },
+  "1091017": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Rialto Cswy, T"
+  },
+  "1091018": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, O"
+  },
+  "1091019": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "NE 6th Ave, A"
+  },
+  "1091020": {
+   "desc": "**Strecke:**\n- 1032 - Balsero nach Southside"
+  },
+  "1091021": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, I"
+  },
+  "1091022": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 5th Ave – F"
+  },
+  "1091023": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, T"
+  },
+  "1091024": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "Cicada Ave, A"
+  },
+  "1091025": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "Azelia St, A"
+  },
+  "1091026": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District"
+  },
+  "1091027": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Thompson Ave, P"
+  },
+  "1091028": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, J"
+  },
+  "1091029": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "NE 6th Ave, B"
+  },
+  "1091030": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District\n- 1029 - Southside nach Washington Beach",
+   "title": "NE 6th Ave, C"
+  },
+  "1091031": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach",
+   "title": "Catalan Blvd, U"
+  },
+  "1091032": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Azelia St, B"
+  },
+  "1091033": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Atlantic Ave, K"
+  },
+  "1091034": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach"
+  },
+  "1091035": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, L"
+  },
+  "1091036": {
+   "desc": "**Strecke:**\n- 1029 - Southside nach Washington Beach\n- N02 - VCIA nach Washington Beach",
+   "title": "Vineyard Dr, A"
+  },
+  "1091037": {
+   "desc": "**Strecke:**\n- 1024 - Salton nach Decor District"
+  },
+  "1091038": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, M"
+  },
+  "1091039": {
+   "desc": "**Strecke:**\n- 1050 - Balsero nach Washington Beach",
+   "title": "SR-25, A"
+  },
+  "1091040": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Shorebeach Rd – A"
+  },
+  "1091041": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, N"
+  },
+  "1091042": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, O"
+  },
+  "1091043": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach\n- N02 - VCIA nach Washington Beach",
+   "title": "Vineyard Dr, C"
+  },
+  "1091044": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Shorebeach Rd – B"
+  },
+  "1091045": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach",
+   "title": "Shorebeach Rd – C"
+  },
+  "1091046": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, P"
+  },
+  "1091047": {
+   "desc": "**Strecke:**\n- 1618 - Decor District nach Washington Beach\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, Q"
+  },
+  "1091048": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, R"
+  },
+  "1091049": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Atlantic Ave, S"
+  },
+  "1091050": {
+   "desc": "**Strecke:**\n- State Loop\n- Keys Loop",
+   "title": "Palmetto Ave – B"
+  },
+  "1091051": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "Palmetto Ave – A"
+  },
+  "1091052": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Northside Ave, A"
+  },
+  "1091053": {
+   "desc": "**Strecke:**\n- N02 - VCIA nach Washington Beach",
+   "title": "Northside Ave, B"
+  },
+  "1091054": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "Discovery St, B"
+  },
+  "1091055": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "US-82 – B"
+  },
+  "1091056": {
+   "desc": "**Strecke:**\n- Keys Loop",
+   "title": "Ocean Sound Rd, A"
+  },
+  "1091057": {
+   "desc": "**Strecke:**\n- Keys Loop",
+   "title": "Sunbelt Hwy, B"
+  },
+  "1091058": {
+   "desc": "**Strecke:**\n- Keys Loop",
+   "title": "Sunbelt Hwy, A"
+  },
+  "1091059": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "US-9, A"
+  },
+  "1091060": {
+   "desc": "**Strecke:**\n- State Loop",
+   "title": "US-9, B"
+  },
+  "1091061": {
+   "desc": "**Strecke:**\n- Keys Loop"
+  },
+  "1091062": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091063": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091064": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091065": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091066": {
+   "desc": "**Strecke:**\n- Mule City Line",
+   "title": "Downtown Nord"
+  },
+  "1091067": {
+   "desc": "**Strecke:**\n- Central Line"
+  },
+  "1091068": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091069": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091070": {
+   "desc": "**Strecke:**\n- Mule City Line",
+   "title": "Gerichtsgebäude"
+  },
+  "1091071": {
+   "desc": "**Strecke:**\n- Mule Airport Line"
+  },
+  "1091072": {
+   "desc": "**Strecke:**\n- Amloco Railway"
+  },
+  "1091073": {
+   "desc": "**Strecke:**\n- Central Line"
+  },
+  "1091074": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091075": {
+   "desc": "**Strecke:**\n- Mule City Line"
+  },
+  "1091076": {
+   "desc": "**Strecke:**\n- Mule Airport Line"
+  },
+  "1091077": {
+   "desc": "**Strecke:**\n- Mule Airport Line"
+  },
+  "1091078": {
+   "desc": "**Strecke:**\n- Central Line"
+  },
+  "1091079": {
+   "desc": "**Strecke:**\n- Amloco Railway",
+   "title": "SND-Rechenzentrum"
+  },
+  "1091080": {
+   "desc": "**Strecke:**\n- Amloco Railway"
+  },
+  "1091081": {
+   "desc": "**Strecke:**\n- Amloco Railway"
+  },
+  "1091086": {
+   "desc": "**Preis:** $12,000\n**Stellplätze:** 1",
+   "title": "Garage, 7th Avenue"
+  },
+  "1091087": {
+   "desc": "**Preis:** $40,000\n**Stellplätze:** 1",
+   "title": "Garage, Atlantic Court"
+  },
+  "1091088": {
+   "desc": "**Preis:** $34,000\n**Stellplätze:** 1",
+   "title": "Garage, Bonita Court"
+  },
+  "1091089": {
+   "desc": "**Preis:** $7,600\n**Stellplätze:** 1",
+   "title": "Garage, Persistence Road"
+  },
+  "1091090": {
+   "desc": "**Preis:** $21,600\n**Stellplätze:** 1"
+  },
+  "1091091": {
+   "desc": "**Preis:** $16,800\n**Stellplätze:** 1"
+  },
+  "1091092": {
+   "desc": "**Preis:** $24,000\n**Stellplätze:** 1",
+   "title": "Garage, Vela Rota Drive"
+  },
+  "1091093": {
+   "desc": "**Preis:** $5,000\n**Stellplätze:** 1"
+  },
+  "1091094": {
+   "desc": "**Stellplätze:** 3",
+   "title": "Garage, Pegassi Residences"
+  },
+  "1091095": {
+   "desc": "**Stellplätze:** 2",
+   "title": "Garage, Thompson Court"
+  },
+  "1091096": {
+   "desc": "**Stellplätze:** 2",
+   "title": "Garage, NE 15th Street"
+  },
+  "1091097": {
+   "desc": "**Stellplätze:** 1",
+   "title": "Garage, Port Gellhorn Station"
+  },
+  "1091108": {
+   "desc": "**Ort:** Unter einer Markise in einem Maislabyrinth im Osten von Capri\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,430\n**Art:** Offroad\n**Baujahr:** 2020er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Mittel\n**Spezialist:** Keine"
+  },
+  "1091110": {
+   "desc": "**Ort:** Auf einem Parkplatz vor dem Gebäude Harper Crematorium & Funeral Homes in der Mitte von Vinewood Beach\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Art:** Transporter\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine"
+  },
+  "1091118": {
+   "desc": "**Ort:** Auf einem Parkplatz direkt vor dem Restaurant Bountiful Hunt am Lake Tallaloko in Tallaloko\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,215\n**Anmeldekosten:** $4,400\n**Art:** SUV\n**Baujahr:** 1990er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Annis Hellion (1995)"
+  },
+  "1091121": {
+   "desc": "**Ort:** In den Büschen am Rand des Wegs zum Strand von der Einrichtung Sands of Time Assisted Living & Memory Care in Vinewood Beach\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $660\n**Anmeldekosten:** $2,250\n**Art:** Roller\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Top\n**Spezialist:** Keine"
+  },
+  "1091124": {
+   "desc": "**Ort:** Im vorderen Teil des geheimen Bunkers im Nordwesten des Grassrivers-Sumpfs\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Militärfahrzeug\n**Baujahr:** 1940s Military\n**Sitze:** 3\n**Stauraum:** 4\n**Zustand:** Schlecht"
+  },
+  "1091125": {
+   "desc": "**Ort:** Vor der Garage und im Lagerhaus von Apollo Aggregates, das mit Teddybären und Kokain gefüllt ist, in der Mitte von South Vice-Dale County abseits der Emory Ave\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $770\n**Anmeldekosten:** $2,500\n**Art:** Transporter\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 10\n**Zustand:** Top\n**Spezialist:** Keine"
+  },
+  "1091126": {
+   "desc": "**Ort:** Im Bootshaus, das im sumpfigen Wasser in der Mitte von Pelican Valley schwimmt\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Jetski\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 4\n**Zustand:** Gut"
+  },
+  "1091131": {
+   "desc": "**Ort:** Im eingezäunten Bereich, der als Außenposten der Nationalpark-Ranger dient, im Südwesten des Mount Kalaga National Park\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $1,045\n**Anmeldekosten:** $3,500\n**Art:** Quadbike\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Zustand:** Mittel\n**Spezialist:** Dirtbikes"
+  },
+  "1091132": {
+   "desc": "**Ort:** Auf dem Hubschrauberlandeplatz in der Nähe des Tallaloko Clubhouse am Lake Tallaloko\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Hubschrauber\n**Baujahr:** 2010er, aktuell\n**Sitze:** 6\n**Stauraum:** 4\n**Zustand:** Top"
+  },
+  "1091150": {
+   "desc": "**Ort:** Auf einem Feldweg den Berg hinunter in der Nähe eines toten Bikers südlich der Brücke des US-628 in East Lummox County\n**Zugang:** Offen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Art:** Fahrrad\n**Baujahr:** 2010er, aktuell\n**Sitze:** 1\n**Zustand:** Schlecht"
+  },
+  "1091154": {
+   "desc": "**Ort:** In einer Garage unter einem Haus an der Nordseite von Watson Bay in Wassernähe\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Standard\n**Verkaufswert:** $4,620\n**Anmeldekosten:** $15,500\n**Art:** Limousine\n**Baujahr:** 1960er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Lowrider",
+   "title": "Sirius Sungrazer (1961)"
+  },
+  "1091163": {
+   "desc": "**Ort:** Im Parkhaus im Erdgeschoss der Hathaway Apartments in der östlichen Ecke\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $11,000\n**Anmeldekosten:** $87,400\n**Art:** Supersport\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1091164": {
+   "desc": "**Ort:** Auf einem Parkplatz auf Ebene 7 des Parkhauses des Vice-Dale Police Department in Crosstown\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $17,160\n**Anmeldekosten:** $34,750\n**Art:** Supersport\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus",
+   "title": "Pegassi Infernus (1996)"
+  },
+  "1091165": {
+   "desc": "**Ort:** An der Seite eines roten Schiffscontainers bei einer Raubgelegenheit an den westlichen Docks von Waxman Island\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $9,350\n**Anmeldekosten:** $28,150\n**Art:** Sport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1091166": {
+   "desc": "**Ort:** In der südlichen Garage einer der Villen an der Südseite von Vinewood Beach\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $18,865\n**Anmeldekosten:** $43,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1091167": {
+   "desc": "**Ort:** Im Ausstellungsraum des Autohauses Sunrise Premium Autos am El Joven Blvd im Norden von Southside\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $7,315\n**Anmeldekosten:** $24,500\n**Art:** Sport\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Gut\n**Spezialist:** Luxus"
+  },
+  "1091168": {
+   "desc": "**Ort:** In der Garage einer Villa in den nördlichen Vororten oberhalb von Belville, erreichbar durch ein offenes Fenster\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $16,555\n**Anmeldekosten:** $31,400\n**Art:** Coupé\n**Baujahr:** 2010er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1091169": {
+   "desc": "**Ort:** Auf der rechten Seite der freistehenden Garage der letzten Villa auf der südlichen Insel der Peacock Estates\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $23,045\n**Anmeldekosten:** $66,250\n**Art:** Supersport\n**Baujahr:** 2020er, aktuell\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1091170": {
+   "desc": "**Ort:** Am Ende der Straße auf dem Schrottplatz All Grade Scrap neben einem roten Schiffscontainer\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $10,120\n**Anmeldekosten:** $28,400\n**Art:** Muscle\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Gut\n**Spezialist:** Muscle"
+  },
+  "1091171": {
+   "desc": "**Ort:** In der Ecke der Einfahrt einer Hütte in der Nähe von Lake Tallaloko in Tallaloko\n**Zugang:** Schlüsselkopierer nötig\n**Alarmanlage:** Ja\n**Ortung:** Fortgeschritten\n**Verkaufswert:** $17,930\n**Anmeldekosten:** $38,750\n**Art:** Supersport\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Luxus"
+  },
+  "1091172": {
+   "desc": "**Ort:** Auf der Ladefläche eines Abschleppwagens in der Einfahrt eines blau-weißen Hauses an der Bastion St im Westen von Port Gellhorn\n**Zugang:** Verschlossen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $2,035\n**Art:** Pick-up\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad"
+  },
+  "1091173": {
+   "desc": "**Ort:** In der Garage an den Docks im Bereich der Leonida Customs and Border Protection im Süden von Draper Island\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,650\n**Art:** Coupé\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Mittel\n**Spezialist:** Tuning",
+   "title": "Karin Futo (1985)"
+  },
+  "1091183": {
+   "desc": "**Ort:** Mitten auf dem unbefestigten Kreisverkehr im Innenhof von Trader Union Industrial Supplies abseits der Gellhorn Ave im Norden von Port Gellhorn\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $845\n**Art:** SUV\n**Baujahr:** 1980er, restauriert\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Mittel\n**Spezialist:** Offroad",
+   "title": "Canis Crawler (1982)"
+  },
+  "1091184": {
+   "desc": "**Ort:** In der freistehenden Garage eines weiß-roten Hauses voller Schilder an einer Nebenstraße abseits der Rockledge Rd an der Ostgrenze von Grayson. Der Garagencode lautet ||2727||, zu sehen ||an den Innenwänden des nahen Wohnwagens.||\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $4,620\n**Art:** Muscle\n**Baujahr:** 1970er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Muscle",
+   "title": "Declasse Vamos (1974)"
+  },
+  "1091185": {
+   "desc": "**Ort:** In der Einfahrt eines blauen Hauses mit gelbem Streifen an der Orchard Ave im Süden von Port Gellhorn\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,540\n**Art:** SUV\n**Baujahr:** 1990er, klassisch\n**Sitze:** 2\n**Stauraum:** 6\n**Zustand:** Schlecht\n**Spezialist:** Offroad",
+   "title": "Annis Hellion (1995)"
+  },
+  "1091186": {
+   "desc": "**Ort:** In der Irons Building Supply, die als Tarnung für die illegalen Geschäfte von Final Chapter dient, im Erdgeschoss unter dem Laufsteg an der hinteren Wand des Lagerhauses an der Birch St in Ambrosia\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $7,150\n**Art:** Chopper\n**Baujahr:** 2010er, modern\n**Sitze:** 2\n**Zustand:** Gut\n**Spezialist:** Chopper"
+  },
+  "1091187": {
+   "desc": "**Ort:** Fährt auf den unbefestigten Straßen in der Nähe der Cottonmouth Rd im Nordosten von Buckskin Swamp herum\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,460\n**Art:** Offroad\n**Baujahr:** 1970er, restauriert\n**Sitze:** 1\n**Zustand:** Gut\n**Spezialist:** Offroad",
+   "title": "BF Bandito (1977)"
+  },
   "1096599": {
    "title": "Geldautomat (abschleppbar)"
   },
@@ -1937,11 +3776,224 @@
   "1096656": {
    "title": "Geldautomat"
   },
+  "1096658": {
+   "title": "US-628, C"
+  },
+  "1096659": {
+   "title": "US-628, A"
+  },
+  "1096660": {
+   "title": "Valentine Dr, B"
+  },
+  "1096661": {
+   "title": "US-628, B"
+  },
+  "1096662": {
+   "title": "Discovery St, A"
+  },
+  "1096663": {
+   "title": "Seabell Ave, A"
+  },
+  "1096664": {
+   "title": "Valentine Dr, A"
+  },
+  "1096665": {
+   "title": "Valentine Dr – C"
+  },
+  "1096673": {
+   "title": "Garage, Scuttlebutt Drive"
+  },
+  "1096674": {
+   "title": "Paradise-Garage"
+  },
+  "1096675": {
+   "title": "Garage, Caledonia Boulevard"
+  },
+  "1096676": {
+   "title": "Garage, Shore Court"
+  },
+  "1096677": {
+   "title": "Garage, Del Rio Boulevard"
+  },
+  "1096680": {
+   "title": "McClane-Garage"
+  },
   "1096682": {
    "title": "ShoreFront, Ambrosia"
   },
   "1096685": {
    "title": "ShoreFront, Watson Bay"
+  },
+  "1096720": {
+   "title": "Ladestation"
+  },
+  "1096721": {
+   "title": "Ladestation"
+  },
+  "1096722": {
+   "title": "Ladestation"
+  },
+  "1096723": {
+   "title": "Ladestation"
+  },
+  "1096724": {
+   "title": "Ladestation"
+  },
+  "1096725": {
+   "title": "Ladestation"
+  },
+  "1096726": {
+   "title": "Ladestation"
+  },
+  "1096727": {
+   "title": "Ladestation"
+  },
+  "1096728": {
+   "title": "Ladestation"
+  },
+  "1096729": {
+   "title": "Ladestation"
+  },
+  "1096730": {
+   "title": "Ladestation"
+  },
+  "1096731": {
+   "title": "Ladestation"
+  },
+  "1096732": {
+   "title": "Ladestation"
+  },
+  "1096733": {
+   "title": "Ladestation"
+  },
+  "1096734": {
+   "title": "Ladestation"
+  },
+  "1096735": {
+   "title": "Ladestation"
+  },
+  "1096736": {
+   "title": "Ladestation"
+  },
+  "1096737": {
+   "title": "Ladestation"
+  },
+  "1096738": {
+   "title": "Ladestation"
+  },
+  "1096739": {
+   "title": "Ladestation"
+  },
+  "1096740": {
+   "title": "Ladestation"
+  },
+  "1096741": {
+   "title": "Ladestation"
+  },
+  "1096742": {
+   "title": "Ladestation"
+  },
+  "1096743": {
+   "title": "Ladestation"
+  },
+  "1096744": {
+   "title": "Ladestation"
+  },
+  "1096745": {
+   "title": "Ladestation"
+  },
+  "1096746": {
+   "title": "Ladestation"
+  },
+  "1096747": {
+   "title": "Ladestation"
+  },
+  "1096748": {
+   "title": "Ladestation"
+  },
+  "1096749": {
+   "title": "Ladestation"
+  },
+  "1096750": {
+   "title": "Ladestation"
+  },
+  "1096751": {
+   "title": "Ladestation"
+  },
+  "1096752": {
+   "title": "Ladestation"
+  },
+  "1096753": {
+   "title": "Ladestation"
+  },
+  "1096754": {
+   "title": "Ladestation"
+  },
+  "1096755": {
+   "title": "Ladestation"
+  },
+  "1096756": {
+   "title": "Ladestation"
+  },
+  "1097614": {
+   "desc": "**Ort:** Such dich mitten in Port Gellhorn zum kreisförmigen Drive-in von McCarthy’s Fresh Fruit & Veg am Highway US-9. Lauf an der rechten Seite des Gebäudes vorbei zum Wohnwagenpark dahinter. Nachdem du den Wohnwagen zu deiner Rechten (und ein Hausschwein in der Nähe) passiert hast, siehst du den ramponierten Transgressor auf einer Betonplatte im Schatten einiger Bäume.",
+   "title": "Transgressor (1967), Teil 1"
+  },
+  "1097615": {
+   "desc": "**Ort:** Im Norden von Port Gellhorn liegt östlich von Brooks Boatworks (betrieben von Kolt & Associates) die Gellhorn Avenue. Fahr die Gellhorn Avenue nach Nordosten, vorbei an den Tennisplätzen, bis du das blaue Haus mit der grün-weißen Sonnenblumen-Gartendeko findest. Die Einfahrt hinunter, hinter dem individuell gestalteten Pick-up, steht ein rostiger Transgressor in einem offenen Schuppen.",
+   "title": "Transgressor (1967), Teil 2"
+  },
+  "1097616": {
+   "desc": "**Ort:** Am südlichsten Punkt von Port Gellhorn findest du einen Fahrradladen von Dirt Merchants. Neben dem Laden führt ein Feldweg zu einem kleinen Wohnwagenpark. Folge derselben langen Straße bis ganz nach unten, bis du an einem kleinen Gebäude mit einem davor geparkten Wohnmobil vorbeikommst. Hinter diesem Gebäude, am hinteren Zaun, steht der letzte rostige Transgressor.",
+   "title": "Transgressor (1967), Teil 3"
+  },
+  "1097617": {
+   "desc": "**Ort:** Hinter der Polizeiwache in Key Lento, am Rand des Sunbelt Highway, liegt der Abschlepphof der Polizeiwache. Gegenüber dem Abschlepphof, zur Küste hin, steht ein Haus über einer Einfahrt. In der Einfahrt steht ein Jetski auf einem Anhänger, und daneben steht die erste ramponierte Riata.",
+   "title": "Riata (1970), Teil 1"
+  },
+  "1097618": {
+   "desc": "**Ort:** Hinter der Brücke von Key Lento liegt Southwind, östlich der Mile Zero Air Station. An der Hauptstraße liegt eine Tankstelle von Xero. Biege rechts ab und folge der Straße, bis sie am Wasser endet. Im Carport unter einem anderen Haus steht eine weitere rostige Riata.",
+   "title": "Riata (1970), Teil 2"
+  },
+  "1097619": {
+   "desc": "**Ort:** Südlich von Hamlet liegt ein kleiner Landstreifen in den Shoeless Keys. An der Old Fort Road steht eine verlassene Tankstelle. Hinter der Tankstelle, unter ihrem Carport, steht die letzte rostige Riata.",
+   "title": "Riata (1970), Teil 3"
+  },
+  "1097620": {
+   "desc": "**Ort:** Wenn du nördlich des Leonida-Staatsgefängnisses den Highway entlangfährst, kommst du rechts an einer Einrichtung von Gruppe Sechs vorbei. Biege an dieser Kreuzung links ab und fahr zum Haus den Hügel hinauf. Neben dem Haus steht eine freistehende Garage. Öffnest du eines der beiden Tore, findest du einen Mamba GT.",
+   "title": "Mamba GT (1964), Teil 1"
+  },
+  "1097621": {
+   "desc": "**Ort:** Wenn du auf der Hauptstraße durch Ambrosia fährst, kommst du an einer Tankstelle von Xero unter einer regenbogenfarbenen Werbetafel von Tiny Frank vorbei. Lauf neben der Tankstelle und dem nahen Traktorgelände entlang und dann südlich hinter der Ladenzeile. In der Mitte dieser Gasse siehst du neben einem grünen Wohnwagen ein kleines Garagentor. Öffne die Garage, um den nächsten Mamba GT zu finden.",
+   "title": "Mamba GT (1964), Teil 2"
+  },
+  "1097622": {
+   "desc": "**Ort:** Im Norden von Moreau, nahe der Ostgrenze von Bonanza, liegt eine Straße mit einer alten, zerstörten Brücke. Unten im Wrack der Brücke im sumpfigen Wasser findest du den letzten Mamba GT, der vor sich hin rottet.",
+   "title": "Mamba GT (1964), Teil 3"
+  },
+  "1097623": {
+   "desc": "**Ort:** Betritt vom Wegpunkt „Thrillbilly Mud Club – Dirt-Track-Rennen“ auf der Karte den Park durch das große Schild über der Einfahrt, halte dich dann links und biege danach noch einmal links auf die Dirt Track ab. Nicht weit von hier liegt links der Strecke ein Teich. In diesem Teich liegt ein vollgelaufener Mamba GT",
+   "title": "Mamba GT (1964), Teil 4"
+  },
+  "1097624": {
+   "desc": "**Ort:** In Vice City, im Süden des Viertels Salton, steht nördlich der 7th Avenue Garage ein hohes, grünes Parkhaus. Westlich des grünen Parkhauses, zum Highway hin, liegt eine orange-blaue Werkstatt namens „Willie’s Service Center“. Die Garagentore sind verschlossen, aber du kannst die seitliche Tür zur Garage aufbrechen. In der Garage steht der erste Kit Car zum Scannen.",
+   "title": "Reynolds Kit Car, Teil 1"
+  },
+  "1097625": {
+   "desc": "**Ort:** Auf den Rialto Islands, auf Casanova Island, fährst du die nördliche Straße entlang, bis du zu einem verlassenen Grundstück kommst. Geh von der Straße zum Gebäude links neben dem leeren Grundstück. Drück die Tore der Einfahrt auf, und der zweite Kit Car steht direkt vor dir in der Einfahrt.",
+   "title": "Reynolds Kit Car, Teil 2"
+  },
+  "1097626": {
+   "desc": "**Ort:** Westlich von Port Gellhorn liegt Wild Hog Point. Fahr bis zum Ende der Landebahn hier und biege dann rechts auf die Sandstraße ab. Sobald der Strand direkt westlich von dir liegt, verlässt du die Straße nach links zum Strand hin und findest am Wasser einen Haufen ausrangierter Schiffscontainer. Der einzelne orangefarbene Container am Strand lässt sich mit einem Winkelschleifer aufbrechen. Darin steht der dritte Kit Car zum Scannen.",
+   "title": "Reynolds Kit Car, Teil 3"
+  },
+  "1097627": {
+   "desc": "**Ort:** In Watson Bay in Mariana County fährst du auf der Seabell Avenue am Südrand der Stadt entlang (in der Nähe von Ammu-Nation und Pay-n-Spray), bis du ein großes Motel siehst, das nach Süden ins Wasser führt. Gegenüber dem Motel auf der anderen Straßenseite liegt „Donnie’s Auto Repair“. Geh hinter Donnie’s, um einen der Kit Cars zu finden, der dort einfach hinter dem Laden steht.",
+   "title": "Reynolds Kit Car, Teil 4"
+  },
+  "1097628": {
+   "desc": "**Ort:** Am westlichen Rand der Karte liegt Capri. Fahr die Straße zum nordwestlichen Ausläufer entlang. Kurz bevor du die Baustelle zu deiner Rechten passierst, steht auf der anderen Straßenseite eine Villa mit zwei umgestoßenen Verkehrskegeln und zwei Mülltonnen vor der Tür. Geh die Einfahrt hinunter. Der Raum mit der Holzverkleidung vor dir ist die Garage. Brich entweder durch die Tür oder das Garagentor ein, und drinnen findest du den letzten Reynolds Kit Car.",
+   "title": "Reynolds Kit Car, Teil 5"
   },
   "1097640": {
    "title": "Labor in Wohnung Crosstown"
