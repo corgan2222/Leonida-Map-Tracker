@@ -150,7 +150,7 @@ void UiRenderer::render(ID2D1DeviceContext* dc, OverlayAppState& st, IconAtlasMa
     st.visiblePins.clear();
     st.minimapPinsDrawn = 0;
     useLook(st.cfg.iconStyle);
-    icons.setStyle(st.cfg.iconStyle);
+    icons.setAtlas(st.cfg.iconAtlas());
     m_pinSprites.beginFrame();
     st.trackerRect = D2D1::RectF(0.0f, 0.0f, 0.0f, 0.0f);
 
@@ -623,7 +623,7 @@ void UiRenderer::drawThemeButtons(ID2D1DeviceContext* dc, OverlayAppState& st, I
         const D2D1_RECT_F r = D2D1::RectF(left, y, left + w, y + 62.0f);
         const bool chosen = st.cfg.iconStyle == i;
         drawPillButton(dc, st, BTN_THEME_0 + i, r, L"", chosen, ptIn(r, st.mouseX, st.mouseY), 0xFF4DA6);
-        icons.setStyle(i);
+        icons.setAtlas(i);
         constexpr float kStep = 25.0f;
         float sx = left + w * 0.5f - kStep;
         for (int id : samples) {
@@ -638,7 +638,7 @@ void UiRenderer::drawThemeButtons(ID2D1DeviceContext* dc, OverlayAppState& st, I
         dc->DrawText(name.c_str(), static_cast<UINT32>(name.size()), m_fontBodyCenter.Get(),
                      D2D1::RectF(left + 2.0f, y + 40.0f, left + w - 2.0f, y + 60.0f), m_brush.Get(), D2D1_DRAW_TEXT_OPTIONS_CLIP);
     }
-    icons.setStyle(st.cfg.iconStyle);
+    icons.setAtlas(st.cfg.iconAtlas());
 }
 
 void UiRenderer::renderNativeMapBanner(ID2D1DeviceContext* dc, OverlayAppState& st) {
@@ -874,7 +874,7 @@ void UiRenderer::renderSetup(ID2D1DeviceContext* dc, OverlayAppState& st, IconAt
                      D2D1::RectF(cx + (filter ? 34.0f : 44.0f), cy, r.right - (filter ? 6.0f : 12.0f), r.bottom), m_brush.Get(),
                      D2D1_DRAW_TEXT_OPTIONS_CLIP);
         if (step == SetupStep::Style) {  // what each style looks like
-            icons.setStyle(static_cast<int>(i));
+            icons.setAtlas(static_cast<int>(i));
             const int samples[] = {29120, 29182, 29166, 29022, 29019, 29052, 29036};  // book, flamingo, weapon, bank, jump, food, bus
             float sx = r.right - 24.0f;
             for (int n = static_cast<int>(std::size(samples)) - 1; n >= 0; --n) {
@@ -886,7 +886,7 @@ void UiRenderer::renderSetup(ID2D1DeviceContext* dc, OverlayAppState& st, IconAt
             }
         }
     }
-    icons.setStyle(st.cfg.iconStyle);
+    icons.setAtlas(st.cfg.iconAtlas());
 
     const float by = st.menuRect.bottom - 64.0f;
     const auto button = [&](int id, const D2D1_RECT_F& r, const std::wstring& label, bool main) {
@@ -1323,6 +1323,13 @@ void UiRenderer::renderControlMenu(ID2D1DeviceContext* dc, OverlayAppState& st, 
                 case SET_UI_SCALE:
                     name = tr(st, "ui.ui_scale"); on = true;
                     std::swprintf(vbuf, 64, L"%.0f%%", st.cfg.uiScale * 100.0f); val = vbuf; break;
+                case SET_ICON_SET: {
+                    const char* sets[Config::kIconSets] = {"icon_set.theme", "icon_set.game", "icon_set.dots", "icon_set.dark"};
+                    name = tr(st, "ui.icon_set");
+                    on = st.cfg.iconSet != 0;
+                    val = tr(st, sets[std::clamp(st.cfg.iconSet, 0, Config::kIconSets - 1)]);
+                    break;
+                }
                 case SET_ICON_SCALE:
                     name = tr(st, "ui.marker_icon_scale"); on = true;
                     std::swprintf(vbuf, 64, L"%.2fx", st.cfg.iconScale); val = vbuf; break;
