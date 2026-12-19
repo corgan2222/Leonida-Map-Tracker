@@ -4,7 +4,9 @@
   "ATM": "Geldautomat",
   "ATM (Towable)": "Geldautomat (abschleppbar)",
   "All-Terrain": "All-Terrain",
+  "America's Next Top Hooker": "America's Next Top Hooker",
   "Ammu-Nation": "Ammu-Nation",
+  "B.A.M. Backyard Wrestling": "B.A.M. Backyard Wrestling",
   "Bank": "Bank",
   "Bar": "Bar",
   "Big Bank": "Große Bank",
@@ -20,9 +22,11 @@
   "Cocaine Flamingo": "Kokainflamingo",
   "Contact": "Kontakt",
   "Convenience Store": "Minimarkt",
+  "Delights": "Delights",
   "Demolition Derby": "Demolition-Derby",
   "Donks": "Donks",
   "Driveshaft Famous": "DriveShaft-Stars",
+  "Ed Universe": "Ed Universe",
   "Electric Charger": "Ladestation",
   "Electronics": "Elektronik",
   "Fast Food": "Fastfood",
@@ -38,12 +42,20 @@
   "Hair & Beauty": "Haar & Kosmetik",
   "High-End Jewelry Store": "Edeljuwelier",
   "Hot Rods": "Hot Rods",
+  "Jack of Hearts": "Jack of Hearts",
   "Jason's Magazine Style": "Jasons Magazinstyles",
   "Kenton's Treasure": "Kentons Schatz",
   "Kitty Litter Lab": "Katzenstreulabor",
   "Law & Order": "Recht & Ordnung",
+  "Legends of Ratface": "Legends of Ratface",
   "Leonida Man": "Leonida Man",
+  "Liberty City Penetrators": "Liberty City Penetrators",
+  "Liberty City Swingers": "Liberty City Swingers",
+  "Liberty City Wrath": "Liberty City Wrath",
   "Liquor Store": "Spirituosenladen",
+  "Los Santos Corkers": "Los Santos Corkers",
+  "Los Santos Panic": "Los Santos Panic",
+  "Los Santos Pounders": "Los Santos Pounders",
   "Low-End Jewelry Store": "Einfacher Juwelier",
   "Lowriders": "Lowrider",
   "Lucia's Magazine Style": "Lucias Magazinstyles",
@@ -53,6 +65,7 @@
   "Mod Shop": "Tuningwerkstatt",
   "Moses Vehicle": "Fahrzeug für Moses",
   "Mudder": "Dreckschleuder",
+  "Nine1Nine": "NINE1NINE",
   "Patriot": "Patriotisch",
   "Pawn Shop": "Pfandleihhaus",
   "Pay 'N' Spray": "Pay 'n' Spray",
@@ -64,6 +77,7 @@
   "Rare Vehicle": "Seltenes Fahrzeug",
   "Rental Vehicle": "Mietfahrzeug",
   "Retro": "Retro",
+  "Right Wing: America's Hero": "Right Wing: America's Hero",
   "Ripped & Shredded": "Ripped & Shredded",
   "Safe": "Tresor",
   "Shipwreck": "Schiffswrack",
@@ -83,11 +97,16 @@
   "Unique Clothing": "Einzigartige Kleidung",
   "Unique Playlist": "Einzigartige Playlist",
   "Unique Weapon Variant": "Einzigartige Waffenvariante",
+  "Vice City Club de Futbol": "Vice City Club de Futbol",
+  "Vice City Flamingos": "Vice City Flamingos",
+  "Vice City Manatees": "Vice City Manatees",
+  "Vice City Narcos": "Vice City Narcos",
   "Watch": "Uhr",
   "Wyman's Untowables": "Wymans Autoteile",
   "Yellow Box": "Gelbe Kiste"
  },
  "groups": {
+  "Collectible Cards": "Sammelkarten",
   "Exploration": "Erkundung",
   "Food & Drink": "Essen & Trinken",
   "Kenton's Treasures": "Kentons Schätze",
@@ -4989,6 +5008,366 @@
    "desc": "**Ort:** Stell dich auf die Markierung auf dem Gehweg entlang der NE 2nd Ave und mach ein Foto vom Wandbild am Bahnhof, während der bemalte Zug in den Bahnhof im Zentrum von Crosstown einfährt.",
    "title": "Du hast den Nutzungsbedingungen zugestimmt"
   },
+  "1091862": {
+   "desc": "**Ort:** Auf einem Regal hinten in einem Schuppen am Ende eines Geländes auf einer Insel im nordwestlichen Pelican Valley",
+   "title": "Brianna Blue – Tiefrot"
+  },
+  "1091863": {
+   "desc": "**Ort:** In einer Zeitschrift unter einem Stuhl in der Ecke einer zerstörten Hütte abseits der Rockledge Rd im nördlichen Moreau",
+   "title": "Brianna Blue – Pink"
+  },
+  "1091864": {
+   "desc": "**Ort:** An der Seite einer Korkwand im Pausenraum des Personals hinten in der Xero-Tankstelle an der Ecke US-183 und South Cunningham Dr im südöstlichen Capri",
+   "title": "Brianna Blue – Lila"
+  },
+  "1091865": {
+   "desc": "**Ort:** Oben auf dem Geländer auf dem Dach der Imperial-Plaza-Apartments an der NW 9th Ave in La Perle",
+   "title": "Christel – Tiefrot"
+  },
+  "1091866": {
+   "desc": "**Ort:** Oben auf dem Toilettendeckel im Personalbadezimmer hinten in der RON-Tankstelle an der NW 15th Ave im nördlichen Salton",
+   "title": "Christel – Pink"
+  },
+  "1091867": {
+   "desc": "**Ort:** Unter einem Stuhl über den Aufzügen auf dem Dach des Sixth-&-Harper-Gebäudes an der Ecke Shorefront Ave und Seaview Blvd in Ocean Beach",
+   "title": "Christel – Lila"
+  },
+  "1091868": {
+   "desc": "**Ort:** Oben auf dem Beistelltisch neben dem Bett im Schlafzimmer eines braunen Hauses an der Pennwort St im westlichen Port Gellhorn",
+   "title": "Jada Watts – Bronze"
+  },
+  "1091869": {
+   "desc": "**Ort:** Auf der Ecke der Plattform oben auf dem Funkmast neben der CR 62 im östlichen Gellhorn",
+   "title": "Jada Watts – Gold"
+  },
+  "1091870": {
+   "desc": "**Ort:** Im Sand vor einem angelnden Gartenzwerg in einer Toilette in Form eines Strandstuhls an der Südküste von Bobcat Key",
+   "title": "Jada Watts – Silber"
+  },
+  "1091871": {
+   "desc": "**Ort:** Oben auf dem Geländer des oberen Balkons direkt über dem Schild von Lisette's Food Store an der NW 10th Ave in Rockridge",
+   "title": "Jemila – Tiefrot"
+  },
+  "1091872": {
+   "desc": "**Ort:** Oben auf dem Geländer auf dem Dach des gelben L-förmigen Apartmenthauses an der SW 5th Ave im westlichen Peacock Bay",
+   "title": "Jemila – Pink"
+  },
+  "1091873": {
+   "desc": "**Ort:** Auf dem Boden unter einem Schaltkasten in dem Raum oben an der Treppe hinter der Fairbanks Pharmacy",
+   "title": "Jemila – Lila"
+  },
+  "1091874": {
+   "desc": "**Ort:** In einem verlassenen Zugwaggon neben den Gleisen, neben einem Rucksack, im südlichen Teil des Breakwater Quarry in North Mariana County",
+   "title": "Kadisha – Tiefrot"
+  },
+  "1091875": {
+   "desc": "**Ort:** Auf einer schmutzigen Matratze im Schlafzimmer eines roten Wohnwagens an der SW 19th St unter der Auffahrt zur US-35 im östlichen VCIA",
+   "title": "Kadisha – Pink"
+  },
+  "1091876": {
+   "desc": "**Ort:** Auf der Fensterbank in einer verlassenen Garage abseits der Butternut Rd im nördlichen Gellhorn",
+   "title": "Kadisha – Lila"
+  },
+  "1091877": {
+   "desc": "**Ort:** In der untersten Schublade einer Kommode in einem rot-weißen Wohnwagen an einer Nebenstraße abseits der Gellhorn Ave im nördlichen Port Gellhorn",
+   "title": "Kelly – Tiefrot"
+  },
+  "1091878": {
+   "desc": "**Ort:** Auf dem Boden im Mitarbeiterbadezimmer hinten in der Xero-Tankstelle am Caledonia Blvd im südlichen Belville",
+   "title": "Kelly – Pink"
+  },
+  "1091879": {
+   "desc": "**Ort:** Unter einem Stuhl oben auf einem Stapel roter Container neben der I-97-Brücke an der Grenze zwischen Tequesta und Salton",
+   "title": "Kelly – Lila"
+  },
+  "1091880": {
+   "desc": "**Ort:** Auf einer schmutzigen Matratze in der Ecke eines unterirdischen Bunkers im Wald an der Grenze zwischen North Leonard County und dem Mount Kalaga National Park",
+   "title": "Lexi Campbell – Bronze"
+  },
+  "1091881": {
+   "desc": "**Ort:** In einem Tresor im Lagerraum eines Nebengebäudes des verlassenen Gellhorn-Autokinos an der Gellhorn Ave im zentralen Port Gellhorn",
+   "title": "Lexi Campbell – Gold"
+  },
+  "1091882": {
+   "desc": "**Ort:** Auf der Ecke des Schreibtischs im Privatraum im Erwachsenenladen Cougar's Cave an der Cargo Rd in Buckskin Swamp",
+   "title": "Lexi Campbell – Silber"
+  },
+  "1091883": {
+   "desc": "**Ort:** Unter der Hand einer Schaufensterpuppe auf einer Werkbank im Schlafzimmer eines gelben Hauses an der Ecke Prosperity St und Grace Ave im westlichen Belville",
+   "title": "Malena – Tiefrot"
+  },
+  "1091884": {
+   "desc": "**Ort:** Auf einem Vorsprung an der Wand eines Feuerwachturms in den Bergen im nordöstlichen Mount Kalaga National Park",
+   "title": "Malena – Pink"
+  },
+  "1091885": {
+   "desc": "**Ort:** Vor einer Tür oben an einer Wendeltreppe an der Außenseite des Gebäudes unter dem Funkmast neben der Hickory Rd im südöstlichen Emerald Springs",
+   "title": "Malena – Lila"
+  },
+  "1091886": {
+   "desc": "**Ort:** In der Herrentoilette an den Wegen, die durch das südliche South Kelly County führen",
+   "title": "MonaLi$a – Bronze"
+  },
+  "1091887": {
+   "desc": "**Ort:** Unter einem einsamen Stuhl neben einem gestrandeten Boot auf einer kleinen Insel südöstlich von Abismo Key",
+   "title": "MonaLi$a – Gold"
+  },
+  "1091888": {
+   "desc": "**Ort:** Auf der obersten Ebene des gestrandeten, verrosteten Frachters, neben einem Rucksack, an der Nordküste der südöstlichen Insel der Featherstone Islands",
+   "title": "MonaLi$a – Silber"
+  },
+  "1091889": {
+   "desc": "**Ort:** Auf dem Verandageländer eines heruntergekommenen rosa Hauses abseits der Sassafrass Rd im nordöstlichen Mount Kalaga National Park",
+   "title": "Pricilla Pace – Bronze"
+  },
+  "1091890": {
+   "desc": "**Ort:** Oben auf dem Turm, der hinten aus dem Lagerhaus der Leonida Brewing Company ragt, zwischen der Sweetbay Rd und den Bahngleisen in Capri",
+   "title": "Pricilla Pace – Gold"
+  },
+  "1091891": {
+   "desc": "**Ort:** Auf dem Vorsprung einer kleinen Bücherbox am nördlichen Strand der mittleren Insel der Permit Keys",
+   "title": "Pricilla Pace – Silber"
+  },
+  "1091892": {
+   "desc": "**Ort:** Oben auf einem Regal an der Wand in einem Toilettenhäuschen an der Ecke eines Hofs im nördlichen North Leonard County",
+   "title": "Vanessa – Bronze"
+  },
+  "1091893": {
+   "desc": "**Ort:** In dem Tresor im Hinterzimmer des Spirituosenladens Uncle Jack's Liquor an der Ecke Velo Fino Dr und Catalan Blvd in Bayside",
+   "title": "Vanessa – Gold"
+  },
+  "1091894": {
+   "desc": "**Ort:** Oben auf dem kleinen Vorsprung rund um das höchste Dach der Juliet Terrance Apartments an der SW 8th Ave im südlichen Salton",
+   "title": "Vanessa – Silber"
+  },
+  "1091895": {
+   "desc": "**Ort:** Auf der Ecke des Laufstegs rund um die Werbetafel über dem Bare With Me Gentleman's Club und der SR-25 in Balsero",
+   "title": "Zaria RI RI Luckett – Bronze"
+  },
+  "1091896": {
+   "desc": "**Ort:** Im Sand eingegraben neben einem einsamen Stuhl an der Küste der kleinen Halbinsel am unteren Ende von Little Hardin Island",
+   "title": "Zaria RI RI Luckett – Gold"
+  },
+  "1091897": {
+   "desc": "**Ort:** In der Ecke eines gelben verlassenen Zugwaggons neben einem Rucksack im südlichen Port Gellhorn",
+   "title": "Zaria RI RI Luckett – Silber"
+  },
+  "1091898": {
+   "desc": "**Ort:** An der Seite des Agricore-Bergbauturms, auf einem Vorsprung neben der Eingangstür unter einem Stuhl, in South Leonard County",
+   "title": "Amber – Standard"
+  },
+  "1091899": {
+   "desc": "**Ort:** Auf dem Toilettendeckel im Badezimmer eines Hauses am Fluss abseits der Kingston Rd auf der nördlichen Insel von Watson Bay",
+   "title": "Chip – Standard"
+  },
+  "1091900": {
+   "desc": "**Ort:** Oben auf einer großen Batterie an der Rückwand eines Vorratsraums in einem kleinen Gebäude am südlichen Ende des Kalaga Reservoir",
+   "title": "Cleo – Standard"
+  },
+  "1091901": {
+   "desc": "**Ort:** Oben auf einem steinernen Balkon unter einem Stuhl in einer Gasse abseits der East Royale St in Downtown",
+   "title": "Crystal – Standard"
+  },
+  "1091902": {
+   "desc": "**Ort:** An der Seite des Kühlschranks in der Küche der vorletzten Wohnung auf der rechten Seite im obersten Stock des Park-Apartments-Gebäudes im östlichen VCIA",
+   "title": "Cyrus – Standard"
+  },
+  "1091903": {
+   "desc": "**Ort:** An der Seite einer Korkwand in der Küchenzeile hinten in der Xero-Tankstelle im nördlichen La Perle",
+   "title": "Daisy – Standard"
+  },
+  "1091904": {
+   "desc": "**Ort:** Auf einem Sitz an der Wand im Cabaret-Club Delights in Port Gellhorn",
+   "title": "Harley – Standard"
+  },
+  "1091905": {
+   "desc": "**Ort:** Im Badezimmer des Cabaret-Clubs Delights auf der Ablage, nachdem du ||in Kapitel 2 den Stripperinnen im Delights geholfen und in Kapitel 3 eine Nachricht über die Wiedereröffnung erhalten hast||",
+   "title": "Jason – Standard"
+  },
+  "1091906": {
+   "desc": "**Ort:** Auf der Toilette im Badezimmer der ersten Wohnung im 1. Stock über der Farmacia Tu Salud an der Ecke Northbrook Dr und NW 4th Ave in Little Cuba",
+   "title": "Kandi – Standard"
+  },
+  "1091907": {
+   "desc": "**Ort:** Oben auf dem Schreibtisch im Rettungsschwimmerturm an der Südküste von Vice Beach",
+   "title": "Lance – Standard"
+  },
+  "1091908": {
+   "desc": "**Ort:** Auf einer Kommode neben einem Bett im Schlafzimmer des Wohnwagens an der Ecke Caldonia Blvd und NW 9th Ave in La Perle",
+   "title": "Lucky – Standard"
+  },
+  "1091909": {
+   "desc": "**Ort:** Am Dachrand des Gebäudes der Vice-Dale County Water and Sewage an der Grenze zwischen VCIA und Southside",
+   "title": "Mario – Standard"
+  },
+  "1091910": {
+   "desc": "**Ort:** Auf einer Werkbank in einer Scheune, die ein Erdrutsch in zwei Hälften gerissen hat, in den Hügeln über Bonanza",
+   "title": "Nevaeh – Standard"
+  },
+  "1091911": {
+   "desc": "**Ort:** Auf einem Beistelltisch neben dem Bett in der vorletzten Wohnung von rechts im mittleren Wohnblock an der Formosa Ave im zentralen Hamlet",
+   "title": "Nicole – Standard"
+  },
+  "1091912": {
+   "desc": "**Ort:** Oben auf einem Schaltkasten an der Leitstelle über dem Rangierbahnhof im nördlichen Balsero",
+   "title": "Perla – Standard"
+  },
+  "1091913": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch im Kontrollraum ganz oben im Turm neben dem Badger-Lagerhaus im zentralen Key Lento",
+   "title": "Thelma – Standard"
+  },
+  "1091914": {
+   "desc": "**Ort:** Auf dem Boden des Lagerraums im 2. Stock des Gebäudes der Vice-Dale Water Dept. am Fluss im östlichen Salton",
+   "title": "Tracy – Standard"
+  },
+  "1091915": {
+   "desc": "**Ort:** Oben auf dem höchsten Dach der Apartments an der SW 10th Ave und SW 11th St in Southside, unter einem Stuhl",
+   "title": "Vicki – Standard"
+  },
+  "1091916": {
+   "desc": "**Ort:** Oben auf einer Sitzbank in einem kleinen Picknickbereich in der Mitte von Buckskin Swamp",
+   "title": "Aimie – Tiefrot"
+  },
+  "1091917": {
+   "desc": "**Ort:** Oben auf der Toilette in der Herrentoilette der Bar Rusty Anchor im nördlichen Key Lento",
+   "title": "Aimie – Pink"
+  },
+  "1091918": {
+   "desc": "**Ort:** Oben auf einem Outdoor-Bett auf dem Balkon hinten an einem bunten Haus an der Vela Rota Dr im nordwestlichen Capri",
+   "title": "Aimie – Lila"
+  },
+  "1091919": {
+   "desc": "**Ort:** Im obersten Stockwerk einer verlassenen Sternwarte neben einer Zeitschrift am Rand einer Schotterstraße in North Kelly County",
+   "title": "Braelynn – Tiefrot"
+  },
+  "1091920": {
+   "desc": "**Ort:** Unter einer Bong auf einem Vorsprung hinter dem Xero-Gas-Schild an einer der Rennstrecken des Gellhorn Raceway im südwestlichen Gellhorn",
+   "title": "Braelynn – Pink"
+  },
+  "1091921": {
+   "desc": "**Ort:** Neben einer Matratze im obersten Stockwerk einer zerstörten Kirche abseits der Bear Hollow Dr in Millport",
+   "title": "Braelynn – Lila"
+  },
+  "1091922": {
+   "desc": "**Ort:** Auf einer roten Decke, umgeben von Müll, in einer Höhle durch den Berg in der MacAlister-Goldmine in Moreau",
+   "title": "Chrissie – Tiefrot"
+  },
+  "1091923": {
+   "desc": "**Ort:** In das Polster eines Stuhls gesteckt in der Ecke eines roten Wohnwagens an der Baywood Rd in Port Gellhorn",
+   "title": "Chrissie – Pink"
+  },
+  "1091924": {
+   "desc": "**Ort:** Neben einer Kiste in einem kleinen Lager in einer Höhle durch den Berg nahe den Bahngleisen in Manifest Canyon",
+   "title": "Chrissie – Lila"
+  },
+  "1091925": {
+   "desc": "**Ort:** Neben zwei Gartenstühlen auf dem Dach des gelben Apartmenthauses an der NW 3rd Ave im südlichen Little Cuba",
+   "title": "Clarissa – Bronze"
+  },
+  "1091926": {
+   "desc": "**Ort:** Unter einem Gartenstuhl am Rand des oberen Dachs der Fabrik von Leonida Industrial Services im westlichen Abschnitt des Breakwater Quarry in North Mariana County",
+   "title": "Clarissa – Gold"
+  },
+  "1091927": {
+   "desc": "**Ort:** Neben einer Zeitschrift auf der Arbeitsplatte in der Garage einer gelben Villa auf der nordwestlichen Halbinsel von Capri",
+   "title": "Clarissa – Silber"
+  },
+  "1091928": {
+   "desc": "**Ort:** Unter einem Gartenstuhl auf der vorderen Terrasse neben der Tür eines weißen Wohnwagens an der Forest Mill Rd in Millport",
+   "title": "Georgia – Tiefrot"
+  },
+  "1091929": {
+   "desc": "**Ort:** In einen Schlafsack gesteckt auf einer Matratze mitten in einem heruntergekommenen Haus an der Ecke NW 11th St und NW 11th Pl im südlichen La Perle",
+   "title": "Georgia – Pink"
+  },
+  "1091930": {
+   "desc": "**Ort:** Oben auf einem Stapel Kisten im Lagerraum hinter dem Gebäude von Steven Strachan Construction am Sunbelt Hwy im zentralen Key Lento",
+   "title": "Georgia – Lila"
+  },
+  "1091931": {
+   "desc": "**Ort:** Unter einem Gartenstuhl oben auf Tank AC-2C auf dem Gelände von Vice-Dale County Water Analysis and Testing an der SR-120 im nordöstlichen Balsero",
+   "title": "Jesenia – Bronze"
+  },
+  "1091932": {
+   "desc": "**Ort:** Oben auf dem Fernsehschrank neben dem Receiver im 1. Stock einer modernen Villa an der Nordwestküste von Vespucci Island",
+   "title": "Jesenia – Gold"
+  },
+  "1091933": {
+   "desc": "**Ort:** Oben auf einem Tisch unter einem Sonnenschirm auf einer von Booten umgebenen Sandbank vor der Nordküste der Permit Keys",
+   "title": "Jesenia – Silber"
+  },
+  "1091934": {
+   "desc": "**Ort:** Auf dem Boden neben einer Zeitschrift in einer kleinen Hütte neben dem Kontrollturm des Flughafens von Wild Hog Point",
+   "title": "Julia – Bronze"
+  },
+  "1091935": {
+   "desc": "**Ort:** Zwischen zwei Zeitschriften neben einem Bett im mittleren Dachhof des Gebäudes der Ocean Beach Apartments an der Huevo St in Ocean Beach",
+   "title": "Julia – Gold"
+  },
+  "1091936": {
+   "desc": "**Ort:** Auf dem Geländer des Aussichtspunkts auf dem Dach der Bounty Plaza an der SW 5th Ave im nördlichen Peacock Bay",
+   "title": "Julia – Silber"
+  },
+  "1091937": {
+   "desc": "**Ort:** Oben auf dem Schreibtisch im Büro des Lagerhauses Xero Draper Refinery Engineering Maintenance im nördlichen Draper Island",
+   "title": "Lavinia – Tiefrot"
+  },
+  "1091938": {
+   "desc": "**Ort:** Oben auf einem Fass im Hinterzimmer der verlassenen Tankstelle Lotto, Beer, Groceries an der Ecke Chestnut Dr und Forest Mill Rd in Millport",
+   "title": "Lavinia – Pink"
+  },
+  "1091939": {
+   "desc": "**Ort:** In einem roten, verunglückten Zugwaggon im Fluss, auf einem Regal nahe den Bahngleisen im südlichen Moreau",
+   "title": "Lavinia – Lila"
+  },
+  "1091940": {
+   "desc": "**Ort:** Oben auf einem gelben Sofa am Fuß der Saint Malo I Condominiums nahe der Bayside Dr auf Tequesta Retreat",
+   "title": "Lenora – Tiefrot"
+  },
+  "1091941": {
+   "desc": "**Ort:** Oben auf einem Tisch neben einem Umzugskarton und einer Aufschrift an der Wand in Wohnung 21 im obersten Stock des bunten Apartmentkomplexes am Rialto Cswy im nordöstlichen Rockridge",
+   "title": "Lenora – Pink"
+  },
+  "1091942": {
+   "desc": "**Ort:** Auf dem Geländer oben an der Treppe zur Seitentür hinter dem Gebäude von Basix Food & Pharmacy an der SW 4th Ave im nördlichen Tequesta",
+   "title": "Lenora – Lila"
+  },
+  "1091943": {
+   "desc": "**Ort:** Auf dem Rand des obersten Dachs eines verlassenen Gebäudes über einem Innenhof an der Westbrook Dr im östlichen Salton",
+   "title": "Louise – Bronze"
+  },
+  "1091944": {
+   "desc": "**Ort:** Auf der Brüstung des nördlichen Turms über dem Merlin's Palace Casino an der NW 15th Ave im südlichen Balsero",
+   "title": "Louise – Gold"
+  },
+  "1091945": {
+   "desc": "**Ort:** Oben auf der Toilette mit dem Gartenzwerg in der Herrentoilette des kleinen Rastplatzes nahe dem Steg im südöstlichen Teil des Lake Leonida im nördlichen Belville",
+   "title": "Louise – Silber"
+  },
+  "1091946": {
+   "desc": "**Ort:** Im zweiten Regalfach eines Regals im oberen Lagerraum an der Seite des Vice City Pawn Shop abseits der NE 3rd Ave in Crosstown",
+   "title": "Meghan – Bronze"
+  },
+  "1091947": {
+   "desc": "**Ort:** Oben auf dem Turm im Mittelstreifen der US-183 hinter dem Schild von King Gator Adventure Golf",
+   "title": "Meghan – Gold"
+  },
+  "1091948": {
+   "desc": "**Ort:** Neben einer Matratze unter einem Gartenzwerg am Strand neben der südlichen Ufermauer in der südöstlichen Ecke der Waning Sands",
+   "title": "Meghan – Silber"
+  },
+  "1091949": {
+   "desc": "**Ort:** Auf dem Boden neben einem blauen Sofa vor einer großen, heruntergekommenen Scheune abseits der Forest Mill Rd im östlichen Mount Kalaga National Park",
+   "title": "Serena – Bronze"
+  },
+  "1091950": {
+   "desc": "**Ort:** Auf der Arbeitsplatte an der Seite einer freistehenden Garage voller Schaufensterpuppen bei einer Villa an der Palladia Ln im südlichen Teil der Peacock Estates",
+   "title": "Serena – Gold"
+  },
+  "1091951": {
+   "desc": "**Ort:** Oben auf einem braunen Ledersessel am Strand südwestlich von Grayson",
+   "title": "Serena – Silber"
+  },
   "1096599": {
    "title": "Geldautomat (abschleppbar)"
   },
@@ -5477,6 +5856,1566 @@
   },
   "1097658": {
    "title": "Labor im Lager North Crosstown"
+  },
+  "1097799": {
+   "desc": "**Ort:** Oben auf dem Vorsprung vor dem Kiosk der Austernbar von Blue Shell Oyster Farms auf der nördlichsten Insel der Sandbars",
+   "title": "Angel – Bronze"
+  },
+  "1097800": {
+   "desc": "**Ort:** Oben auf dem Geländer auf dem Dach einer großen Villa in der Mitte von Catalan Island",
+   "title": "Angel – Gold"
+  },
+  "1097801": {
+   "desc": "**Ort:** Auf dem Boden unter einem Stuhl in einem kleinen, abgetrennten Elektrobereich an der Straße hinter den Dome-Depot-Gebäuden in Big Pine",
+   "title": "Angel – Silber"
+  },
+  "1097802": {
+   "desc": "**Ort:** Auf einem Vorsprung oben an einer Treppe in der Gasse hinter dem Restaurant Ciao Mangione! an der Harborside Ave im westlichen Ocean Beach",
+   "title": "Bambi – Standard"
+  },
+  "1097803": {
+   "desc": "**Ort:** Auf einer schmutzigen Matratze im Pausenraum der Mitarbeiter hinten im 247-Markt und der Xero-Tankstelle an der Atlantic Ave im nördlichen Washington Beach",
+   "title": "Boris – Bronze"
+  },
+  "1097804": {
+   "desc": "**Ort:** Auf einem Vorsprung am Eingang eines kleinen Gebäudes auf einem verlassenen Parkplatz an der NW 3rd Ave im südöstlichen North Mariana County",
+   "title": "Boris – Gold"
+  },
+  "1097805": {
+   "desc": "**Ort:** Oben auf einem Metallriegel in einem großen, leeren Tank an der Chestnut Dr im südlichen Millport",
+   "title": "Boris – Silber"
+  },
+  "1097806": {
+   "desc": "**Ort:** Oben auf einem Funkmast neben einem umgestürzten Stuhl über den brennenden Feldern im westlichen Belville",
+   "title": "Beverly – Bronze"
+  },
+  "1097807": {
+   "desc": "**Ort:** Im Sand neben dem einsamen Stuhl auf einer kleinen Insel im nördlichen Riquezas Keys",
+   "title": "Beverly – Gold"
+  },
+  "1097808": {
+   "desc": "**Ort:** In der tonnenförmigen freistehenden Garage hinter einem verlassenen Haus, im zweiten Fach eines Schranks an der Wand, an der Farmers Walk im nordwestlichen Bluegrass",
+   "title": "Beverly – Silber"
+  },
+  "1097809": {
+   "desc": "**Ort:** Unter der Hand einer Schaufensterpuppe auf einem roten Mülleimer vor dem Club Lusting Sensations an der Westbrook Dr im östlichen Salton",
+   "title": "Chastity – Standard"
+  },
+  "1097810": {
+   "desc": "**Ort:** Auf dem Boden im Badezimmer des großen roten Scheunengebäudes auf dem Grundstück nahe der SR-27 in North Kelly County",
+   "title": "Crystal – Standard"
+  },
+  "1097811": {
+   "desc": "**Ort:** Im untersten Geschoss des Kontrollturms der Brücke neben dem Fluss, in eine Zeitschrift gesteckt, an der South Vice Ave im nördlichen Tequesta",
+   "title": "Diego – Standard"
+  },
+  "1097812": {
+   "desc": "**Ort:** In der Herrentoilette der Three Needles Recreational Area nahe dem Moonstone Hwy im östlichen Manifest Canyon",
+   "title": "Drake – Bronze"
+  },
+  "1097813": {
+   "desc": "**Ort:** Auf einer hölzernen Werkbank in einem heruntergekommenen Haus in der MacAlister-Goldmine in Moreau",
+   "title": "Drake – Gold"
+  },
+  "1097814": {
+   "desc": "**Ort:** Im Sand eingegraben neben einem Stuhl und einem Zelt auf einer Insel südöstlich von Key Lento",
+   "title": "Drake – Silber"
+  },
+  "1097815": {
+   "desc": "**Ort:** Auf einem Schlafsack in einem kleinen Lager im Wald nahe der Forest Mill Rd im östlichen Mount Kalaga National Park",
+   "title": "Kalisha – Bronze"
+  },
+  "1097816": {
+   "desc": "**Ort:** Oben auf dem Wasserturm von Capri im südöstlichen Capri",
+   "title": "Kalisha – Gold"
+  },
+  "1097817": {
+   "desc": "**Ort:** Oben auf einem metallenen Ankerhaken am Ende eines Betonstegs vor der Westküste von Bonanza",
+   "title": "Kalisha – Silber"
+  },
+  "1097818": {
+   "desc": "**Ort:** Oben auf dem mittleren, tiefer gelegenen Dach des Harmony-Plaza-Gebäudes an der Atlantic Ave im südlichen Ocean Beach",
+   "title": "Kalvyn – Standard"
+  },
+  "1097819": {
+   "desc": "**Ort:** Auf einem Beistelltisch neben dem Bett im Schlafzimmer im Keller eines großen roten Bauernhauses an der Sycamore Ave im westlichen Ambrosia",
+   "title": "Sapphire – Bronze"
+  },
+  "1097820": {
+   "desc": "**Ort:** Oben auf dem Steinturm an der Westseite der Straße, auf einem kleinen Vorsprung, im zentralen Grassrivers",
+   "title": "Sapphire – Gold"
+  },
+  "1097821": {
+   "desc": "**Ort:** Im Kofferraum eines Autos, das unter einem Erdrutsch in der MacAlister-Goldmine in Moreau begraben liegt",
+   "title": "Sapphire – Silber"
+  },
+  "1097822": {
+   "desc": "**Ort:** Unter einem rosa Stuhl am Eingang zum Empfangsbereich des Velvet Palm Executive Motel an der SW 4th Ave in Tequesta",
+   "title": "Skyla – Standard"
+  },
+  "1097823": {
+   "desc": "**Ort:** Auf einem schwarzen Sofa im Garten eines grün-weißen Wohnwagens im westlichen Ambrosia",
+   "title": "Axel Hughes – Standard"
+  },
+  "1097824": {
+   "desc": "**Ort:** In einem Baumhaus, das mit einer roten Plane bedeckt ist, auf dem Boden neben einem Stapel Zeitschriften im südlichen Manifest Canyon",
+   "title": "Blood Smith – Standard"
+  },
+  "1097825": {
+   "desc": "**Ort:** In einem verlassenen Zugwaggon auf den Gleisen an der südlichen Ecke des Breakwater Quarry",
+   "title": "Cherry O'Glade – Standard"
+  },
+  "1097826": {
+   "desc": "**Ort:** Auf den Holztribünen des Backyard-American-Mania-Wrestlingrings hinter einem weiß-grünen Haus an der Grisette Ave in Hamlet",
+   "title": "Chico Bonez – Standard"
+  },
+  "1097827": {
+   "desc": "**Ort:** Auf der Veranda der Boulder Cabin neben der Tür und einem Rucksack im östlichen Mount Kalaga National Park nahe einem Fluss",
+   "title": "Chrissy Deangelo – Standard"
+  },
+  "1097828": {
+   "desc": "**Ort:** Unter einem Boxsack neben einer Zeitschrift in einem kleinen Trainingsbereich unter einem roten Haus im östlichen Teil der nördlichen Insel in Watson Bay",
+   "title": "Danny McLean – Standard"
+  },
+  "1097829": {
+   "desc": "**Ort:** Im Maul eines enthaupteten Alligators in einer baufälligen Hütte abseits der Aminita Rd im östlichen Pelican Valley",
+   "title": "J.D. Wild – Standard"
+  },
+  "1097830": {
+   "desc": "**Ort:** Oben auf dem steinernen Vordach, auf einem Vorsprung neben einem Gartenzwerg, über den Tribünen mit Blick auf die Bucht in Gloriana Key",
+   "title": "Judas Sterling – Standard"
+  },
+  "1097831": {
+   "desc": "**Ort:** Auf der Ecke eines Vorsprungs auf dem Dach über dem Eingang des Gebäudes von Harper Simmons Legal Services in Rockridge",
+   "title": "Katie K – Standard"
+  },
+  "1097832": {
+   "desc": "**Ort:** Auf einem Vorsprung unter einem Kran nahe einer Leiter über dem Wasser im nordwestlichen Watson Bay",
+   "title": "L.Heavy – Standard"
+  },
+  "1097833": {
+   "desc": "**Ort:** Auf einer Kommode neben einem Bett in einem rot-grauen Wohnwagen nahe der SR-73 in South West Lummox County",
+   "title": "Luke X – Standard"
+  },
+  "1097834": {
+   "desc": "**Ort:** Auf einem Beistelltisch zwischen zwei Stühlen im Wohnzimmer eines Wohnwagens am Strand am Ende von Wild Hog Point",
+   "title": "Shovel – Standard"
+  },
+  "1097835": {
+   "desc": "**Ort:** In einem kleinen Innenhof neben einem Apartmentkomplex, in einer Halterung neben einem Schachbrett an der SW 4th Ave im westlichen Tequesta",
+   "title": "Capsule – Hellblau"
+  },
+  "1097836": {
+   "desc": "**Ort:** Auf der Betonbarriere zwischen Sand und Parkplatz nahe dem Strand im östlichen Belville",
+   "title": "Capsule – Orange"
+  },
+  "1097837": {
+   "desc": "**Ort:** Oben auf einer Toilette im Badezimmer eines grünen Wohnwagens an der Birch St im westlichen Ambrosia",
+   "title": "Capsule – Pink"
+  },
+  "1097838": {
+   "desc": "**Ort:** Auf der Arbeitsplatte in der Küche eines Wohnwagens unter der I-97-Brücke an der Grenze zwischen Bayside und La Perle",
+   "title": "Diagnosis – Hellblau"
+  },
+  "1097839": {
+   "desc": "**Ort:** In einem großen Vogelnest auf der Ecke des oberen Dachs des Grassrivers Visitor Center",
+   "title": "Diagnosis – Orange"
+  },
+  "1097840": {
+   "desc": "**Ort:** Auf der Ecke des Laufstegs der Werbetafel über der I-97 im südöstlichen Bluegrass",
+   "title": "Diagnosis – Pink"
+  },
+  "1097841": {
+   "desc": "**Ort:** Im zweiten Regalfach von unten in einem Lagerregal im Lagerraum hinten im La Perle Coin Laundry an der NW 8th Ave im südlichen La Perle",
+   "title": "Dr. Placebo – Hellblau"
+  },
+  "1097842": {
+   "desc": "**Ort:** Im zweiten Fach von unten in einem Lagerschrank hinten in einer verlassenen Garage auf einem Hügel abseits der Sallow Springs Dr in West Vice-Dale County",
+   "title": "Dr. Placebo – Orange"
+  },
+  "1097843": {
+   "desc": "**Ort:** Im untersten Regalfach an der Wand neben dem Ausgang im hinteren Lagerraum der RON-Tankstelle im nördlichen Bayside",
+   "title": "Dr. Placebo – Pink"
+  },
+  "1097844": {
+   "desc": "**Ort:** Oben auf einem verrosteten Turm neben der Aerostat Rd in der Mitte von Maroon Key",
+   "title": "Femi-Nemesis – Bronze"
+  },
+  "1097845": {
+   "desc": "**Ort:** Oben auf einem Metalllüfter auf dem Dach der Läden abseits der NW 11th St im südlichen La Perle",
+   "title": "Femi-Nemesis – Gold"
+  },
+  "1097846": {
+   "desc": "**Ort:** Oben auf der Waschmaschine mitten im grün-weißen Wohnwagen an der SW 19th St im östlichen VCIA",
+   "title": "Femi-Nemesis – Silber"
+  },
+  "1097847": {
+   "desc": "**Ort:** Oben auf einem Fass in einem Turm in der Mitte der Minigolfanlage King Gator Adventure Golf",
+   "title": "Fornicator – Hellblau"
+  },
+  "1097848": {
+   "desc": "**Ort:** Oben auf einem Mülleimer an der Wand neben dem Seiteneingang der Xero-Tankstelle im nördlichen South Kelly County",
+   "title": "Fornicator – Orange"
+  },
+  "1097849": {
+   "desc": "**Ort:** Im Sand nahe dem Wasser neben einem Sofa und einem Gartenzwerg abseits der Pitchpole Rd im westlichen Gellhorn",
+   "title": "Fornicator – Pink"
+  },
+  "1097850": {
+   "desc": "**Ort:** In der untersten Schublade eines Schranks in der Küche eines weißen Wohnwagens an der NW 24th Pl im südlichen Balsero",
+   "title": "Funny Bones – Hellblau"
+  },
+  "1097851": {
+   "desc": "**Ort:** Oben auf dem Wasserturm von Port Gellhorn unter einem Stuhl, an der Nordseite von Port Gellhorn abseits der Old Post Rd",
+   "title": "Funny Bones – Orange"
+  },
+  "1097852": {
+   "desc": "**Ort:** Auf dem Boden im Personalbadezimmer hinten in der Globe-Oil-Tankstelle in Hamlet",
+   "title": "Funny Bones – Pink"
+  },
+  "1097853": {
+   "desc": "**Ort:** An eine Korkwand gepinnt an der Wand der Lagergarage der 247-Tankstelle in West Vice-Dale County",
+   "title": "General Surgeon – Hellblau"
+  },
+  "1097854": {
+   "desc": "**Ort:** Oben auf einem Holzregal im Büro des Leonida Truck Stop an der Palmetto Ave im westlichen Hamlet",
+   "title": "General Surgeon – Orange"
+  },
+  "1097855": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in einem grünen Wohnwagen in der Ecke eines Grundstücks abseits der Orchard Ave in Port Gellhorn",
+   "title": "General Surgeon – Pink"
+  },
+  "1097856": {
+   "desc": "**Ort:** Oben auf einem Fass mitten auf einer Brücke, die in den Sumpf hinausführt, nahe dem Omega Pkwy im südlichen Buckskin Swamp",
+   "title": "MR.I – Hellblau"
+  },
+  "1097857": {
+   "desc": "**Ort:** Auf dem Dachsims hinter einem Stuhl oben auf der Snakepit an der Ecke NE 1st Ave und NE 6th St im nördlichen Downtown",
+   "title": "MR.I – Orange"
+  },
+  "1097858": {
+   "desc": "**Ort:** Oben auf einem Vorsprung hinter der zerstörten Wand eines schwarz-weißen Gebäudes, am oberen Ende eines Laufstegs, an der Ecke NE 6th Ave und NE 17th St im Decor District",
+   "title": "MR.I – Pink"
+  },
+  "1097859": {
+   "desc": "**Ort:** Oben auf einem blauen Sofa an der Wand im Lagerhaus des Jeff's Discount Center an der NW 8th Ave im südlichen La Perle",
+   "title": "Ratface – Bronze"
+  },
+  "1097860": {
+   "desc": "**Ort:** Ganz oben auf dem Funkmast auf dem Dach der Polizeistation von Vice Beach an der Harborside Ave in Ocean Beach",
+   "title": "Ratface – Gold"
+  },
+  "1097861": {
+   "desc": "**Ort:** Auf dem Dach hinter der halbhohen Mauer über dem Eingang des Rathauses von Hamlet an der Cicada Ave in Hamlet",
+   "title": "Ratface – Silber"
+  },
+  "1097862": {
+   "desc": "**Ort:** Oben auf einem Holzbrett unter der großen Becherskulptur über der 247-Tankstelle am Sunbelt Hwy im nördlichen Key Lento",
+   "title": "Rightwing – Bronze"
+  },
+  "1097863": {
+   "desc": "**Ort:** Oben auf dem Tisch nahe der Tür in einer Wohnung im Erdgeschoss des Park-Apartments-Komplexes, hinter der Bank mit den Teddybären, an der El Joven Blvd im östlichen VCIA",
+   "title": "Rightwing – Gold"
+  },
+  "1097864": {
+   "desc": "**Ort:** In einer Holzkiste in einer kleinen Nische am Ende einer Gasse in einem Einkaufszentrum hinter dem Totemica an der SW 5th Ave in Peacock Bay",
+   "title": "Rightwing – Silber"
+  },
+  "1097865": {
+   "desc": "**Ort:** Oben auf einer Kommode an der Wand eines Schlafzimmers in einem roten Wohnwagen abseits der Crescent Ct im zentralen Port Gellhorn",
+   "title": "Side Effect – Hellblau"
+  },
+  "1097866": {
+   "desc": "**Ort:** Im Personalbadezimmer hinten in der Xero-Tankstelle an der Northbrook Dr in Rockridge",
+   "title": "Side Effect – Orange"
+  },
+  "1097867": {
+   "desc": "**Ort:** Oben auf dem Vorsprung vor dem Kiosk Finn's Diner neben der geschlossenen Tallaloko-Tankstelle im südlichen East Lummox County, östlich des Lake Tallaloko",
+   "title": "Side Effect – Pink"
+  },
+  "1097868": {
+   "desc": "**Ort:** Auf der Ecke des Laufstegs rund um die Werbetafel über der I-97 im östlichen Hamlet",
+   "title": "Vaccerine – Hellblau"
+  },
+  "1097869": {
+   "desc": "**Ort:** Auf der Ecke eines kleinen Dachs eines gelben Gebäudes hinter dem Friseursalon Elegance an der South Cunningham Dr im zentralen Capri",
+   "title": "Vaccerine – Orange"
+  },
+  "1097870": {
+   "desc": "**Ort:** Im zweiten Regalfach eines Regals in einem kleinen Schuppen hinter dem Souvenirladen Lost Mines Souvenirs am US-82 im nordwestlichen Grassrivers",
+   "title": "Vaccerine – Pink"
+  },
+  "1097871": {
+   "desc": "**Ort:** In der nordöstlichen Ecke des Vorsprungs auf dem Dach des verlassenen Parkhauses an der Del Rio Blvd in La Perle",
+   "title": "Captain Kreuks – Blau"
+  },
+  "1097872": {
+   "desc": "**Ort:** Oben auf dem Seifenspender in der Damentoilette an der Küste zwischen der Bootsrampe und der Ocean Sound Rd im zentralen Corsair Key",
+   "title": "Captain Kreuks – Bordeauxrot"
+  },
+  "1097873": {
+   "desc": "**Ort:** Auf der Stufe zur Hintertür des blau-türkisen Hauses an der NW 11th Pl im südwestlichen La Perle",
+   "title": "Captain Kreuks – Lila"
+  },
+  "1097874": {
+   "desc": "**Ort:** Auf dem Boden unter einem zerzausten Bücherregal an der Küchenseite in einem gelben Haus an der Küste, das als Tatort abgesperrt ist, an der Surfside Dr im südöstlichen Key Lento",
+   "title": "Swallows Tod – Blau"
+  },
+  "1097875": {
+   "desc": "**Ort:** In einer Mappe auf einem Schrank im Wohnzimmer eines grünen Hauses an der SW 9th Ave, das als Tatort abgesperrt ist, im nördlichen Southside",
+   "title": "Swallows Tod – Bordeauxrot"
+  },
+  "1097876": {
+   "desc": "**Ort:** Oben auf einem Schrank auf der höchsten Ebene einer Treppe hinten im verlassenen Marbelle Hotel an der NW 8th St im südlichen Crosstown",
+   "title": "Swallows Tod – Lila"
+  },
+  "1097877": {
+   "desc": "**Ort:** Auf dem Boden vor einem Spind unter den Tribünen mit Blick auf die Bucht in Gloriana Key",
+   "title": "Diddler – Blau"
+  },
+  "1097878": {
+   "desc": "**Ort:** Auf der Ecke des Geländers oben auf dem Wachturm über dem Maislabyrinth abseits der Terrapin Rd östlich von Capri",
+   "title": "Diddler – Bordeauxrot"
+  },
+  "1097879": {
+   "desc": "**Ort:** Auf der Ecke des Laufstegs rund um die Werbetafel an der Ecke NE 2nd Ave und NE 9th St in Crosstown",
+   "title": "Diddler – Lila"
+  },
+  "1097880": {
+   "desc": "**Ort:** Oben auf einem Vorsprung neben der Kugel auf dem Lander oben auf dem Spaceship House an der Cedar St im westlichen Ambrosia",
+   "title": "Das desaströse Duo – Blau"
+  },
+  "1097881": {
+   "desc": "**Ort:** Im Sand neben einer Kiste und einem einsamen Sofa am Strand ganz im Westen von South Kelly County",
+   "title": "Das desaströse Duo – Bordeauxrot"
+  },
+  "1097882": {
+   "desc": "**Ort:** Oben auf dem Geländer der hinteren Terrasse hinter Gebäude Nr. 2 auf dem Campingplatz abseits der Terrapin Rd in der nordwestlichen Ecke von North Mariana County",
+   "title": "Das desaströse Duo – Lila"
+  },
+  "1097883": {
+   "desc": "**Ort:** Auf dem Vorsprung am Dachrand des Wartungsgebäudes neben Tamarro Spritz und dem Dock Ring an den Docks im östlichen Downtown",
+   "title": "iFred – Blau"
+  },
+  "1097884": {
+   "desc": "**Ort:** Auf der Fensterbank eines kleinen Kaninchenschlosses im Garten des weißen Hauses mit dem Unidentified Animal Pen (UAP) an der Kingston Rd im nördlichen Watson Bay",
+   "title": "iFred – Bordeauxrot"
+  },
+  "1097885": {
+   "desc": "**Ort:** Im mittleren Fach eines kleinen Bücherregals in der Ecke des Schlafzimmers in einem roten Wohnwagen an der NW 21st Pl im südwestlichen Balsero",
+   "title": "iFred – Lila"
+  },
+  "1097886": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche der zweiten Wohnung von links im 1. Stock des westlichsten roten Wohnblocks an der Formosa Ave im zentralen Hamlet",
+   "title": "Illuminaughty – Blau"
+  },
+  "1097887": {
+   "desc": "**Ort:** Auf einem Vorsprung auf dem Dach eines Eckgebäudes unter einem Wandbild „What is... out there!?“ neben einem Gartenzwerg an der Ecke NE 5th Ave und Coral Ave in Stockyard",
+   "title": "Illuminaughty – Bordeauxrot"
+  },
+  "1097888": {
+   "desc": "**Ort:** An der Seite einer Korkwand in der Garage eines Verschwörungstheoretikers, die an ein cremefarbenes Haus zum Verkauf angebaut ist, an der Grace Ave in Belville",
+   "title": "Illuminaughty – Lila"
+  },
+  "1097889": {
+   "desc": "**Ort:** Oben auf einem Vorsprung hinter einem Münzautomaten für Tierfutter neben dem Gehege des Dunklen Tigerpythons in der Mitte des Marshland Animal Park im nördlichen Gullet Marsh",
+   "title": "Ratface – Blau"
+  },
+  "1097890": {
+   "desc": "**Ort:** Auf einem Hundebett auf dem Dach einer Hundehütte im Garten einer großen gelben Villa in der Sackgasse der Coconut Cove Ct im westlichen Capri",
+   "title": "Ratface – Bordeauxrot"
+  },
+  "1097891": {
+   "desc": "**Ort:** Oben auf einem Vorsprung, der an einem Baum hinaufführt und für Katzen gedacht ist, im Garten eines blauen, patriotisch geschmückten Hauses an der Ecke Tidewater Dr und Tallaloko Lake Rd im südlichen East Lummox County",
+   "title": "Ratface – Lila"
+  },
+  "1097892": {
+   "desc": "**Ort:** Oben auf der Mikrowelle im Pausenraum der Mitarbeiter hinten in der LTD-Tankstelle am Seaview Blvd in Ocean Beach",
+   "title": "Verrat im Silbernen Zeitalter – Blau"
+  },
+  "1097893": {
+   "desc": "**Ort:** In der Damentoilette auf einem kleinen Parkplatz am Meer am Ende einer Nebenstraße abseits der Loggerhead Rd neben Bobcat Bight am nördlichen Rand von Bobcat Key",
+   "title": "Verrat im Silbernen Zeitalter – Bordeauxrot"
+  },
+  "1097894": {
+   "desc": "**Ort:** Oben auf einer Gefriertruhe in dem Raum unter dem blauen Haus abseits der Buckeye Rd in Watson Bay",
+   "title": "Verrat im Silbernen Zeitalter – Lila"
+  },
+  "1097895": {
+   "desc": "**Ort:** Oben auf einem Picknicktisch auf der vorderen Terrasse der Juliet Terrance Apartments, an der Südseite des Gebäudes, an der SW 6th St im südlichen Salton",
+   "title": "Swallow – Blau"
+  },
+  "1097896": {
+   "desc": "**Ort:** Hinter einen Feuermelder gesteckt neben dem Aufzug im Bahnhof Vice City Airport Village im westlichen Salton",
+   "title": "Swallow – Bordeauxrot"
+  },
+  "1097897": {
+   "desc": "**Ort:** Oben auf einem Regal mit Kassetten im Wohnzimmer eines roten Wohnwagens am Fluss abseits der Gellhorn Ave im westlichen Port Gellhorn",
+   "title": "Swallow – Lila"
+  },
+  "1097898": {
+   "desc": "**Ort:** Oben auf der Mikrowelle im Pausenraum der Mitarbeiter hinten in der LTD-Tankstelle an der Vela Rota Dr im nördlichen Capri",
+   "title": "Der Ratster – Blau"
+  },
+  "1097899": {
+   "desc": "**Ort:** Unter einem blauen Stuhl neben einem Wartungsgebäude über der Zugangstür zur Kanalisation im südlichen East Lummox County",
+   "title": "Der Ratster – Bordeauxrot"
+  },
+  "1097900": {
+   "desc": "**Ort:** Auf dem Geländer oben auf dem Aussichtsturm über dem Sumpf neben einer Alligatorstatue im nördlichen Buckskin Swamp",
+   "title": "Der Ratster – Lila"
+  },
+  "1097901": {
+   "desc": "**Ort:** Oben auf einem Hocker im Wartungsraum hinten in der Xero-Tankstelle an der Bayside Dr im nordwestlichen Tequesta",
+   "title": "Todd – Blau"
+  },
+  "1097902": {
+   "desc": "**Ort:** Unter einem Beistelltisch auf der verglasten Veranda mit Pool hinten an einer großen weißen Villa an der Fairview Dr in Waning Sands",
+   "title": "Todd – Bordeauxrot"
+  },
+  "1097903": {
+   "desc": "**Ort:** Auf dem Boden oben auf dem Aussichtsturm unter einer Bank am Südstrand des Richard Barebone Park",
+   "title": "Todd – Lila"
+  },
+  "1097904": {
+   "desc": "**Ort:** Am Ende einer weißen Bank an der Seite des Souvenirladens Wonder Whale am Sunbelt Hwy im südlichen Key Lento",
+   "title": "Wokester – Blau"
+  },
+  "1097905": {
+   "desc": "**Ort:** In einem Aktenschrank in einem Flur im Bereich nur für Mitarbeiter hinten in Randy's Big Gas Mart an der Seabell Ave im südlichen Watson Bay",
+   "title": "Wokester – Bordeauxrot"
+  },
+  "1097906": {
+   "desc": "**Ort:** Unter einem Lagerregal auf einer Holzpalette im Lagerraum hinter Ruth & Tamar's Market an der Del Rio Blvd in La Perle",
+   "title": "Wokester – Lila"
+  },
+  "1097907": {
+   "desc": "**Ort:** Unter einem Outdoor-Sofa auf dem Balkon im 1. Stock vor Wohnung 16 im blau-weißen Apartmentkomplex an der Ecke Harvorside Ave und Huevo St in Ocean Beach",
+   "title": "Alexander Avain – Hellorange"
+  },
+  "1097908": {
+   "desc": "**Ort:** Im Pausenraum der Mitarbeiter hinten in der LTD-Tankstelle an der Cicada Ave in Hamlet",
+   "title": "Alexander Avain – Marineblau"
+  },
+  "1097909": {
+   "desc": "**Ort:** Auf dem Boden in einem kleinen Abstellraum zwischen Badezimmer und Schlafzimmer in Wohnung 204 im obersten Stock des orange-weißen Apartmentkomplexes an der Mirimar Dr im nördlichen Crosstown",
+   "title": "Alexander Avain – Silber"
+  },
+  "1097910": {
+   "desc": "**Ort:** Auf dem Vorsprung rund um die oberste Ebene des Parkhauses neben einem Parkautomaten unter dem Gebäude der Vice Seven Condominiums an der SW 4th St in Tequesta",
+   "title": "Asher Rodriguez – Standard"
+  },
+  "1097911": {
+   "desc": "**Ort:** Oben auf einem L-förmigen Outdoor-Sofa auf dem Balkon im obersten Stock hinten am beigen Haus am Wasser an der Catalan Blvd in Waning Sands",
+   "title": "D'Angelou Miles – Standard"
+  },
+  "1097912": {
+   "desc": "**Ort:** Oben auf einem mittleren Regalbrett an der Seitenwand des östlichsten Lagercontainers abseits der SW 7th Ave im südlichen Salton",
+   "title": "Demario Richardson – Bronze"
+  },
+  "1097913": {
+   "desc": "**Ort:** Im mittleren Fach eines Lagerschranks im hinteren Lagerraum von Buck's Pawn Shop an der Orchard Ave im südlichen Port Gellhorn",
+   "title": "Demario Richardson – Gold"
+  },
+  "1097914": {
+   "desc": "**Ort:** Unter einem Klappstuhl neben der Tür zum Dachzugang oben auf dem großen Geschäftsgebäude an der Thompson Ave in Ocean Beach",
+   "title": "Demario Richardson – Silber"
+  },
+  "1097915": {
+   "desc": "**Ort:** Oben auf dem untersten Sitz der südlichsten Tribüne neben den beiden Basketballplätzen im Park im nördlichen Belville",
+   "title": "Dimitri Petrov – Standard"
+  },
+  "1097916": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche des blau-weißen Hauses an der Northbrook Dr in Little Cuba",
+   "title": "Lamont Berry – Standard"
+  },
+  "1097917": {
+   "desc": "**Ort:** Im zweitniedrigsten Regalfach neben dem Fernseher in der vierten Wohnung im 2. Stock des Imperial Plaza, mit Blick nach Südosten, an der NW 9th Ave in La Perle",
+   "title": "Lev Volkov – Bronze"
+  },
+  "1097918": {
+   "desc": "**Ort:** Unter einem Klappstuhl auf einem Basketballplatz im Vorgarten einer Villa im südöstlichen Abschnitt der Delamore Dr gegenüber den Leaf Links",
+   "title": "Lev Volkov – Gold"
+  },
+  "1097919": {
+   "desc": "**Ort:** Auf der Ecke der Arbeitsplatte in der freistehenden Garage mit Heimstudio vor einer großen Villa auf der Halbinsel nordwestlich von Capri",
+   "title": "Lev Volkov – Silber"
+  },
+  "1097920": {
+   "desc": "**Ort:** In einer Mappe auf einem Billardtisch in der Garage einer gelben Villa an der Ostküste von Vespucci Island",
+   "title": "Noah Marcus – Bronze"
+  },
+  "1097921": {
+   "desc": "**Ort:** Unter einem blauen Stuhl oben auf einem einsamen Turm nahe der Westküste der südlichsten Insel der Riquezas Keys",
+   "title": "Noah Marcus – Gold"
+  },
+  "1097922": {
+   "desc": "**Ort:** Auf der Ecke eines Gartentisches unter einem Pavillon auf der Terrasse eines Raums neben dem Kreisverkehr zum Gebäude Lotus Two an der Bayside Dr in der nördlichen Ecke von Tequesta Retreat",
+   "title": "Noah Marcus – Silber"
+  },
+  "1097923": {
+   "desc": "**Ort:** Auf dem Boden neben einem weißen Rucksack auf einem kleinen Basketballplatz hinter dem Crastenburg Key Lento Resort an der Küste im südlichen Key Lento",
+   "title": "Remy Herbert – Hellorange"
+  },
+  "1097924": {
+   "desc": "**Ort:** Auf der Arbeitsplatte in der Garage mit Heimstudio einer beigen Villa an der Clovis Way im nordwestlichen Capri",
+   "title": "Remy Herbert – Marineblau"
+  },
+  "1097925": {
+   "desc": "**Ort:** Oben auf einem Tisch vor einer Spielekonsolen-Ecke in der zweiten Wohnung von links im 1. Stock der El Lado Soleado Condominiums an der NW 3rd Ave im zentralen Little Cuba",
+   "title": "Remy Herbert – Silber"
+  },
+  "1097926": {
+   "desc": "**Ort:** Oben auf dem steinernen Vorsprung über dem Wasser neben einer Leiter und einem Pavillon an der Südspitze der östlichen Insel der Waning Sands",
+   "title": "Rion Yapa – Hellorange"
+  },
+  "1097927": {
+   "desc": "**Ort:** Unter einem blauen Stuhl am Hintereingang zum Hawthorne-Flügel des St. Vitus Medical Center auf Penmarch Isle",
+   "title": "Rion Yapa – Marineblau"
+  },
+  "1097928": {
+   "desc": "**Ort:** Neben einer Zeitschrift im mittleren Fach eines Lagerregals hinter dem Garagentor zu Lagerbox Nr. 10 in der Garage von Lock 'N' Store Self Storage unter der I-97-Brücke im westlichen Crosstown",
+   "title": "Rion Yapa – Silber"
+  },
+  "1097929": {
+   "desc": "**Ort:** Auf einem Schreibtisch vor einem Computer mit lila Bildschirm im Büro hinten in der Xero-Tankstelle an der SW 3rd Ave in Southside",
+   "title": "Taylor Blanc – Standard"
+  },
+  "1097930": {
+   "desc": "**Ort:** Oben auf einem Schaltkasten in der Ecke der Plattform über dem Wasser zwischen der Yellow Jack Sports Bar und einem kleinen Schuppen hinter dem Geldautomaten an der Longship Dr im südwestlichen Watson Bay",
+   "title": "Wenyen Deng – Standard"
+  },
+  "1097955": {
+   "desc": "**Ort:** Oben auf einem Schuhregal am Hintereingang eines grauen Hauses an der Ostseite des Lake Tallaloko in East Lummox County",
+   "title": "Blake Balls – Bronze"
+  },
+  "1097956": {
+   "desc": "**Ort:** Auf der Ecke einer Kommode neben einem Koffer im Schlafzimmer eines weiß-blauen, Krever-freundlichen Hauses an der Maple Ln im westlichen Ambrosia",
+   "title": "Blake Balls – Gold"
+  },
+  "1097957": {
+   "desc": "**Ort:** Im zweiten Fach eines Lagerschranks an der Wand der Garage eines lila Hauses an der Clovis Way im nordwestlichen Capri",
+   "title": "Blake Balls – Silber"
+  },
+  "1097958": {
+   "desc": "**Ort:** Oben auf einem Stapel Spinde in einem kleinen Freizeitbereich neben den Docks an der Küste der Shoeless Keys",
+   "title": "Christian Delgado – Standard"
+  },
+  "1097959": {
+   "desc": "**Ort:** Auf der Kante einer Bank an der Südseite des Bahnhofs Vice Civic Center im westlichen Downtown",
+   "title": "Christian Freeman – Tiefrot"
+  },
+  "1097960": {
+   "desc": "**Ort:** Oben auf einem Vorsprung unter der Sichtschutzwand hinter dem blauen Apartmenthaus an der Longship Dr im südwestlichen Watson Bay",
+   "title": "Christian Freeman – Marineblau"
+  },
+  "1097961": {
+   "desc": "**Ort:** Oben auf dem obersten Laufsteg an der Seite des Gellhorn-Drive-In-Schilds an der Ecke I-404 und Gellhorn Ave in Port Gellhorn",
+   "title": "Christian Freeman – Silber"
+  },
+  "1097962": {
+   "desc": "**Ort:** Auf der Arbeitsplatte an der Wand der Garage eines Backsteinhauses von Bikern an der Lakewood Way in Ambrosia",
+   "title": "Duke King – Tiefrot"
+  },
+  "1097963": {
+   "desc": "**Ort:** Oben auf einem Schaltkasten auf dem Dach des Pollo-Diablo-Gebäudes abseits der Palmetto Ave im östlichen Hamlet",
+   "title": "Duke King – Marineblau"
+  },
+  "1097964": {
+   "desc": "**Ort:** Oben auf einem Aktenschrank in einem Modulgebäude in der Mitte des Breakwater Quarry in North Mariana County",
+   "title": "Duke King – Silber"
+  },
+  "1097965": {
+   "desc": "**Ort:** Unter einem Stuhl auf der Veranda eines rot-weißen Wohnwagens am Wasser abseits der Seabell Ave in Watson Bay",
+   "title": "Garth Buxton – Standard"
+  },
+  "1097966": {
+   "desc": "**Ort:** Oben auf einem Schubladensystem aus Kunststoff in der unaufgeräumten Garage einer großen cremefarbenen Villa am südlichen Ufer der Neptune Cir in Vespucci Beach",
+   "title": "Ichiro Yamada – Bronze"
+  },
+  "1097967": {
+   "desc": "**Ort:** Auf einem Sofa in der Garage eines großen Hauses an der Ecke Mamey Cir im südlichen Waning Sands",
+   "title": "Ichiro Yamada – Gold"
+  },
+  "1097968": {
+   "desc": "**Ort:** Oben auf einem Tisch in der Mitte des Gepäckraums im Terminal E des Port Vice City am nordwestlichen Ende der Insel",
+   "title": "Ichiro Yamada – Silber"
+  },
+  "1097969": {
+   "desc": "**Ort:** Auf dem Boden neben der Bank an der Bushaltestelle North Vice Ave - A in Downtown",
+   "title": "Juan Carlos Garcia – Standard"
+  },
+  "1097970": {
+   "desc": "**Ort:** In einer Mappe auf der Kommode, auf der der Fernseher steht, im Wohnzimmer eines rot-weißen Wohnwagens an der Spruce Ln im westlichen Ambrosia",
+   "title": "Lalo Velasco – Bronze"
+  },
+  "1097971": {
+   "desc": "**Ort:** Im zweiten Fach eines Lagerschranks an der Rückwand der Garage einer großen Villa am Wasser an der Ravella Dr im südlichen Capri",
+   "title": "Lalo Velasco – Gold"
+  },
+  "1097972": {
+   "desc": "**Ort:** Auf der Ecke einer halbhohen Mauer im Außengang zwischen den Zimmern im 1. Stock des Atlantis Hotel an der Shore Dr in Ocean Beach",
+   "title": "Lalo Velasco – Silber"
+  },
+  "1097973": {
+   "desc": "**Ort:** Auf dem mittleren Dach unter einem Stuhl neben der Tür zum Dachzugang hinter dem Schuhgeschäft Sole Bros Discount Footwear an der Vineyard Dr in der nordwestlichen Ecke von Oldby Island",
+   "title": "Mario Rugama – Tiefrot"
+  },
+  "1097974": {
+   "desc": "**Ort:** Auf der Arbeitsplatte in der Ecke der Garage einer weißen Villa in der Sackgasse am Ende der Caravel Ct im östlichen Belville",
+   "title": "Mario Rugama – Marineblau"
+  },
+  "1097975": {
+   "desc": "**Ort:** Oben auf einer Bank an der Nordseite der Xero-Tankstelle am US-628 in Millport",
+   "title": "Mario Rugama – Silber"
+  },
+  "1097976": {
+   "desc": "**Ort:** Oben auf einem Holztisch an der Wand am östlichen Ende des Tisha-Wocka Flea Market im südwestlichen Balsero",
+   "title": "Ricardo Zamudio – Standard"
+  },
+  "1097977": {
+   "desc": "**Ort:** In einer Zeitschrift unter einem Stuhl auf dem Laufsteg über den Tribünen des Hummingbird Park Baseball Stadium in der nordwestlichen Ecke des Hummingbird Park in Ocean Beach",
+   "title": "Seo-Jun Kim – Standard"
+  },
+  "1097978": {
+   "desc": "**Ort:** Im höchsten Aussichtsturm auf der Fensterbank der Wheeler Apartments an der Atlantic Ave in Ocean Beach",
+   "title": "Steven Kendricks – Standard"
+  },
+  "1097979": {
+   "desc": "**Ort:** Im dritten Regalfach von unten in einem Bücherregal an der Wand am Eingang zu Wohnung 16 im 2. Stock des gelben Apartmentkomplexes abseits der Mirimar Dr in La Perle",
+   "title": "Alvin Orlowski – Standard"
+  },
+  "1097980": {
+   "desc": "**Ort:** An der Seite einer Korkwand im Personalflur hinter der Tür hinter den Laufbändern im 2. Stock des Ajax Gym an der Vickery Dr auf Oldby Island",
+   "title": "Anthony Poke II – Tiefrot"
+  },
+  "1097981": {
+   "desc": "**Ort:** Oben auf den Stufen, die zur Villa an der U-förmigen Einfahrt abseits der Emory Ave im südwestlichen Peacock Bay hinaufführen",
+   "title": "Anthony Poke II – Marineblau"
+  },
+  "1097982": {
+   "desc": "**Ort:** Auf dem Tresen des Rettungsschwimmergebäudes am nordöstlichen Strand in Washington Beach",
+   "title": "Anthony Poke II – Silber"
+  },
+  "1097983": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch neben einem Laptop im Rettungsschwimmerturm am Südstrand von Gloriana Key",
+   "title": "Armando Ibarra Jr. – Standard"
+  },
+  "1097984": {
+   "desc": "**Ort:** Oben auf dem höchsten Sitz der nördlichen Tribüne rund um das Priscilla Kenedy Field an der Discovery St im südwestlichen Belville",
+   "title": "Atonga Alaalatoa – Standard"
+  },
+  "1097985": {
+   "desc": "**Ort:** Oben auf einem Uniformregal an der Ecke im Personalflur hinter der Rezeption der Vice-Dale County Fire Rescue Station No. 35 an der Gulf St im zentralen Port Vice City",
+   "title": "Bruce Goosen – Standard"
+  },
+  "1097986": {
+   "desc": "**Ort:** Unter einem Stuhl neben der Tür zum Dachzugang oben auf dem Cappa-Applicance-Gebäude an der NE 4th Ave im nördlichen Crosstown",
+   "title": "B'Ryan Barnett – Bronze"
+  },
+  "1097987": {
+   "desc": "**Ort:** Auf der Ecke des Laufstegs rund um die Werbetafel an der Ecke NW 9th St und NW 5th St im zentralen Rockridge",
+   "title": "B'Ryan Barnett – Gold"
+  },
+  "1097988": {
+   "desc": "**Ort:** Auf dem Vorsprung vor dem Fenster des Foodtrucks Perry's Famous Wide Burgers neben dem Parkplatz zum Strand an der Loggerhead Rd im nördlichen Bobcat Key",
+   "title": "B'Ryan Barnett – Silber"
+  },
+  "1097989": {
+   "desc": "**Ort:** Auf der Ecke der Korkwand im Lagerraum hinten im 247 an der Ecke Emory Ave und US-82 im östlichen Hamlet",
+   "title": "Christian Yee – Tiefrot"
+  },
+  "1097990": {
+   "desc": "**Ort:** Unter einer Treppe zwischen zwei Podesten, die in den 1. Stock hinaufführt, hinten am rot-weißen Apartmenthaus an der Spirea Ln in Ocean Beach",
+   "title": "Christian Yee – Marineblau"
+  },
+  "1097991": {
+   "desc": "**Ort:** Auf der höchsten Ebene der Tribüne an der Ostseite des Footballfelds der Jackals abseits der US-183 im südöstlichen Capri",
+   "title": "Christian Yee – Silber"
+  },
+  "1097992": {
+   "desc": "**Ort:** Auf einem Regal unter dem Fernseher im weißen Haus am Wasser an der Sunset Dr im südwestlichen Key Lento",
+   "title": "Dartanyon Pearson – Standard"
+  },
+  "1097993": {
+   "desc": "**Ort:** Unter einer Parkbank im nordwestlichen Abschnitt eines Teichs abseits der El Joven Blvd im nordöstlichen Southside",
+   "title": "James Bowery – Tiefrot"
+  },
+  "1097994": {
+   "desc": "**Ort:** Oben auf einem geschlossenen Whirlpool auf der hinteren Terrasse eines weiß-grauen Hauses an der Südseite der Mamey Cir in Waning Sands",
+   "title": "James Bowery – Marineblau"
+  },
+  "1097995": {
+   "desc": "**Ort:** Unter einem Stuhl neben einer Tür auf dem hinteren Balkon der Wohnungen im Erdgeschoss des Greenwood Tower South an der Shore Ct in Ocean Beach",
+   "title": "James Bowery – Silber"
+  },
+  "1097996": {
+   "desc": "**Ort:** Oben auf einer Werkbank in der Garage einer weißen, modernen Villa abseits der Ocean Sound Rd auf der südlichen Halbinsel von Catalan Key",
+   "title": "Robbie Stine – Bronze"
+  },
+  "1097997": {
+   "desc": "**Ort:** In einem Tresor auf einer Kommode in der Ecke des Schlafzimmers in einem braun-beigen Wohnmobil unter der I-97-Brücke an der Grenze zwischen Crosstown und La Perle",
+   "title": "Robbie Stine – Gold"
+  },
+  "1097998": {
+   "desc": "**Ort:** Auf der Ecke eines Schreibtischs in einem Büro oben auf einer Leiter über dem Stone-Hills-Sägewerk nahe der Schotterstraße abseits der Forest Mill Rd im nördlichen Mount Kalaga National Park",
+   "title": "Robbie Stine – Silber"
+  },
+  "1097999": {
+   "desc": "**Ort:** Auf dem steinernen Geländer der hinteren Terrasse im 1. Stock des Spirituosenladens Partytown U.S.A. an der Ecke SW 17th St und SW 7th Ave im südlichen Salton",
+   "title": "Tayson Briggs – Standard"
+  },
+  "1098000": {
+   "desc": "**Ort:** Angelehnt an einen namenlosen Grabstein auf dem Friedhof vor der heruntergekommenen Kirche abseits der SR-45 in Grayson",
+   "title": "Thien Trinh – Bronze"
+  },
+  "1098001": {
+   "desc": "**Ort:** Auf dem Glasvorsprung oben auf dem höchsten Turm am Wasser des Restaurants Bitehouse an der Longship Dr im westlichen Watson Bay",
+   "title": "Thien Trinh – Gold"
+  },
+  "1098002": {
+   "desc": "**Ort:** Oben auf dem Geländer rund um die vordere Veranda eines großen blauen Bauernhauses nahe der US-183 im östlichen Gellhorn",
+   "title": "Thien Trinh – Silber"
+  },
+  "1098003": {
+   "desc": "**Ort:** In einer freistehenden Garage in Form einer Scheune, auf einer Werkbank neben einem großen Bauernhaus an der US-70 im westlichen Frogswater",
+   "title": "Anthony Herndon – Bronze"
+  },
+  "1098004": {
+   "desc": "**Ort:** In einem Tresor in der südlichen Garage des Sunrise Motel an der Bayside Dr in Tequesta",
+   "title": "Anthony Herndon – Gold"
+  },
+  "1098005": {
+   "desc": "**Ort:** Unter einer Mappe auf den Tischen in der Mitte des Raums hinter dem Fundbüro an den Terminals des VCIA",
+   "title": "Anthony Herndon – Silber"
+  },
+  "1098006": {
+   "desc": "**Ort:** Oben auf dem Geländer des obersten Turms der Aurora Theaters in Peacock Bay",
+   "title": "Aoi Watanabe – Standard"
+  },
+  "1098007": {
+   "desc": "**Ort:** Im Spielerunterstand eines Baseballfelds auf dem Boden neben einer Sporttasche im großen Park in Ocean Beach",
+   "title": "Carlos Larios – Bronze"
+  },
+  "1098008": {
+   "desc": "**Ort:** Unter einem Gartenstuhl auf dem Dach eines gelben Apartmentkomplexes an der NW 9th St im östlichen Rockridge",
+   "title": "Carlos Larios – Gold"
+  },
+  "1098009": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch neben dem Eingang zum Lagerhaus von U.S. National Mail an der NW 17th St im südlichen Balsero",
+   "title": "Carlos Larios – Silber"
+  },
+  "1098010": {
+   "desc": "**Ort:** Auf der Arbeitsplatte an der Seitenwand einer Garage in einem weißen Haus an der Grave Ave im westlichen Belville",
+   "title": "Franklin Turner – Bronze"
+  },
+  "1098011": {
+   "desc": "**Ort:** Oben auf einer Kommode neben der Treppe im 1. Stock einer Villa an der Coconut Cove Ct im westlichen Capri",
+   "title": "Franklin Turner – Gold"
+  },
+  "1098012": {
+   "desc": "**Ort:** Auf einer Arbeitsplatte in der Ecke der Garage einer Villa an der Catalan Blvd im südlichen Waning Sands",
+   "title": "Franklin Turner – Silber"
+  },
+  "1098013": {
+   "desc": "**Ort:** Am Ende des Geländers des Balkons im 1. Stock des großen gelben Apartmentkomplexes an der Galerina St im zentralen Hamlet",
+   "title": "Jesus De Fuente – Standard"
+  },
+  "1098014": {
+   "desc": "**Ort:** Unter einem blauen Freizeitbereich neben einem Apartmentkomplex, in einer Halterung neben einem Schachbrett, an der SW 4th St im südlichen Salton",
+   "title": "Jonah Clemmons – Tiefrot"
+  },
+  "1098015": {
+   "desc": "**Ort:** Auf dem Dach des Sloppy Joe's Steakhouse neben der Zugangstür und einem Klappstuhl abseits der SW 10th Ave in Southside",
+   "title": "Jonah Clemmons – Marineblau"
+  },
+  "1098016": {
+   "desc": "**Ort:** Oben auf einem Tisch an der Wand eines Schlafzimmers in einem Haus am Fluss auf der nördlichen Insel von Watson Bay",
+   "title": "Jonah Clemmons – Silber"
+  },
+  "1098017": {
+   "desc": "**Ort:** Oben auf dem steinernen Geländer der Terrasse vor der Ranger Station des Moreau Pass State Park nahe dem Fluss im östlichen Moreau",
+   "title": "Miguel Ayala – Standard"
+  },
+  "1098018": {
+   "desc": "**Ort:** Oben auf der nördlichen Bank an der Westseite im Bahnhof im nördlichen Tequesta",
+   "title": "Samuel Buono – Tiefrot"
+  },
+  "1098019": {
+   "desc": "**Ort:** Oben auf einer Bank auf der Terrasse eines Holzhauses neben einem Gartenzwerg an der Seabell Ave in Watson Bay",
+   "title": "Samuel Buono – Marineblau"
+  },
+  "1098020": {
+   "desc": "**Ort:** Oben auf einem Schaltkasten ganz oben auf einem Funkmast vor dem Mariana County Sheriff's Office am US-82 in Grassrivers",
+   "title": "Samuel Buono – Silber"
+  },
+  "1098021": {
+   "desc": "**Ort:** Auf dem Vorsprung rund um den geschlossenen Kiosk Sandy Snacks in Washington Beach",
+   "title": "Si–Woo Choo – Standard"
+  },
+  "1098022": {
+   "desc": "**Ort:** Auf dem Boden neben einem Swimmingpool zwischen zwei Strandstühlen hinter einem rosa Haus östlich von Belville",
+   "title": "Terrence Jackson – Tiefrot"
+  },
+  "1098023": {
+   "desc": "**Ort:** Auf dem Boden zwischen einer roten Sporttasche und einer Bank am Bahnhof zwischen Grassrivers und North Mariana County",
+   "title": "Terrence Jackson – Marineblau"
+  },
+  "1098024": {
+   "desc": "**Ort:** Oben auf der Ecke eines Holzstapels in einem Container im Vorgarten einer Ranch an der Tallaloko Lake Rd in East Lummox County",
+   "title": "Terrence Jackson – Silber"
+  },
+  "1098025": {
+   "desc": "**Ort:** Auf der Kante einer Bank im Spielerunterstand eines Baseballfelds an der Westseite von Ambrosia",
+   "title": "Victor Maravilla – Standard"
+  },
+  "1098026": {
+   "desc": "**Ort:** An der Seite des Kühlschranks im Personalraum der Hamlet-Autowäsche an der Vine St im westlichen Hamlet",
+   "title": "Xavier Gomez – Standard"
+  },
+  "1098027": {
+   "desc": "**Ort:** Auf dem obersten Sitz der nördlichsten Tribüne neben den beiden Tennisplätzen und dem Basketballplatz hinter dem Colonel Crystal Recreation Center an der Willow Ave im nördlichen Ambrosia",
+   "title": "Carl Camp – Standard"
+  },
+  "1098028": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche eines blauen Wohnwagens an der Meadowlark Rd im westlichen Ambrosia",
+   "title": "Chibuike Bello – Bronze"
+  },
+  "1098029": {
+   "desc": "**Ort:** In der freistehenden Garage einer großen, beigen Villa am Wasser, auf der Arbeitsplatte, am Flamingo Pkwy im nordöstlichen Waning Sands",
+   "title": "Chibuike Bello – Gold"
+  },
+  "1098030": {
+   "desc": "**Ort:** Auf dem Dachrand neben einer Leiter über dem Little Cuba Payday Loans Store an der NW 4th Ave im nördlichen Little Cuba",
+   "title": "Chibuike Bello – Silber"
+  },
+  "1098031": {
+   "desc": "**Ort:** Oben auf dem Geländer des Balkons im 1. Stock auf der rechten Seite des gelb-türkisen Apartmenthauses an der Grape St in Ocean Beach",
+   "title": "Damarion Carter – Lila"
+  },
+  "1098032": {
+   "desc": "**Ort:** In einer Mappe auf einem Schrank im Dachhof des Avast-Apartmenthauses an der Atlantic Ave in Washington Beach",
+   "title": "Damarion Carter – Silber"
+  },
+  "1098033": {
+   "desc": "**Ort:** Auf der Ecke des Laufstegs rund um die Werbetafel über der I-97 in den Waning Sands",
+   "title": "Damarion Carter – Gelb"
+  },
+  "1098034": {
+   "desc": "**Ort:** Oben auf dem Metallgeländer des Balkons im 1. Stock des weißen Backsteinhauses an der NW 3rd Ave in Little Cuba",
+   "title": "Jackson Belton – Standard"
+  },
+  "1098035": {
+   "desc": "**Ort:** Am Ende der nördlichen Bank im Bahnhof Tequesta über der South Vice Ave in Tequesta",
+   "title": "Jakob Markic – Lila"
+  },
+  "1098036": {
+   "desc": "**Ort:** Oben auf einer schmutzigen Waschmaschine unter einer Treppe zwischen den beiden Hälften des rot-weißen Apartmentkomplexes an der Northbrook Dr im nördlichen Little Cuba",
+   "title": "Jakob Markic – Silber"
+  },
+  "1098037": {
+   "desc": "**Ort:** Auf dem Sockel des Basketballkorbs im Vorgarten eines grauen Hauses an der Ostseite des Lake Tallaloko in East Lummox County",
+   "title": "Jakob Markic – Gelb"
+  },
+  "1098038": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch im Kontrollturm der Brücke der Catalan Blvd über den Kanal zwischen Tequesta und Downtown",
+   "title": "Lloyd Robinson – Standard"
+  },
+  "1098039": {
+   "desc": "**Ort:** Oben auf einem Fass an der Seite des Gebäudes von Island Dreams Boat Charters am Ende des Stegs im nordöstlichen Key Lento",
+   "title": "Marquise Bernard – Standard"
+  },
+  "1098040": {
+   "desc": "**Ort:** Auf der Arbeitsplatte neben einer Zeitschrift in der Garage einer großen weißen Villa an der Mamey Cir im südlichen Waning Sands",
+   "title": "Nikkander Orlov – Lila"
+  },
+  "1098041": {
+   "desc": "**Ort:** Im zweiten Fach von unten in einem Lagerschrank unter dem Vordach am grünen Haus abseits der Seabell Ave im östlichen Watson Bay",
+   "title": "Nikkander Orlov – Silber"
+  },
+  "1098042": {
+   "desc": "**Ort:** Oben auf dem Holzgeländer rund um die hintere Terrasse des rosa Hauses an der SW 12th St in Southside",
+   "title": "Nikkander Orlov – Gelb"
+  },
+  "1098043": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch in einem kleinen Raum in der mittleren Wohnung im Erdgeschoss des gelben Apartmentkomplexes an der NW 5th St in Rockridge",
+   "title": "Oluwa Mohammed – Standard"
+  },
+  "1098044": {
+   "desc": "**Ort:** In dem Tresor auf dem Minikühlschrank im rot-beigen Wohnmobil am Flussufer abseits der I-297 im nordwestlichen East Lummox County",
+   "title": "Quinton Allen – Bronze"
+  },
+  "1098045": {
+   "desc": "**Ort:** In dem Tresor auf der Kiste in der Ecke des Sumpfhauses abseits der Emerald Springs Dr im südlichen Emerald Springs",
+   "title": "Quinton Allen – Gold"
+  },
+  "1098046": {
+   "desc": "**Ort:** In dem Tresor auf dem Schrank im hinteren Teil von Zimmer 115 des Big Day Motel am US-35 im nördlichen Ambrosia",
+   "title": "Quinton Allen – Silber"
+  },
+  "1098047": {
+   "desc": "**Ort:** Oben auf einem Nachttisch im Schlafzimmer eines gelb-weißen Wohnwagens an der Peach Palm Dr im nördlichen Key Lento",
+   "title": "Santiago Lopez – Standard"
+  },
+  "1098048": {
+   "desc": "**Ort:** Auf einem Regal hinten im Abstellraum hinter dem Laden Tropical Thrift an der Del Rio Blvd in La Perle",
+   "title": "Terrance Ericks – Bronze"
+  },
+  "1098049": {
+   "desc": "**Ort:** Auf dem Vorsprung rund um das hohe Dach des östlichen Turms des Aguilar-Apartments-Gebäudes an der SW 6th Ave in Salton",
+   "title": "Terrance Ericks – Gold"
+  },
+  "1098050": {
+   "desc": "**Ort:** Im Nur-Personal-Raum von Brock's Antiques, an einem Klemmbrett an der Wand hängend, an der Ecke NE 19th St und Crockett Ter im Decor District",
+   "title": "Terrance Ericks – Silber"
+  },
+  "1098051": {
+   "desc": "**Ort:** Auf der Fensterbank des Freizeitpavillons neben dem Copperheads-Feld an der Reservoir St im nördlichen Ambrosia",
+   "title": "Benjamin Quintana – Standard"
+  },
+  "1098052": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche des grün-weißen Wohnwagens an den Schotterstraßen, die von der Gellhorn Ave abgehen, im westlichen Port Gellhorn",
+   "title": "Bingo Johnson – Standard"
+  },
+  "1098053": {
+   "desc": "**Ort:** Oben auf dem Geländer an der vorderen Terrasse der Bar Skeeter's neben einem Tisch an der Aminita Rd im südlichen Hamlet",
+   "title": "Dravy Mease – Tiefrot"
+  },
+  "1098054": {
+   "desc": "**Ort:** Auf dem Boden auf der Ecke des Balkons im 1. Stock an der Südseite hinten am gelb-türkisen Apartmenthaus am Wasser abseits der Cubera Ln im nordwestlichen Washington Beach",
+   "title": "Dravy Mease – Silber"
+  },
+  "1098055": {
+   "desc": "**Ort:** Hängend an einer Öffnung oben an einem Spind hinten in einem Container neben dem Fitnessstudio am Strand in Ocean Beach",
+   "title": "Dravy Mease – Gelb"
+  },
+  "1098056": {
+   "desc": "**Ort:** Auf dem Boden im Schlafzimmer des weißen Messie-Hauses an der Kingston Rd im nördlichen Watson Bay",
+   "title": "Granian Beach – Standard"
+  },
+  "1098057": {
+   "desc": "**Ort:** In dem Tresor auf dem Minikühlschrank in der Mitte des rot-weiß-gelben Wohnmobils abseits der Old Fort Rd an der Westküste der großen südwestlichen Insel im Cottonmouth Lake",
+   "title": "Laki Maivia – Bronze"
+  },
+  "1098058": {
+   "desc": "**Ort:** Oben auf dem Fernsehschrank an der Wand im Fitnessraum der weißen, modernen Villa im 1. Stock am Rialto Cswy an der Nordküste von Casanova Island",
+   "title": "Laki Maivia – Gold"
+  },
+  "1098059": {
+   "desc": "**Ort:** Neben einer Sporttasche im Dachhof des hellblauen Apartmenthauses an der Ecke Atlantic Ave und Viola St im südlichen Ocean Beach",
+   "title": "Laki Maivia – Silber"
+  },
+  "1098060": {
+   "desc": "**Ort:** Oben auf der Toilette im Badezimmer des Partyhauses an der Dolphin Dr im nördlichen Key Lento",
+   "title": "Lionel Taber – Standard"
+  },
+  "1098061": {
+   "desc": "**Ort:** In einem Kartenhalter in einem Schachtisch vor dem Parkhaus des Vice City Parking Department abseits der SW 7th Ave im südlichen Salton",
+   "title": "Maximus Goldbart – Tiefrot"
+  },
+  "1098062": {
+   "desc": "**Ort:** Oben auf einem Fernsehschrank an der Unterseite des Hauses neben dem eingebauten Schuppen am Ende der Cangrejo St über dem Wasser in Southwind",
+   "title": "Maximus Goldbart – Silber"
+  },
+  "1098063": {
+   "desc": "**Ort:** Auf der Ecke eines Regals, das an der Rückwand der nordöstlichen Garage vor der großen Villa am Wasser am Flamingo Pkwy in Waning Sands hängt",
+   "title": "Maximus Goldbart – Gelb"
+  },
+  "1098064": {
+   "desc": "**Ort:** Unter einem Klappstuhl in der Ecke eines Geräteschuppens neben einem Bauernhof an der Farmers Walk im südlichen Bluegrass",
+   "title": "Randolph Topolski – Bronze"
+  },
+  "1098065": {
+   "desc": "**Ort:** In eine Zeitschrift geklemmt neben der Tür zum Dach des Fenestra-Plaza-Turms unter dem Hubschrauberlandeplatz an der SE 2nd Ave in Tequesta",
+   "title": "Randolph Topolski – Gold"
+  },
+  "1098066": {
+   "desc": "**Ort:** Oben auf einer Kiste neben einem alten Fernseher in dem kleinen Raum hinten in Farmer Scrumpy's Red Apple Orchard nahe der SR-73 im westlichen Manifest Canyon",
+   "title": "Randolph Topolski – Silber"
+  },
+  "1098067": {
+   "desc": "**Ort:** Im mittleren Fach eines Bücherregals im Wohnzimmer eines roten Wohnwagens an der NW 22nd Pl im südwestlichen Balsero",
+   "title": "Rider Butler – Bronze"
+  },
+  "1098068": {
+   "desc": "**Ort:** Auf dem Betonsockel einer Palme neben dem Hummingbird Park Pool im Hummingbird Park in Ocean Beach",
+   "title": "Rider Butler – Gold"
+  },
+  "1098069": {
+   "desc": "**Ort:** Auf dem Boden zwischen einer Bank und einem Münztelefon neben den Gleisen am Bahnhof Millport im südöstlichen Millport",
+   "title": "Rider Butler – Silber"
+  },
+  "1098070": {
+   "desc": "**Ort:** Auf der Ecke einer Bank in einer Umkleide des Fitnessstudios der Vice Seven Condominiums nahe der Dachbar in Tequesta",
+   "title": "Sione Apa – Tiefrot"
+  },
+  "1098071": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch im Hinterzimmer in Wohnung 23 im obersten Stock des bunten Apartmentkomplexes am Rialto Cswy im nordöstlichen Rockridge",
+   "title": "Sione Apa – Silber"
+  },
+  "1098072": {
+   "desc": "**Ort:** In eine Zeitschrift gesteckt neben der Seitentür auf dem Deck rund um Stick's Bar an der SR-45 in Grayson",
+   "title": "Sione Apa – Gelb"
+  },
+  "1098073": {
+   "desc": "**Ort:** Auf einer Arbeitsplatte in der Ecke der freistehenden Garage eines Bauernhauses nahe der I-297 im nordwestlichen Waning Sands",
+   "title": "Tyson Brooks – Standard"
+  },
+  "1098074": {
+   "desc": "**Ort:** Oben auf dem steinernen Geländer hinter dem Pavillon an der Nordküste der östlichen Insel der Waning Sands",
+   "title": "Zander Paton – Standard"
+  },
+  "1098075": {
+   "desc": "**Ort:** Oben auf dem Geländer über dem Wasser neben einem Dunk-Energydrink und einem Mülleimer auf dem Steg im nördlichen Catalan Key",
+   "title": "Flamer – Blau"
+  },
+  "1098076": {
+   "desc": "**Ort:** Im zweiten Regalfach eines Bücherregals auf dem Balkon im 1. Stock des Williams Guest House in der Innenstadt von Grayson",
+   "title": "Flamer – Rot"
+  },
+  "1098077": {
+   "desc": "**Ort:** An die Seite einer Korkwand gepinnt unter einem Vordach neben den Toiletten im Paradise-Wohnmobilpark im östlichen Watson Bay",
+   "title": "Flamer – Weiß"
+  },
+  "1098078": {
+   "desc": "**Ort:** Oben auf dem Tisch im Hinterbüro des Xero Food Mart im nordöstlichen Ambrosia",
+   "title": "Flamer & Right Wing – Blau"
+  },
+  "1098079": {
+   "desc": "**Ort:** Oben auf dem Vordach über dem Eingang des verlassenen Bürogebäudes neben einem Stuhl und einem Haufen Zeitschriften im nördlichen Capri",
+   "title": "Flamer & Right Wing – Rot"
+  },
+  "1098080": {
+   "desc": "**Ort:** Oben auf einem Schlüsselbrett in der Garage eines weißen Hauses im südlichen Waning Sands",
+   "title": "Flamer & Right Wing – Weiß"
+  },
+  "1098081": {
+   "desc": "**Ort:** In einer freistehenden Garage gegenüber einem Bauernhaus, auf einer hölzernen Werkbank, in North Leonard County",
+   "title": "Great Uncle Sam – Blau"
+  },
+  "1098082": {
+   "desc": "**Ort:** Auf dem Boden des Mitarbeiterbadezimmers neben der Toilette hinten in der RON-Tankstelle an der Ecke SW 4th St und Oleander Blvd auf Oldby Island",
+   "title": "Great Uncle Sam – Rot"
+  },
+  "1098083": {
+   "desc": "**Ort:** Oben auf dem Geländer links vom Eingang der Tikibar Anakala Sam's an der Küste von Ambrosia",
+   "title": "Great Uncle Sam – Weiß"
+  },
+  "1098084": {
+   "desc": "**Ort:** Auf dem Dach des Lagerhauses von Domestic Timbers unter einem Plastikstuhl im südöstlichen Balsero, gegenüber dem Pay 'N' Spray",
+   "title": "Great Uncle Sam & President Blunt – Blau"
+  },
+  "1098085": {
+   "desc": "**Ort:** Auf dem Boden in der Herrentoilette hinter dem Emerald Springs Country Store an der Emerald Springs Dr im südlichen Emerald Springs",
+   "title": "Great Uncle Sam & President Blunt – Rot"
+  },
+  "1098086": {
+   "desc": "**Ort:** Oben auf einer Waschmaschine neben einem Wäschekorb in einem Wohnwagen im nördlichen Port Gellhorn",
+   "title": "Great Uncle Sam & President Blunt – Weiß"
+  },
+  "1098087": {
+   "desc": "**Ort:** Oben auf dem Wasserturm mit der amerikanischen Flagge im nördlichen Ambrosia, neben einem Klappstuhl",
+   "title": "Immigrantasma – Blau"
+  },
+  "1098088": {
+   "desc": "**Ort:** Oben auf einer Toilette in der Damentoilette des Abismo Key State Park im westlichen Abismo Key",
+   "title": "Immigrantasma – Rot"
+  },
+  "1098089": {
+   "desc": "**Ort:** Am Kühlschrank hängend in einem weiß-gemauerten Haus an der NW 10th Ave in La Perle",
+   "title": "Immigrantasma – Weiß"
+  },
+  "1098090": {
+   "desc": "**Ort:** Auf einem Sofa in einem kleinen nachgestellten Schlachtfeld knapp nördlich von Port Gellhorn",
+   "title": "President Blunt – Blau"
+  },
+  "1098091": {
+   "desc": "**Ort:** Auf der Ecke des Werbetafel-Laufstegs über der I-404 südöstlich von Port Gellhorn",
+   "title": "President Blunt – Rot"
+  },
+  "1098092": {
+   "desc": "**Ort:** Gegen ein Fenster gelehnt auf einer Fensterbank an der Seite des Restaurants Cor Blimey! im nördlichen Capri",
+   "title": "President Blunt – Weiß"
+  },
+  "1098093": {
+   "desc": "**Ort:** Am Ende eines Laufstegs zwischen den Werbetafeln über der US-628 in East Lummox County",
+   "title": "President Quinn – Blau"
+  },
+  "1098094": {
+   "desc": "**Ort:** Oben auf dem Schornstein auf dem Dach eines verlassenen Hauses an der Vine St im westlichen Hamlet",
+   "title": "President Quinn – Rot"
+  },
+  "1098095": {
+   "desc": "**Ort:** Vor einem Computer auf einem Schreibtisch in einem Jägerlager im südwestlichen Bereich des Mount Kalaga National Park",
+   "title": "President Quinn – Weiß"
+  },
+  "1098096": {
+   "desc": "**Ort:** In der Ecke ganz oben auf dem alten Turm im südlichen Gellhorn, westlich des Leonida-Staatsgefängnisses",
+   "title": "Right Wing – Blau"
+  },
+  "1098097": {
+   "desc": "**Ort:** Im untersten Fach eines Wandregals im Lagerraum der Xero-Tankstelle am US-82 in Grassrivers",
+   "title": "Right Wing – Rot"
+  },
+  "1098098": {
+   "desc": "**Ort:** An der Seite eines schwarzen Bretts über der vorderen Terrasse von Redshaw's Gas & General Store neben der Forest Mill Rd im Mount Kalaga National Park",
+   "title": "Right Wing – Weiß"
+  },
+  "1098099": {
+   "desc": "**Ort:** Oben auf einem Fass auf der hinteren Terrasse der verlassenen Bar Beachie's in Watson Bay",
+   "title": "Right Wing gegen Left Wing – Blau"
+  },
+  "1098100": {
+   "desc": "**Ort:** Auf dem Sitz eines verrosteten Autoscooters neben einem Gartenzwerg in einem verlassenen Freizeitpark im südlichen Port Gellhorn",
+   "title": "Right Wing gegen Left Wing – Rot"
+  },
+  "1098101": {
+   "desc": "**Ort:** Auf dem Boden neben einer Toilette im kleinen Gebäude auf der Baustelle im nördlichen Millport",
+   "title": "Right Wing gegen Left Wing – Weiß"
+  },
+  "1098102": {
+   "desc": "**Ort:** Im untersten Fach eines Regals auf einer Zeitschrift in einem kleinen Unterstand unter dem HALT-Banner neben dem Ambrosia Raceway",
+   "title": "Right Wings Truck – Blau"
+  },
+  "1098103": {
+   "desc": "**Ort:** Oben auf einem Holzpfosten in der Ecke der obersten Ebene des Aussichtsturms des Thrillbilly Mud Club über der Strecke",
+   "title": "Right Wings Truck – Rot"
+  },
+  "1098104": {
+   "desc": "**Ort:** Oben auf einem blauen Sofa vor der Seitenterrasse eines roten Hauses an der Farmers Walk im nördlichen Bluegrass",
+   "title": "Right Wings Truck – Weiß"
+  },
+  "1098105": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch neben einem Laptop im Personalbüro der Globe-Oil-Tankstelle im südlichen Crosstown",
+   "title": "The Educated Woman – Blau"
+  },
+  "1098106": {
+   "desc": "**Ort:** Oben auf einem Vorsprung an der Dachecke vor einem Gartenstuhl im östlichen Stockyard",
+   "title": "The Educated Woman – Rot"
+  },
+  "1098107": {
+   "desc": "**Ort:** Auf den Stufen vor einem rot-weißen Wohnwagen an der Scuttlebutt Dr im nördlichen Key Lento",
+   "title": "The Educated Woman – Weiß"
+  },
+  "1098108": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küchenzeile hinten in der RON-Tankstelle an der Ecke NW 3rd St und NW 3rd Ave im östlichen Little Cuba",
+   "title": "They – Blau"
+  },
+  "1098109": {
+   "desc": "**Ort:** Auf der Ecke des Laufstegs der Werbetafel über dem Tisha-Wocka Flea Market im westlichen Balsero",
+   "title": "They – Rot"
+  },
+  "1098110": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche von Wohnung 6 in den Aralia Court Apartments im westlichen Peacock Bay",
+   "title": "They – Weiß"
+  },
+  "1098111": {
+   "desc": "**Ort:** Oben auf einem Wassertaxi-Kiosk im Shoreline Market im östlichen Downtown",
+   "title": "Anne Florence – Altrosa"
+  },
+  "1098112": {
+   "desc": "**Ort:** Auf dem obersten Regalbrett in einem Rettungsboot am Strand im östlichen Gloriana Key",
+   "title": "Anne Florence – Silber"
+  },
+  "1098113": {
+   "desc": "**Ort:** Auf der Ecke einer Bank in der Damenumkleide des Zenith-Fitnessstudios an der Südseite von Downtown",
+   "title": "Anne Florence – Petrol"
+  },
+  "1098114": {
+   "desc": "**Ort:** Auf dem obersten Rang neben einem Rucksack auf der östlichsten Tribüne des heruntergekommenen Felds im westlichen Port Gellhorn",
+   "title": "Ayokunumi Kasimu – Standard"
+  },
+  "1098115": {
+   "desc": "**Ort:** Auf einem Fußballplatz auf dem Dach neben einer Bank und einem Rucksack oben auf dem Gebäude The Place im nördlichen Tequesta",
+   "title": "Badge – Bronze"
+  },
+  "1098116": {
+   "desc": "**Ort:** Auf einem Nachttisch neben einem Bett im Schlafzimmer eines blauen Hauses an der Ecke NW 25th Pl und NW 26th St im südlichen Balsero",
+   "title": "Badge – Altrosa"
+  },
+  "1098117": {
+   "desc": "**Ort:** Im untersten Fach eines Bücherregals im Wohnzimmer einer Hütte auf dem Campingplatz westlich des Lake Tallaloko in Tallaloko",
+   "title": "Badge – Gold"
+  },
+  "1098118": {
+   "desc": "**Ort:** Am Fuß einer Wand im Dachboden eines offenen Gebäudes an den Wegen den Berg hinauf im Mount Kalaga National Park",
+   "title": "Badge – Silber"
+  },
+  "1098119": {
+   "desc": "**Ort:** Im obersten Fach eines Bücherregals in einem Schlafzimmer eines weißen Hauses an der NW 10th Ave in La Perle",
+   "title": "Badge – Petrol"
+  },
+  "1098120": {
+   "desc": "**Ort:** Auf der Treppe, die von der hinteren Terrasse eines gelben Hauses an der Caledonia Blvd im westlichen Belville herunterführt",
+   "title": "Ellie Burke – Altrosa"
+  },
+  "1098121": {
+   "desc": "**Ort:** Im zweiten Fach von unten in einem Bücherregal in einem roten Haus an der Maple Ln im westlichen Ambrosia",
+   "title": "Ellie Burke – Silber"
+  },
+  "1098122": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche einer Wohnung im 1. Stock eines roten Apartmentkomplexes an der NW 4th Ave im südlichen Little Cuba",
+   "title": "Ellie Burke – Petrol"
+  },
+  "1098123": {
+   "desc": "**Ort:** Oben auf einer Bank hinten in Venus Fitness an der Indigo St in Ocean Beach",
+   "title": "Emma Croydon – Altrosa"
+  },
+  "1098124": {
+   "desc": "**Ort:** Am Fuß des Dachzugangs unter einer großen weißen Kugel oben auf dem Badger-Gebäude an der NW 6th St im nördlichen Downtown",
+   "title": "Emma Croydon – Gold"
+  },
+  "1098125": {
+   "desc": "**Ort:** Oben auf einem Werkzeugkasten in der Garage eines Hauses an der Mamey Cir im südlichen Waning Sands",
+   "title": "Emma Croydon – Silber"
+  },
+  "1098126": {
+   "desc": "**Ort:** In einer Zeitschrift auf dem Vorsprung des Rettungsschwimmerturms im südlichen Teil der Küste von Ocean Beach",
+   "title": "Gerry Northgate – Standard"
+  },
+  "1098127": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch in einem Abstellraum einer Wohnung im 4. Stock des Adella Whittaker Condominium an der Cabega St in Ocean Beach",
+   "title": "Ian Harris – Altrosa"
+  },
+  "1098128": {
+   "desc": "**Ort:** Im zweiten Regalfach eines Regals in der Garage einer Villa an der Westseite der Delamore Dr in den Leaf Links",
+   "title": "Ian Harris – Gold"
+  },
+  "1098129": {
+   "desc": "**Ort:** Im obersten Wandregal im Rettungsschwimmerposten an der Küste in der Mitte von Ocean Beach",
+   "title": "Ian Harris – Silber"
+  },
+  "1098130": {
+   "desc": "**Ort:** Im mittleren Regalfach neben dem Fernseher im Eckzimmer im Erdgeschoss der Waterfront Suites im nördlichen Washington Island",
+   "title": "Leon Correo – Altrosa"
+  },
+  "1098131": {
+   "desc": "**Ort:** Oben auf einem Fernsehschrank aus Marmor im 1. Stock einer Villa an der Ravella Dr im südlichen Capri",
+   "title": "Leon Correo – Gold"
+  },
+  "1098132": {
+   "desc": "**Ort:** An der Korkwand in der Ecke der Suiten vor Zimmer 017 hinten im Komplex an der Emory Ave in Peacock Bay",
+   "title": "Leon Correo – Silber"
+  },
+  "1098133": {
+   "desc": "**Ort:** Oben auf einem Fernsehschrank im Wohnzimmer eines rot-grauen Wohnwagens gegenüber der Rusty Anchor im nördlichen Key Lento",
+   "title": "Lupin Juarez – Standard"
+  },
+  "1098134": {
+   "desc": "**Ort:** An der Korkwand des Büros im 1. Stock des Lagerhauses am Wasser im nördlichen Capri",
+   "title": "Oskar Wolff – Altrosa"
+  },
+  "1098135": {
+   "desc": "**Ort:** Auf der zweiten Stufe, die auf eine Terrasse vor einer Wohnung im Erdgeschoss im Hadley an der Oleander Blvd auf Oldby Island hinaufführt",
+   "title": "Oskar Wolff – Silber"
+  },
+  "1098136": {
+   "desc": "**Ort:** Auf einem Gitterrost im Garten einer Villa neben einem Fußballtor an der Caravel Ct im östlichen Belville",
+   "title": "Oskar Wolff – Petrol"
+  },
+  "1098137": {
+   "desc": "**Ort:** Oben auf einem Vorsprung auf einem begrünten Dach eines Gebäudes über einem Vangelico an der NE 19th St im Decor District",
+   "title": "Renata Vasquez – Altrosa"
+  },
+  "1098138": {
+   "desc": "**Ort:** Oben auf dem Grab von Strall Randy neben einer Topfpflanze und einem Fußball abseits der Cicada Ave in Bluegrass",
+   "title": "Renata Vasquez – Silber"
+  },
+  "1098139": {
+   "desc": "**Ort:** In der Ecke eines heruntergekommenen Schuppens neben einem Klappstuhl auf einem Bauernhof abseits der Pigeon Plum Rd im westlichen North Mariana County",
+   "title": "Renata Vasquez – Petrol"
+  },
+  "1098140": {
+   "desc": "**Ort:** Oben auf einer kleinen blauen Mauer neben dem Eingang eines blauen Hauses an der SW 13th St im nördlichen Southside",
+   "title": "Sue Prettyman – Standard"
+  },
+  "1098141": {
+   "desc": "**Ort:** Oben auf einer Mikrowelle im Pausenraum der Mitarbeiter hinten in der Xero-Tankstelle am Omega Pkwy in Buckskin Swamp",
+   "title": "Angel Cienfuegos – Hellblau"
+  },
+  "1098142": {
+   "desc": "**Ort:** Oben auf einem Pfosten am hinteren Zaun rund um das Deck um die Strandtoiletten an der Südküste von Abismo Key",
+   "title": "Angel Cienfuegos – Pink"
+  },
+  "1098143": {
+   "desc": "**Ort:** Oben auf einem kleinen Aktenschrank in der Garage eines weißen Hauses mit einer Cellerica-Flagge davor an der Grace Ave im zentralen Belville",
+   "title": "Angel Cienfuegos – Silber"
+  },
+  "1098144": {
+   "desc": "**Ort:** Oben auf dem Vorsprung einer Bogenöffnung am Ende des Balkons im 1. Stock über dem E-Z Kwik an der SW 3rd Ave in Southside",
+   "title": "Bill Norton – Standard"
+  },
+  "1098145": {
+   "desc": "**Ort:** An der Vorderseite eines Kühlschranks in der Küche eines blauen Hauses an der Northbrook Dr in Little Cuba",
+   "title": "Charlie Spears – Standard"
+  },
+  "1098146": {
+   "desc": "**Ort:** Oben auf dem Geländer einer kleinen Hütte am Ende einer Brücke über den Emerald River in Emerald Springs",
+   "title": "Elias Delgado – Hellblau"
+  },
+  "1098147": {
+   "desc": "**Ort:** Auf dem Boden neben einem Sofa unter einem Vordach an der Seite eines gelben Apartmenthauses hinten im Komplex an der Spirea Ln in Ocean Beach",
+   "title": "Elias Delgado – Pink"
+  },
+  "1098148": {
+   "desc": "**Ort:** Im unteren Fach einer Werkbank in der freistehenden Garage des Lagerhauses von JDs Fabrication an der Beaumont Ave in Watson Bay",
+   "title": "Elias Delgado – Silber"
+  },
+  "1098149": {
+   "desc": "**Ort:** Auf dem Boden unter einem Klappstuhl hinten hinter dem Gebäude von Open Door Immigration Services an der SW 8th St in Peacock Bay",
+   "title": "Harold Toye – Hellblau"
+  },
+  "1098150": {
+   "desc": "**Ort:** Oben auf einem Regal an der Rückwand der freistehenden Garage der großen rosa Villa am Flamingo Pkwy im südöstlichen Waning Sands",
+   "title": "Harold Toye – Pink"
+  },
+  "1098151": {
+   "desc": "**Ort:** Auf dem Boden neben einem Schaukelstuhl unter einer Flagge, die an der Seite eines Holzhauses nahe der SR-45 in Grayson hängt",
+   "title": "Harold Toye – Silber"
+  },
+  "1098152": {
+   "desc": "**Ort:** Auf dem Boden einer kleinen Terrasse von Wohnung 13 im Erdgeschoss von Bugners Getaways an der Sunset Dr in Key Lento",
+   "title": "Jude Flores – Standard"
+  },
+  "1098153": {
+   "desc": "**Ort:** Im obersten Fach eines Bücherregals in einem rot-weißen Wohnwagen nahe der Gellhorn Ave im westlichen Port Gellhorn",
+   "title": "Julian Cruz – Bronze"
+  },
+  "1098154": {
+   "desc": "**Ort:** Auf der Ecke der Korkwand im Büro hinten im Spire Theater an der Northbrook Dr in Little Cuba",
+   "title": "Julian Cruz – Gold"
+  },
+  "1098155": {
+   "desc": "**Ort:** Auf dem linken Balkon im obersten Stock einer Wohnung hinten im großen Gebäude voller Läden an der Sweetbay Rd im südlichen Watson Bay",
+   "title": "Julian Cruz – Silber"
+  },
+  "1098156": {
+   "desc": "**Ort:** Oben auf der Mikrowelle im Pausenraum der Mitarbeiter hinten in der RON-Tankstelle am Omega Pkwy im westlichen Balsero",
+   "title": "Julian Hall – Standard"
+  },
+  "1098157": {
+   "desc": "**Ort:** In der Ecke des Schlagkäfigs Nr. 2 am Rand der Minigolfanlage Dino Golf Challenge in Frogswater",
+   "title": "Mateo Caballero – Bronze"
+  },
+  "1098158": {
+   "desc": "**Ort:** In einem großen Vogelnest oben auf dem Wasserturm von Watson Bay im zentralen Watson Bay",
+   "title": "Mateo Caballero – Gold"
+  },
+  "1098159": {
+   "desc": "**Ort:** Oben auf einer Fensterbank im Schlafzimmer eines grün-weißen Hauses an der NW 11th Pl in La Perle",
+   "title": "Mateo Caballero – Silber"
+  },
+  "1098160": {
+   "desc": "**Ort:** Im untersten Fach eines Lagerschranks in der Ecke der freistehenden Garage eines weißen Hauses an der Glenwood Ave in Port Gellhorn",
+   "title": "Sammy Woodsworth – Standard"
+  },
+  "1098161": {
+   "desc": "**Ort:** Auf der Kante einer Bank im Spielerunterstand eines Baseballfelds an der Ecke Grace Ave und Harmony Dr im südlichen Belville",
+   "title": "Thunder Lee – Standard"
+  },
+  "1098162": {
+   "desc": "**Ort:** An der Seite einer Korkwand in einem kleinen Lagerraum zwischen dem Laden Nola und Oscar's Seafood an der Beacon Cir im zentralen Capri",
+   "title": "Ulysses Whitlock – Bronze"
+  },
+  "1098163": {
+   "desc": "**Ort:** Oben auf einem Funkmast in einem kleinen eingezäunten Bereich nahe dem Crystal Baseball Field im westlichen Ambrosia",
+   "title": "Ulysses Whitlock – Gold"
+  },
+  "1098164": {
+   "desc": "**Ort:** Unter einem Stuhl auf einem Vorsprung oben an einer Wendeltreppe auf dem Dach des Penny-Haus-Gebäudes",
+   "title": "Ulysses Whitlock – Silber"
+  },
+  "1098165": {
+   "desc": "**Ort:** An der Wand neben dem Kalender im Wohnzimmer eines gelben Hauses an der NW 12th St im zentralen La Perle",
+   "title": "Ali Zeidan – Standard"
+  },
+  "1098166": {
+   "desc": "**Ort:** Auf der Arbeitsplatte der rosa Garage der großen cremefarbenen Villa an der Neptune Cir am westlichen Ufer von Vespucci Island",
+   "title": "Anthony Ross – Altrosa"
+  },
+  "1098167": {
+   "desc": "**Ort:** In einer Zeitschrift neben der Toilette auf einem kleinen Außenposten im Sumpf im westlichen Pelican Valley",
+   "title": "Anthony Ross – Grün"
+  },
+  "1098168": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche der mittleren Wohnung mit den Wäschekörben davor im 1. Stock des Apartmentkomplexes New Avalon an der NE 10th St im nordöstlichen Crosstown",
+   "title": "Anthony Ross – Silber"
+  },
+  "1098169": {
+   "desc": "**Ort:** Auf der Ecke des Regals im Lagerraum des Wash House, erreichbar über das Loch im Dach, am SR-27 im nordwestlichen Belville",
+   "title": "Delord Nathan Alford – Standard"
+  },
+  "1098170": {
+   "desc": "**Ort:** In dem Tresor im Hinterzimmer des 247 an der Ecke Indigo St und Atlantic Ave in Ocean Beach. Dafür brauchst du die einmalige Tresorkombination, die du beim Überfall auf den 247 erhältst.",
+   "title": "Dominic Brizzolato – Bronze"
+  },
+  "1098171": {
+   "desc": "**Ort:** Unter dem Schildkrötenschild an der Wand im Haimaul des Raums mit den lebenden Exponaten im Vice City Oceanarium in Catalan Key",
+   "title": "Dominic Brizzolato – Gold"
+  },
+  "1098172": {
+   "desc": "**Ort:** Oben auf einem Schreibtisch am Ende eines Flurs in einem Modulgebäude auf einer Baustelle nahe dem Nehrling River in North Mariana County",
+   "title": "Dominic Brizzolato – Silber"
+  },
+  "1098173": {
+   "desc": "**Ort:** Auf der oberen Terrasse zwischen zwei Gartenstühlen des Hauses am Steg mitten in der Bucht im nordöstlichen Abschnitt von Corsair Key",
+   "title": "Georgie Macklerath – Bronze"
+  },
+  "1098174": {
+   "desc": "**Ort:** Oben auf einem Holzstück an der Wand der freistehenden Garage eines hellblauen Hauses westlich, kurz vor Ambrosia",
+   "title": "Georgie Macklerath – Gold"
+  },
+  "1098175": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche eines gelben Hauses am Wasser an der Surfside Dr im östlichen Key Lento",
+   "title": "Georgie Macklerath – Silber"
+  },
+  "1098176": {
+   "desc": "**Ort:** Auf dem Rand oben auf dem großen Wassertank unter dem Geländer neben dem Stadion der Capri City Jackals im südöstlichen Capri",
+   "title": "Gouwan Marcus – Standard"
+  },
+  "1098177": {
+   "desc": "**Ort:** Oben auf dem Geländer in der südwestlichen Ecke des Dachs des Parkhauses neben dem Fleeca Field in Rockridge",
+   "title": "Jacob Schneeman – Standard"
+  },
+  "1098178": {
+   "desc": "**Ort:** Auf der Ecke eines Posters, das hinten in der Garage einer großen cremefarbenen Villa am Rialto Cswy auf Casanova Island am Boden lehnt",
+   "title": "John Morgan – Altrosa"
+  },
+  "1098179": {
+   "desc": "**Ort:** Auf der Ecke eines Posters, das hinten in der Garage einer großen cremefarbenen Villa am Rialto Cswy auf Casanova Island am Boden lehnt",
+   "title": "John Morgan – Grün"
+  },
+  "1098180": {
+   "desc": "**Ort:** Auf der Seitenterrasse einer Eigentumswohnung neben der Schiebetür in der Mitte der Mamey Cir im südlichen Waning Sands",
+   "title": "John Morgan – Silber"
+  },
+  "1098181": {
+   "desc": "**Ort:** In einem Bücherregal neben der Küchenzeile gegenüber dem Fitnessraum neben der Lobby im Grand Majestic Aparthotel in Tequesta",
+   "title": "Tusi Taufua – Rosa"
+  },
+  "1098182": {
+   "desc": "**Ort:** Im zweiten Fach von unten in einem Regal unter dem offenen Vordach am alten Haus an der SR-45 in Grayson",
+   "title": "Junior Taufua – Grün"
+  },
+  "1098183": {
+   "desc": "**Ort:** An der Seite einer Korkwand im Eingangsbereich des Overkeel Boatyard & Marina an der Ostküste von East Lummox County",
+   "title": "Junior Taufua – Silber"
+  },
+  "1098184": {
+   "desc": "**Ort:** Oben auf einem mittleren Regalbrett in der Ecke des Hinterbüros in einem weißen Haus an der Reservoir St im nordöstlichen Ambrosia nahe dem Lake Leonida",
+   "title": "Maleek Rivers – Bronze"
+  },
+  "1098185": {
+   "desc": "**Ort:** In einem Tresor auf einem Aktenschrank in der südlichsten Lagerbox nahe dem Strand im südlichen Ocean Beach",
+   "title": "Maleek Rivers – Gold"
+  },
+  "1098186": {
+   "desc": "**Ort:** Auf einem Schaltkasten oben auf einem Funkmast über dem Gebäude von Vital Lines Telecommunications abseits der Reservoir St im nördlichen Ambrosia",
+   "title": "Maleek Rivers – Silber"
+  },
+  "1098187": {
+   "desc": "**Ort:** An der Seite einer Korkwand eines Modulgebäudes auf einer Baustelle auf dem Weg zum Pay 'N' Spray abseits der Riverbend Rd im südlichen West Vice-Dale County",
+   "title": "Manniken Stills – Standard"
+  },
+  "1098188": {
+   "desc": "**Ort:** Unter einer Bank auf dem Fußgängerweg über dem Boden zwischen dem Fleeca Field und der Bahnstation Manatees Stadium Central Line in Rockridge",
+   "title": "Reggie Pierce – Standard"
+  },
+  "1098189": {
+   "desc": "**Ort:** Unter der Schaufensterpuppen-Auslage vor Baller World im Einkaufszentrum unter freiem Himmel in den Waning Sands",
+   "title": "Andre Stevenson – Standard"
+  },
+  "1098190": {
+   "desc": "**Ort:** Neben einem Rucksack, der an einer Bank zwischen zwei Basketballplätzen unter der I-97-Brücke im südöstlichen Salton lehnt",
+   "title": "Antoine Bello – Standard"
+  },
+  "1098191": {
+   "desc": "**Ort:** Auf der Ecke einer Korkwand hinter einem Monitor im Büro des Lagerhauses von Powell's Construction & Lumber Supply an der I-404 im südöstlichen Port Gellhorn",
+   "title": "Beck R. Heffer – Orange"
+  },
+  "1098192": {
+   "desc": "**Ort:** Auf dem Vorsprung des Bogens im Turm über dem Eingang von Te Invito an der Ecke Palmetto Ave und Cicada Ave in Hamlet",
+   "title": "Beck R. Heffer – Silber"
+  },
+  "1098193": {
+   "desc": "**Ort:** Am Rand der westlichen Bank im Bahnhof Courthouse im nördlichen Downtown",
+   "title": "Beck R. Heffer – Petrol"
+  },
+  "1098194": {
+   "desc": "**Ort:** Oben auf dem Geländer der vorderen Veranda eines roten Hauses an der NW 9th Ave gegenüber der Bushaltestelle im südlichen La Perle",
+   "title": "Branko Roncevic – Standard"
+  },
+  "1098195": {
+   "desc": "**Ort:** In eine Zeitschrift geklemmt auf einem Vorsprung im Rettungsschwimmerhäuschen am Strand im südlichen Washington Beach",
+   "title": "Bryson Powers – Standard"
+  },
+  "1098196": {
+   "desc": "**Ort:** Zwischen einer Parkbank und einem Basketballplatz im Key Lento Public Park an der Küste im östlichen Key Lento",
+   "title": "Carl Kasey – Standard"
+  },
+  "1098197": {
+   "desc": "**Ort:** Im mittleren Fach eines Lagerschranks im Personalraum hinter dem Tresen der Umkleidekabinen im Eris-Laden in der Sahara Arena im nordöstlichen Downtown",
+   "title": "Christoph Schulz – Standard"
+  },
+  "1098198": {
+   "desc": "**Ort:** Am Sockel der großen Basketballkorb-Skulptur in der Mitte der Sahara Arena im nordöstlichen Downtown",
+   "title": "Dylan Ezequiel Mack Jr. – Bronze"
+  },
+  "1098199": {
+   "desc": "**Ort:** In ein Buch geklemmt neben einem Schaltkasten auf dem höchsten Dach des Amphitrite-Apartmenthauses in Washington Beach",
+   "title": "Dylan Ezequiel Mack Jr. – Gold"
+  },
+  "1098200": {
+   "desc": "**Ort:** Auf dem Fernsehschrank vor dem Fernseher in dem Haus, das gerade ausgeräuchert wird, an der Azalea St im südöstlichen Capri",
+   "title": "Dylan Ezequiel Mack Jr. – Silber"
+  },
+  "1098201": {
+   "desc": "**Ort:** Oben auf einem Tisch, der in der hinteren Ecke zwischen dem Gebäude der This Grace Boutique und dem Antheia-Gebäude abseits der West Mariana Ave im zentralen Capri eingeklemmt steht",
+   "title": "Kyle Lewicki – Orange"
+  },
+  "1098202": {
+   "desc": "**Ort:** Auf dem obersten Sitz der südlichsten Tribüne neben einer Reihe von Basketballplätzen abseits der Washburn Avenue in Port Gellhorn",
+   "title": "Kyle Lewicki – Silber"
+  },
+  "1098203": {
+   "desc": "**Ort:** Oben auf einer lila gepolsterten Bank neben dem Duscheingang im Fitnessstudio Dynamix Fitness an der Küste von Bayside",
+   "title": "Kyle Lewicki – Petrol"
+  },
+  "1098204": {
+   "desc": "**Ort:** In dem Tresor im Büro im 1. Stock der Royal Bay Marina am Fluss in Watson Bay. Dafür brauchst du eine einmalige Tresorkombination, oder du sprengst ihn mit Haftbomben auf.",
+   "title": "Leroy Rook – Bronze"
+  },
+  "1098205": {
+   "desc": "**Ort:** In einem Tresor auf einem Regal im Schrank eines Zimmers in einem großen cremefarbenen Haus an der Harmony Dr im südlichen Belville",
+   "title": "Leroy Rook – Gold"
+  },
+  "1098206": {
+   "desc": "**Ort:** In einem Tresor auf einem Aktenschrank in der Ecke eines der Innenräume im Lagerhaus von Apollo Aggregates abseits der Calderone Ave in South Vice-Dale County",
+   "title": "Leroy Rook – Silber"
+  },
+  "1098207": {
+   "desc": "**Ort:** Unter einem Klappstuhl auf dem hinteren Dach des Hotels The Ortega Rooms an der SW 9th St in Peacock Bay",
+   "title": "Nicky McVee – Bronze"
+  },
+  "1098208": {
+   "desc": "**Ort:** Neben einer roten Sporttasche unter dem mittleren Korb des Basketballplatzes auf dem Dach des Gebäudes der Beach Rose Apartments an der Harborside Ave in Ocean Beach",
+   "title": "Nicky McVee – Gold"
+  },
+  "1098209": {
+   "desc": "**Ort:** An der Seite eines Kühlschranks in der Küche eines blauen Hauses an der Seabell Ave kurz außerhalb der Innenstadt von Watson Bay",
+   "title": "Nicky McVee – Silber"
+  },
+  "1098210": {
+   "desc": "**Ort:** Oben auf dem Geländer des Balkons im 1. Stock des rosa Apartmentkomplexes an der Bonita Ct im südöstlichen Washington Island",
+   "title": "Otis Adams – Orange"
+  },
+  "1098211": {
+   "desc": "**Ort:** In Spind 13 im Lagerraum hinten auf der Baustelle von CBA Independent an der Ecke NE 1st St und SW 1st St im westlichen Downtown",
+   "title": "Otis Adams – Silber"
+  },
+  "1098212": {
+   "desc": "**Ort:** Oben auf einem schwarzen Stuhl an der Wand des zentralen Terminals im VCIA",
+   "title": "Otis Adams – Petrol"
   },
   "1098837": {
    "desc": "**Ort:** Am Bug des gesunkenen Schiffs",
