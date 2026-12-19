@@ -243,6 +243,7 @@ const UiStringDef kUiStrings[] = {
     {"icon_style.neon", L"Neon"},
     {"icon_style.arcade", L"Arcade"},
     {"icon_style.stickers", L"Stickers"},
+    {"icon_style.ember", L"Ember"},
     {"setup.style.title", L"Theme"},
     {"setup.style.text", L"How should the markers and the menus look? Change it at any time at the top of the settings."},
     {"ui.section.look", L"Look"},

@@ -245,6 +245,7 @@ ui.icon_style = Theme: Icons and Menu
 icon_style.neon = Neon
 icon_style.arcade = Arcade
 icon_style.stickers = Stickers
+icon_style.ember = Ember
 setup.style.title = Theme
 setup.style.text = How should the markers and the menus look? Change it at any time at the top of the settings.
 ui.section.look = Look

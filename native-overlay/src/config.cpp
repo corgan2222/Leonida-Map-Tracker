@@ -143,7 +143,7 @@ void Config::resolveLanguage(const std::filesystem::path& langDir) {
 }
 
 const char* Config::iconStyleName(int style) {
-    constexpr const char* names[kIconStyles] = {"neon", "arcade", "stickers"};
+    constexpr const char* names[kIconStyles] = {"neon", "arcade", "stickers", "ember"};
     return names[std::clamp(style, 0, kIconStyles - 1)];
 }
 

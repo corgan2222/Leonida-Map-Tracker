@@ -126,6 +126,7 @@ ui.icon_style = 图标与菜单主题
 icon_style.neon = 霓虹
 icon_style.arcade = 像素
 icon_style.stickers = 贴纸
+icon_style.ember = 余烬
 setup.style.title = 主题
 setup.style.text = 标记和菜单采用哪种外观？之后可随时在设置顶部更改。
 ui.section.look = 外观

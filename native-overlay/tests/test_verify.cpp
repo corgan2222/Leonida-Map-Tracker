@@ -2192,7 +2192,7 @@ int main(int argc, char** argv) {
             CHECK(!none.init(std::filesystem::temp_directory_path() / "leonida_no_such_folder", d2dCtx.Get()));
             CHECK(!none.art(lmap::MapSource::MapGenie, books).own && none.art(lmap::MapSource::MapGenie, books).atlas == nullptr);
 
-            // Three styles, one layout; the choice is kept in the .ini, an unknown one changes nothing
+            // Every style has the same layout; the choice is kept in the .ini, an unknown one changes nothing
             ID2D1Bitmap* styles[lmap::Config::kIconStyles] = {};
             for (int i = 0; i < lmap::Config::kIconStyles; ++i) {
                 icons.setStyle(i);
@@ -2201,7 +2201,7 @@ int main(int argc, char** argv) {
                       styles[i]->GetPixelSize().height == atlasSize.height);
                 CHECK(icons.art(lmap::MapSource::MapGenie, books).atlas == styles[i]);
             }
-            CHECK(styles[0] != styles[1] && styles[1] != styles[2] && styles[0] != styles[2]);
+            CHECK(styles[0] != styles[1] && styles[1] != styles[2] && styles[0] != styles[2] && styles[3] != styles[0]);
             icons.setStyle(0);
             {
                 const auto ini = std::filesystem::temp_directory_path() / "leonida_icon_style.ini";
@@ -2514,7 +2514,7 @@ int main(int argc, char** argv) {
 
         input.onKeyDown(st, bridge, tel, VK_RETURN);
         CHECK(page() == Step::Style && lmap::setupPageIndex(st) == 2);  // no Filter page unless wanted
-        CHECK(lmap::setupChoices(st).size() == 3 && lmap::setupChoices(st)[0].active);
+        CHECK(lmap::setupChoices(st).size() == lmap::Config::kIconStyles && lmap::setupChoices(st)[0].active);
         CHECK(click(C0 + 2) && st.cfg.iconStyle == 2);
         input.onKeyDown(st, bridge, tel, VK_UP);
         CHECK(st.cfg.iconStyle == 1);
@@ -3298,7 +3298,7 @@ int main(int argc, char** argv) {
             CHECK(theme(style));
             CHECK(!st.visiblePins.empty());
             const std::string n = std::to_string(style);
-            for (const std::string lang : {"fr", "en", "ru", "zh"}) {
+            for (const std::string lang : {"fr", "en", "ru", "zh", "de"}) {
                 st.texts.load(assetsDir / "data" / "lang", lang);
                 draw();
                 saveShot(d2dCtx.Get(), rt.Get(), "theme-" + n + "-reglages-" + lang);
@@ -3325,7 +3325,7 @@ int main(int argc, char** argv) {
             CHECK(lmap::shownInAll(st) == filters);
         }
         lmap::Config kept;
-        CHECK(kept.load(st.iniPath) && kept.iconStyle == 2);
+        CHECK(kept.load(st.iniPath) && kept.iconStyle == lmap::Config::kIconStyles - 1);
         std::filesystem::remove(st.iniPath);
         st.iniPath = oldIni;
         st.baseDir = oldBase;

@@ -80,9 +80,9 @@ struct Config {
     static constexpr float kUiScales[] = {0.8f, 0.9f, 1.0f, 1.15f, 1.3f, 1.5f};
     float pinRestSec       = 1.0f;   // the pins fade after the pointer rests this long off them on the map; 0 = never
     static constexpr float kPinRests[] = {0.0f, 0.5f, 1.0f, 2.0f};
-    static constexpr int kIconStyles = 3;
-    static const char* iconStyleName(int style);  // "neon", "arcade", "stickers": in the .ini and icons/<name>_atlas.png
-    int iconStyle          = 0;      // the mod's own icons: 0 neon, 1 arcade, 2 stickers
+    static constexpr int kIconStyles = 4;
+    static const char* iconStyleName(int style);  // "neon", "arcade", "stickers", "ember": in the .ini and icons/<name>_atlas.png
+    int iconStyle          = 0;      // the mod's own icons: 0 neon, 1 arcade, 2 stickers, 3 ember
     float overlayOpacity   = 0.94f;
     float menuOpacity      = 0.94f;
     int minimapDelayMs     = 40;     // the same for the player's move on the minimap (0..150, '[' / ']' while playing)
