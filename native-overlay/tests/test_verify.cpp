@@ -1175,6 +1175,24 @@ int main(int argc, char** argv) {
         CHECK(st.data.applyMarkerLanguage(dataDir, "ru"));
         CHECK(otis->displayTitle() == L"Otis Adams - Teal");
         for (const auto& g : st.data.mapgenie.groups) CHECK(!g.wnameLocal.empty());
+        // Gamersky's texts come from their own part of the file: an id of both sources is never mixed up
+        {
+            const auto dir = std::filesystem::temp_directory_path() / "leonida_marker_texts";
+            std::filesystem::create_directories(dir);
+            auto& gs = st.data.gamersky;
+            CHECK(!gs.markers.empty() && !gs.categories.empty() && !gs.groups.empty());
+            const std::string first = std::to_string(gs.markers.front().id);
+            { std::ofstream f(dir / "markers.xx.json", std::ios::binary);
+              f << "{\"gamersky\":{\"groups\":{\"" << gs.groups.front().name << "\":\"Group\"},\"categories\":{\""
+                << gs.categories.front().name << "\":\"Category\"},\"markers\":{\"" << first << "\":{\"title\":\"Title\",\"desc\":\"Text\"}}}}"; }
+            CHECK(st.data.applyMarkerLanguage(dir, "xx"));
+            CHECK(gs.markers.front().displayTitle() == L"Title" && gs.markers.front().displayDescription() == L"Text");
+            CHECK(gs.groups.front().displayName() == L"Group" && gs.categories.front().displayName() == L"Category");
+            for (const auto& marker : st.data.mapgenie.markers) CHECK(marker.wtitleLocal.empty());
+            CHECK(!st.data.applyMarkerLanguage(dir, "en"));
+            CHECK(gs.markers.front().wtitleLocal.empty() && gs.groups.front().wnameLocal.empty() && gs.categories.front().wnameLocal.empty());
+            std::filesystem::remove_all(dir);
+        }
         // Every id of every markers.<code>.json exists in mapgenie.json
         {
             std::unordered_set<std::string> ids;
