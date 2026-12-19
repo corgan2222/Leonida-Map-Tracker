@@ -1,12 +1,26 @@
 {
  "categories": {
   "ATM": "Geldautomat",
+  "ATM (Towable)": "Geldautomat (abschleppbar)",
   "Ammu-Nation": "Ammu-Nation",
+  "Bank": "Bank",
+  "Big Bank": "Große Bank",
   "Club": "Club",
-  "Gym": "Fitnessstudio"
+  "Contact": "Kontakt",
+  "Convenience Store": "Minimarkt",
+  "Fast Food": "Fastfood",
+  "Gym": "Fitnessstudio",
+  "High-End Jewelry Store": "Edeljuwelier",
+  "Kitty Litter Lab": "Katzenstreulabor",
+  "Liquor Store": "Spirituosenladen",
+  "Low-End Jewelry Store": "Einfacher Juwelier",
+  "Pawn Shop": "Pfandleihhaus",
+  "Payday Loans": "Payday Loans",
+  "Safe": "Tresor"
  },
  "groups": {
-  "Points of Interest": "Interessante Orte"
+  "Points of Interest": "Interessante Orte",
+  "Robberies": "Überfälle"
  },
  "language": "de",
  "markers": {
@@ -704,6 +718,1135 @@
    "desc": "**Angebot:** Pfandleihe – Standard",
    "title": "Pawn & Gun, Crosstown"
   },
+  "1090024": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090025": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090026": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090027": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090028": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090029": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090030": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090031": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090032": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090033": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090034": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090035": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090036": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090037": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090038": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090039": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090040": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090041": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090042": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090043": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090044": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090045": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090046": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090047": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090048": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090049": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090050": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090051": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090052": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090053": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090054": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090055": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090056": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090057": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090058": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090059": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090060": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090061": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090062": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090063": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090064": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090065": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090066": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090067": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090068": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090069": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090070": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090071": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090072": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090073": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090074": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090075": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090076": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090077": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090078": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090079": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090080": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090081": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090082": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090083": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090084": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090085": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090086": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090087": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090088": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090089": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090090": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090091": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090092": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090093": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090094": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090095": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090096": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090097": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090098": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090099": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090100": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090101": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090102": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090103": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090104": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090105": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090106": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090107": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090108": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090109": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090110": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090111": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090112": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090113": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090114": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090115": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090116": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090117": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090118": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090119": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090120": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090121": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090122": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1090123": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $15,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090124": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $20,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090125": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $5,000 - $20,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090126": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $20,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090127": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $15,000 - $45,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090128": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $5,000 - $15,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090129": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $5,000 - $15,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090130": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $15,000 - $45,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor",
+   "title": "Lombank, Ocean Beach"
+  },
+  "1090131": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $10,000 - $30,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090132": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $20,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor"
+  },
+  "1090133": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $100,000 - $150,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum",
+   "title": "Downtown Fleeca, große Bank"
+  },
+  "1090134": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $135,000 - $205,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum",
+   "title": "Downtown Lombank, große Bank"
+  },
+  "1090135": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $65,000 - $110,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum",
+   "title": "Tequesta Fleeca, große Bank"
+  },
+  "1090136": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $100,000 - $150,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum"
+  },
+  "1090137": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $75,000 - $135,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum",
+   "title": "Ocean Beach Lombank, große Bank 1"
+  },
+  "1090138": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $135,000 - $205,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum",
+   "title": "Ocean Beach Lombank, große Bank 2"
+  },
+  "1090139": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $75,000 - $135,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum",
+   "title": "Ocean Beach Fleeca, große Bank"
+  },
+  "1090140": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $95,000 - $140,000\n**Das gibt es zu holen:**\n- Kassenschublade\n- Tresor\n- Tresorraum",
+   "title": "Ocean Beach Shorefront, große Bank 1"
+  },
+  "1090141": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Hoch\n**Beute:** $15,000 - $25,000",
+   "title": "Payday Loans Little Cuba"
+  },
+  "1090142": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $15,000",
+   "title": "Payday Loans Rockridge"
+  },
+  "1090143": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $15,000"
+  },
+  "1090144": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $15,000",
+   "title": "Payday Loans Southside"
+  },
+  "1090145": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $15,000"
+  },
+  "1090146": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $5,000 - $15,000"
+  },
+  "1090147": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Mittel\n**Beute:** $2,000 - $10,000"
+  },
+  "1090148": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000",
+   "title": "ICEGEM Diamonds & Watches"
+  },
+  "1090149": {
+   "desc": "**Ausstattung:**\n- Spielautomat\n**Alarmanlage:** Mittel\n**Beute:** $4,500 - $12,000"
+  },
+  "1090150": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $9,000 - $20,000"
+  },
+  "1090151": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $9,000 - $20,000",
+   "title": "Pfau"
+  },
+  "1090152": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090153": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090154": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $4,500 - $12,000"
+  },
+  "1090155": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $9,000 - $20,000"
+  },
+  "1090156": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090157": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $4,500 - $12,000"
+  },
+  "1090158": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $4,500 - $12,000"
+  },
+  "1090159": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000"
+  },
+  "1090160": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $4,500 - $12,000"
+  },
+  "1090161": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $4,500 - $12,000"
+  },
+  "1090162": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000"
+  },
+  "1090163": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090164": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090165": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000"
+  },
+  "1090166": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $4,500 - $12,000"
+  },
+  "1090167": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000"
+  },
+  "1090168": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000"
+  },
+  "1090169": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000"
+  },
+  "1090170": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $4,500 - $12,000",
+   "title": "Casa De Empeño"
+  },
+  "1090171": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $14,000 - $25,000"
+  },
+  "1090172": {
+   "desc": "**Alarmanlage:** Mittel\n**Beute:** $9,000 - $20,000"
+  },
+  "1090173": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $4,500 - $12,000"
+  },
+  "1090174": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090175": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090176": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $10,000"
+  },
+  "1090177": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090178": {
+   "desc": "**Ausstattung:**\n- Umkleide"
+  },
+  "1090179": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide",
+   "title": "247, Port Gellhorn"
+  },
+  "1090180": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090181": {
+   "desc": "**Ausstattung:**\n- Spielautomat\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090182": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Alpha Convenience Store, Gellhorn"
+  },
+  "1090183": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, West Kalaga"
+  },
+  "1090184": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "LTD Food Mart, Capri"
+  },
+  "1090185": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000"
+  },
+  "1090186": {
+   "desc": "**Ausstattung:**\n- Spielautomat\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, South Kelly County"
+  },
+  "1090187": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Capri"
+  },
+  "1090188": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090189": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000"
+  },
+  "1090190": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090191": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Grassrivers"
+  },
+  "1090192": {
+   "desc": "**Ausstattung:**\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "247, Emerald Springs"
+  },
+  "1090193": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090194": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Ambrosia"
+  },
+  "1090195": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, West Vice-Dale County"
+  },
+  "1090196": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Buckskin Swamp"
+  },
+  "1090197": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Buckskin Swamp"
+  },
+  "1090198": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, Millport"
+  },
+  "1090199": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "Xero Food Mart, Millport"
+  },
+  "1090200": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090201": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "RON Stop'N'Snack, Balsero"
+  },
+  "1090202": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, Belville"
+  },
+  "1090203": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Belville"
+  },
+  "1090204": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "RON Stop'N'Snack, Balsero"
+  },
+  "1090205": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Alpha Convenience Store, Belville"
+  },
+  "1090206": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, Waning Sands"
+  },
+  "1090207": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "RON Stop'N'Snack, Salton"
+  },
+  "1090208": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090209": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090210": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Grassrivers"
+  },
+  "1090211": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "Xero Food Mart, Rockridge"
+  },
+  "1090212": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090213": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090214": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090215": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, La Perle"
+  },
+  "1090216": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090217": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090218": {
+   "desc": "**Ausstattung:**\n- Spielautomat\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Emilio's Auto Center, Lebensmittelladen"
+  },
+  "1090219": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Waning Sands"
+  },
+  "1090220": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Xero Food Mart, Salton"
+  },
+  "1090221": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090222": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Crosstown"
+  },
+  "1090223": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090224": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "247, Bayside"
+  },
+  "1090225": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "RON Stop'N'Snack, Little Cuba"
+  },
+  "1090226": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Globe Oil Food Center, Crosstown"
+  },
+  "1090227": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "RON Stop'N'Snack, Bayside"
+  },
+  "1090228": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, Downtown"
+  },
+  "1090229": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090230": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090231": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Tequesta"
+  },
+  "1090232": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "RON Stop'N'Snack, Southside"
+  },
+  "1090233": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, Washington Beach"
+  },
+  "1090234": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "LTD Food Mart, Hamlet"
+  },
+  "1090235": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Southside"
+  },
+  "1090236": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090237": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Globe Oil Food Center, Hamlet"
+  },
+  "1090238": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090239": {
+   "desc": "**Ausstattung:**\n- Spielautomat\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090240": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, Hamlet"
+  },
+  "1090241": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Xero Food Mart, Southwind"
+  },
+  "1090242": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "RON Stop'N'Snack, Washington Beach"
+  },
+  "1090243": {
+   "desc": "**Ausstattung:**\n- Umkleide"
+  },
+  "1090244": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "LTD Food Mart, Ocean Beach"
+  },
+  "1090245": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "247, Ocean Beach"
+  },
+  "1090246": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090247": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n- Umkleide\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "247, Key Lento"
+  },
+  "1090248": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000"
+  },
+  "1090249": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090250": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Taco Bomb, Gellhorn"
+  },
+  "1090251": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Taco Bomb, West Kalaga"
+  },
+  "1090252": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Marbles, Ambrosia"
+  },
+  "1090253": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Marbles, West Vice-Dale County"
+  },
+  "1090254": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Pollo Diablo, Millport"
+  },
+  "1090255": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "Peewees, Belville"
+  },
+  "1090256": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "Taco Bomb, Belville"
+  },
+  "1090257": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Pollo Diablo, Waning Sands"
+  },
+  "1090258": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090259": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Taco Bomb, Waning Sands"
+  },
+  "1090260": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Peewees, Rockridge"
+  },
+  "1090261": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Pollo Diablo, VCIA"
+  },
+  "1090262": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Marbles, Salton"
+  },
+  "1090263": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000"
+  },
+  "1090264": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Chacey's, Southside"
+  },
+  "1090265": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Peewees, Southside"
+  },
+  "1090266": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Pollo Diablo, Hamlet"
+  },
+  "1090267": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "Pollo Diablo, Ocean Beach"
+  },
+  "1090268": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "Burger Shot, Ocean Beach"
+  },
+  "1090269": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Marbles, Key Lento"
+  },
+  "1090270": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000"
+  },
+  "1090271": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Uncle Jack's Liquor, Port Gellhorn"
+  },
+  "1090272": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090273": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090274": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090275": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Uncle Jack's Liquor, Bayside"
+  },
+  "1090276": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "Spirituosenladen"
+  },
+  "1090277": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000",
+   "title": "One Stop Liquor, Ocean Beach"
+  },
+  "1090278": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000"
+  },
+  "1090279": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $500 - $2,000",
+   "title": "Uncle Jack's Liquor, Tequesta"
+  },
+  "1090280": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $1,000 - $3,000"
+  },
+  "1090281": {
+   "desc": "**Ausstattung:**\n- Geldautomat\n**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090282": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000"
+  },
+  "1090283": {
+   "desc": "**Alarmanlage:** Niedrig\n**Beute:** $100 - $1,000",
+   "title": "One Stop Liquor, Key Lento"
+  },
+  "1090284": {
+   "desc": "_Randy kauft in seinem Ausstellungsraum bestimmte hochwertige Fahrzeuge an und bietet Reparaturen und Neulackierungen an._"
+  },
+  "1090285": {
+   "desc": "_Moses kauft in seiner Autowerkstatt unauffällige, nicht verfolgbare Fahrzeuge an und bietet Reparaturen und Neulackierungen an. Gegen Gebühr meldet er sie auch als Privatfahrzeuge an._"
+  },
+  "1090286": {
+   "desc": "_Yasmani kauft in seinem Laden Diebesgut an. Gegen einen Aufpreis organisiert er die Abholung aus deiner Garage._\n**Preise bei Abgabe:**\n- Drogen: Mittel\n- Schmuck: Höchste\n- Markierte Scheine: Höchste"
+  },
+  "1090287": {
+   "desc": "_Tyrone kauft in seiner Wohnung Diebesgut an und zahlt einen guten Preis für Drogen._\n**Preise bei Abgabe:**\n- Drogen: Höchste\n- Schmuck: Mittel\n- Markierte Scheine: Mittel"
+  },
+  "1090288": {
+   "desc": "_Dunk zahlt das bisschen, das er hat, für jedes Diebesgut, das du bei seinem Wohnwagen abgibst._\n**Preise bei Abgabe:**\n- Drogen: Niedrig\n- Schmuck: Niedrig\n- Markierte Scheine: Sehr niedrig",
+   "title": "Dunks Trailer"
+  },
+  "1090289": {
+   "desc": "_Kenton veranstaltet von seinem Laden in Key Lento aus Tauchtouren. Er zahlt eine Finderprämie für jeden Schatz vom Meeresboden und einen Bonus, wenn er den richtigen Käufer findet._"
+  },
+  "1090290": {
+   "desc": "_Brian zahlt für alle Drogen, jeden Schmuck und alle markierten Scheine, die du bei seiner Garage abgibst._\n**Preise bei Abgabe:**\n- Drogen: Sehr niedrig\n- Schmuck: Sehr niedrig\n- Markierte Scheine: Sehr niedrig",
+   "title": "Brians Lager"
+  },
+  "1090291": {
+   "desc": "_Bret, Jasons alter Armeekamerad, kauft in seinem Fleischverarbeitungsbetrieb Tierkadaver an._"
+  },
+  "1090292": {
+   "desc": "**Ort:** Hinter der Theke im Hauptgebäude des Sunrise-Wohnmobilparks. Ein wertvoller Gegenstand der illegalen Operation der Kingfishers im Sunrise-Wohnmobilpark."
+  },
+  "1090293": {
+   "desc": "**Ort:** In einem Gebäude am Steg an der Südseite des Sunrise-Wohnmobilparks. Ein wertvoller Gegenstand der illegalen Operation der Kingfishers im Sunrise-Wohnmobilpark."
+  },
+  "1090294": {
+   "desc": "**Ort:** Im Hauptgebäude des Nova-Auto-Schrottplatzes in Hamlet. Ein wertvoller Gegenstand der illegalen Operation von M7 beim Nova-Auto-Schrottplatz."
+  },
+  "1090295": {
+   "desc": "_Donnie zahlt für alle Drogen, jeden Schmuck und alle markierten Scheine, die du bei seinem Wohnwagen abgibst._\n**Preise bei Abgabe:**\n- Drogen: Niedrig\n- Schmuck: Sehr niedrig\n- Markierte Scheine: Sehr niedrig",
+   "title": "Donnies Wohnwagen"
+  },
+  "1090296": {
+   "desc": "**Ort:** In einem Motelzimmer im Manatee Motel in Grassrivers. Du wirst wahrscheinlich Zeuge eines Angriffs. Ein wertvoller Gegenstand der illegalen Operation der Kingfishers im Manatee Motel.",
+   "title": "Tresor – Manatee Motel"
+  },
+  "1090297": {
+   "desc": "**Ort:** In der Küche im 1. Stock des Watson-Bay-Safehouse in Watson Bay. Ein wertvoller Gegenstand der illegalen Operation von La Polilla Negra im Watson-Bay-Safehouse.",
+   "title": "Tresor – Watson Bay Safe House"
+  },
+  "1090298": {
+   "desc": "_Pete schickt dir per Nachricht verschiedene Abwurforte aus der Luft für Drogen, die du erledigen sollst._"
+  },
+  "1090299": {
+   "desc": "**Ort:** In der Ecke des Büros im 1. Stock im Palmer-Fisheries-Gebäude am Südende von Bobcat Key. Ein wertvoller Gegenstand der illegalen Operation von La Polilla Negra im Palmer Fishing Warehouse.",
+   "title": "Tresor – Palmer Fishing Warehouse"
+  },
+  "1090300": {
+   "desc": "**Ort:** Neben dem Schreibtisch in einem provisorischen Lagerraum in der Mill-Station-Radarbasis. Betritt das Gebäude durch die Unterführung und halte dich links, dann findest du ihn nach ein paar Türen. Oder lass dich vom Dach hinunterfallen, geh geradeaus durch die Doppeltür und biege dann rechts ab. Dies ist ein wertvoller Gegenstand in der Mill-Station-Radarbasis.",
+   "title": "Verschlossener Tresor – Mill Station Radar Base"
+  },
+  "1090301": {
+   "desc": "**Ort:** Im Lagerraum hinten in Three Sheets Liquor, das in Wirklichkeit eine Fassade für exotische Tiere ist, am Sunbelt Highway auf Key Lento. Der wertvolle Gegenstand der [illegalen Operation „Exotic Animal Front“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091987).",
+   "title": "Tresor – Exotic Animal Front"
+  },
+  "1090302": {
+   "desc": "**Ort:** Im Hinterzimmerbüro des Lagers für illegale Waren (Krystal Inc. Electronics) an der SW 13th St im Nordteil von Southside. Die Bürotür an der Südostseite des Gebäudes ist von außen verschlossen, aber du kannst dort über die Frachtcontainer aufs Dach klettern. Lass dich durch die südliche Öffnung direkt über dem Büro hinunterfallen. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von PTTYoungin$ im Lager für illegale Waren.",
+   "title": "Tresor – Illegal Goods Store"
+  },
+  "1090303": {
+   "desc": "**Ort:** Im Büro von Slator Towing Inc, zwischen SW 7th und SW 8th Ave in Salton. Steig über die niedrige Mauer links vom Eingang an der Sw 8th Ave. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation bei Slator Towing Inc.",
+   "title": "Tresor – Slator Towing Inc"
+  },
+  "1090304": {
+   "desc": "**Ort:** Im erhöhten Büro ganz im Nordwesten der Lagerhalle der Industriellen Grasplantage im North Mariana County. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation in der Industriellen Grasplantage.",
+   "title": "Tresor – Industrial Weed Grow"
+  },
+  "1090305": {
+   "desc": "**Ort:** Im Hinterzimmerbüro an der Westseite des nördlichen Gebäudes im Saber Shipping Yard an der Northbrook Drive in Little Cuba. Du kannst direkt durch das offene Fenster hinten ins Büro klettern. Dieser Bürotresor ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers im Saber Shipping Yard."
+  },
+  "1090306": {
+   "desc": "**Ort:** In der Casa Guardia auf dem Balkon im 1. Stock, in der südwestlichen Ecke. Das verlassene Gebäude liegt an der NW 3rd Ave in Little Cuba. Klettere die Leiter an der Westseite des Gebäudes hoch und lass dich vom Dachzugang hinunterfallen, dann kommst du leicht an den Tresor. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers in der Casa Guardia.",
+   "title": "Tresor – Casa Guardia"
+  },
+  "1090307": {
+   "desc": "**Ort:** Im Büro im Obergeschoss der Saber Shipping Facility an der Westbrook Drive in Balsero. Die Tür oben auf dem Dach führt dich direkt in diesen Bereich. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers in der Saber Shipping Facility.",
+   "title": "Tresor – Saber Shipping Facility"
+  },
+  "1090308": {
+   "desc": "**Ort:** Im hinteren Wohnbereich im Erdgeschoss des Gebäudes Parlor Apartments an der Northbrook Drive in Rockridge. Du kannst die Wohnung über den Haupteingang des Apartmenthauses betreten oder durch eine offene Garage an der Westseite des Gebäudes von der Northbrook Drive aus. Spring von der Garage durch die Öffnung in der Wand nach oben, halte dich links, dann liegt der Wohnungseingang links von dir. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von San4San in den Parlor Apartments.",
+   "title": "Tresor – Parlor Apartments"
+  },
+  "1090309": {
+   "desc": "**Ort:** Im 1. Stock des Baustellenbüros von Chatfield Storage & Logistics auf Waxman Island. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation bei Chatfield Storage & Logistics."
+  },
+  "1090310": {
+   "desc": "**Ort:** In einem Büro hinten im Salongebäude von Gabriel Wexler (Ocean-Beach-Labor) an der Atlantic Ave in Ocean Beach. Brich von der Gasse an der Westseite des Gebäudes in den Hauptlaborraum ein, dann liegt das Büro rechts. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation im Ocean-Beach-Labor.",
+   "title": "Tresor – Ocean Beach Lab"
+  },
+  "1090311": {
+   "desc": "**Ort:** In einem Raum im 1. Stock der Vespucci Mansion mit Blick auf Pool und Kanal durch nach Westen ausgerichtete Glasschiebetüren. Den Raum erreichst du über diese Glasschiebetüren oder die Innentür. Die Vespucci Mansion liegt an der Neptune Circle auf Vespucci Island, das zu den Rialto Islands gehört. Der Waffenkammer-Tresor ist ein wertvoller Gegenstand der illegalen Operation in der Vespucci Mansion.",
+   "title": "Waffenkammer-Tresor – Vespucci Mansion"
+  },
+  "1090312": {
+   "desc": "**Ort:** In einem Raum im 1. Stock der Vespucci Mansion mit Blick auf Pool und Kanal durch nach Westen ausgerichtete Glasschiebetüren. Den Raum erreichst du über diese Glasschiebetüren oder die Innentür. Die Vespucci Mansion liegt an der Neptune Circle auf Vespucci Island, das zu den Rialto Islands gehört. Der Waffenkammer-Tresor 2 ist ein wertvoller Gegenstand der illegalen Operation in der Vespucci Mansion.",
+   "title": "Waffenkammer-Tresor 2 – Vespucci Mansion"
+  },
+  "1090313": {
+   "desc": "**Ort:** In der Ecke des Hinterraums hinter dem Büro im Leonida-Carrier-Lagerhaus. Du erreichst diesen Raum vom westlichen Garageneingang aus oder kletterst die Außenleiter an der Südostseite des Gebäudes hoch, um aufs Dach zu gelangen. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation im Leonida-Carrier-Lagerhaus.",
+   "title": "Tresor – Leonida Carrier Warehouse"
+  },
+  "1090314": {
+   "desc": "**Ort:** Im Hinterzimmer von Palmis Liquor (Zigarrenimport (Fassade)) an der Del Rio Blvd in La Perle. Brich die Tür „Staff Only“ hinter der Theke auf. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation im Zigarrenimport (Fassade).",
+   "title": "Tresor – Cigar Import Front"
+  },
+  "1090315": {
+   "desc": "**Ort:** In einem Bürobereich hinter dem nördlichen Garageneingang in Janjak's Garage, gleich nördlich der Del Rio Blvd in La Perle. Etwas unauffälliger kommst du hinein, wenn du die Leiter an der Westseite des Gebäudes außen hochkletterst und dich direkt auf das Büro hinunterfallen lässt. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von San4San in Janjak's Garage.",
+   "title": "Tresor – Janjak's Garage"
+  },
+  "1090316": {
+   "desc": "**Ort:** Im hinteren, nur für Personal zugänglichen Raum von Drip Drops an der Del Rio Blvd in La Perle. Du kannst von vorn einbrechen oder durch die Hintertür aus der Gasse an der Ostseite hineingehen. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von San4San im Illegal Sneaker Trade.",
+   "title": "Tresor – Illegal Sneaker Trade"
+  },
+  "1090317": {
+   "desc": "**Ort:** Im Kontrollraum der Aufnahmekabine im Sound4Sound-Studio in Stockyard, nördlich von Vice City. Versuch es für einen leichteren Zugang durch die Türen an der Ostseite des Gebäudes, du kannst aber auch durch den Lagerraum mit der einzigartigen Waffenvariante hinkommen, der rechts vom Eingang „Employee Only“ liegt. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von San4San im Sound4Sound-Studio.",
+   "title": "Tresor – Sound4Sound Studio"
+  },
+  "1090318": {
+   "desc": "**Ort:** Im Hinterzimmer hinter der Tür „Staff Only“ der 247 Gas (Tankstelle (Fassade für Meth)) in Emerald Springs, abseits der CR 62. Dieser Tresor ist der wertvolle Gegenstand der illegalen Operation an der Tankstelle (Fassade für Meth).",
+   "title": "Tresor"
+  },
+  "1090319": {
+   "desc": "**Ort:** Im Büro im Obergeschoss, hinter dem Fitnessbereich auf dem Balkon, im Irons Building Supply in Ambrosia. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter im Irons Building Supply.",
+   "title": "Tresor – Irons Building Supply"
+  },
+  "1090320": {
+   "desc": "**Ort:** Im Büro hinten in der Hog-Stars-Garage an der Acacia St. in Ambrosia im Kelly County. Du kommst durch ein offenes Dachfenster auf dem Dach hinein, indem du an der südwestlichen Seite des Gebäudes eine Leiter hochkletterst. Vorsicht vor Hunden. Geh drinnen links durch die Öffnung unter dem Banner „Live and Ride Another Day“, dann liegt der Büroeingang links. Dieser Bürotresor ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter in der Hog-Stars-Garage."
+  },
+  "1090321": {
+   "desc": "**Ort:** Im abgesperrten Hinterzimmer im nordwestlichen Teil von The Thirsty Wolf, einem Biker-Versteck, am SR-27 im Norden von Belville. Du kannst von hinten direkt in diesen Raum einbrechen. Der Tresor steht von dieser Tür aus rechts.\nDieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter im Biker-Versteck.",
+   "title": "Tresor – Biker Hideout"
+  },
+  "1090322": {
+   "desc": "**Ort:** In der hinteren Ecke des Büros im 1. Stock im südöstlichen Teil des Farm Fix Meth Lab, abseits der Chastity Ave im ländlichen Norden von Belville. Du kannst versuchen, am Klimagerät an der Nordseite des Gebäudes hochzuklettern und dann durch das südöstlichste Oberlicht auf dem Büro nach unten zu springen. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter im Farm Fix Meth Lab.",
+   "title": "Tresor – Farm Fix Meth Lab"
+  },
+  "1090323": {
+   "desc": "**Ort:** In einem Büro im Hintergebäude, erreichbar durch eine Tür mit der Aufschrift „Storage“, im nordöstlichen Teil der verlassenen Kingpin-Bowlingbahn, abseits der US-9 in Port Gellhorn. Du findest den Tresor auch, wenn du an der Ostseite des Gebäudes eine Leiter hochkletterst und dann durch eine offene Luke mit Leiter nach unten springst. Dort landest du direkt neben dem Büro. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates bei Kingpin Bowling."
+  },
+  "1090324": {
+   "desc": "**Ort:** Im Hinterzimmer des Friseursalons Pearl House im Süden von Port Gelhorn. Brich von der Westseite des Gebäudes in das Hinterzimmer ein. Dieser Tresor ist der wertvolle Gegenstand der illegalen Operation an der Backroom-Weed-Fassade.",
+   "title": "Verschlossener Tresor – Backroom Weed Front"
+  },
+  "1090325": {
+   "desc": "**Ort:** Neben dem Kühlschrank im südlichen Teil des June Warehouse, abseits der US-9 und der Glenwood Ave in Port Gellhorn. Geh durch die Seitentür an der Südseite des Gebäudes hinein, dann findest du den Tresor gleich links. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im June Warehouse.",
+   "title": "Tresor – June Warehouse"
+  },
+  "1090326": {
+   "desc": "**Ort:** In einem gesicherten Raum im obersten Stockwerk auf der Nordwestseite des verlassenen La Cascara Motel am Strand von Port Gellhorn, erreichbar über die Tür an der Nordwestseite außen. Nimm die Treppe im nördlichen Teil des Gebäudes und bring Haftbomben mit, um dir den Weg freizusprengen. Der Tresor im Lieutenant-Raum ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im La Cascara Motel."
+  },
+  "1090327": {
+   "desc": "**Ort:** In einem Büro im 1. Stock des Fischereigebäudes am Nordende von Port Gellhorn. Dieser Raum ist von außen zugänglich, nicht vom Inneren der Fischerei aus. Du kannst durch ein offenes Fenster direkt in den Raum schleichen, indem du die Außentreppe an der Nordostseite des Gebäudes hochgehst und dann aufs Dach springst. Dieser Bürotresor ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates bei Brooks Boatworks."
+  },
+  "1090328": {
+   "desc": "**Ort:** In einem Büro im Obergeschoss der Haupthalle von Brooks Boatworks im Norden von Port Gellhorn, abseits der Gellhorn Ave. Die Treppe zum Büro findest du, wenn du durch die Rolltore an der Südostseite des Gebäudes hineingehst und nach links schaust."
+  },
+  "1090329": {
+   "desc": "**Ort:** Gleich hinter der Küche im Drogenhaus an der Gellhorn Ave in Port Gellhorn. Stell dich vor die Vorderseite des Hauses an der Gellhorn Ave, geh durch die Seitentür auf der rechten Seite (Südseite) des Hauses direkt in die Küche. Der Tresor steht rechts hinter der Tür neben dem Kühlschrank. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im Drogenhaus.",
+   "title": "Tresor – Stash House"
+  },
+  "1090330": {
+   "desc": "**Ort:** Bei den Computern direkt hinter dem nördlichen Haupteingang unter dem Vordach des Hauptgebäudes der Walker Farm. Du findest die abgelegene Farm abseits der SR-32 in Frogswater, zwischen Ambrosia und Port Gellhorn. An der Ostseite gibt es eine Öffnung im Zaun um das Gelände. Spring von den Wohnwagen am Zaun aus über eine Lücke im Zaun, in der kein Stacheldraht ist. Der verschlossene Tresor ist ein wertvoller Gegenstand der illegalen Operation auf der Walker Farm.",
+   "title": "Verschlossener Tresor – Walker Farm"
+  },
+  "1090331": {
+   "desc": "**Ort:** In einem Büro direkt hinter dem südwestlichen Eingang der größten Halle bei M7's Weed Grow in Tallaloko. Dieser Tresor ist ein wertvoller Gegenstand der illegalen Operation von M7 bei der Weed Grow.",
+   "title": "Tresor – Weed Grow"
+  },
+  "1090332": {
+   "desc": "**Ort:** In einem Wohnmobil auf der Nordwestseite des Geländes bei M7's Weed Grow in Tallaloko. Dieser Wohnmobiltresor ist ein wertvoller Gegenstand der illegalen Operation von M7 bei der Weed Grow."
+  },
+  "1090333": {
+   "desc": "**Ort:** Direkt links hinter dem südöstlichen Haupteingang des Carter Mining Boathouse. Dieser verschlossene Tresor ist der wertvolle Gegenstand der illegalen Operation im Carter Mining Boathouse.",
+   "title": "Verschlossener Tresor – Carter Mining Boathouse"
+  },
+  "1096599": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096600": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096601": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096602": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096603": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096604": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096605": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096606": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096607": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096608": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096609": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096610": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096611": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096612": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096613": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096614": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096615": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096616": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096617": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096618": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096619": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096620": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096621": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096622": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096623": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096624": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096625": {
+   "title": "Geldautomat (abschleppbar)"
+  },
+  "1096626": {
+   "title": "Geldautomat (abschleppbar)"
+  },
   "1096627": {
    "title": "Geldautomat"
   },
@@ -793,6 +1936,69 @@
   },
   "1096656": {
    "title": "Geldautomat"
+  },
+  "1096682": {
+   "title": "ShoreFront, Ambrosia"
+  },
+  "1096685": {
+   "title": "ShoreFront, Watson Bay"
+  },
+  "1097640": {
+   "title": "Labor in Wohnung Crosstown"
+  },
+  "1097641": {
+   "title": "Labor im Lager Rockridge"
+  },
+  "1097642": {
+   "title": "Labor in Wohnung Rockridge"
+  },
+  "1097643": {
+   "title": "Labor im Wohnwagen West La Perle"
+  },
+  "1097644": {
+   "title": "Labor im Wohnwagen Balsero"
+  },
+  "1097645": {
+   "title": "Labor im Lager South Balsero"
+  },
+  "1097646": {
+   "title": "Labor im Lager North Balsero"
+  },
+  "1097647": {
+   "title": "Labor im Decor District"
+  },
+  "1097648": {
+   "title": "Labor in Wohnung Little Cuba"
+  },
+  "1097649": {
+   "title": "Labor in Wohnung Salton"
+  },
+  "1097650": {
+   "title": "Labor im Lager Salton"
+  },
+  "1097651": {
+   "title": "Labor in Wohnung Tequesta"
+  },
+  "1097652": {
+   "title": "Labor im Lager Vice City"
+  },
+  "1097653": {
+   "title": "Labor im Wohnwagen Vice-Dale"
+  },
+  "1097654": {
+   "title": "Labor im Lager Central Crosstown"
+  },
+  "1097655": {
+   "title": "Labor im Lager Central Rockridge"
+  },
+  "1097656": {
+   "title": "Labor in Wohnung East Rockridge"
+  },
+  "1097657": {
+   "title": "Labor in Wohnung North Crosstown"
+  },
+  "1097658": {
+   "title": "Labor im Lager North Crosstown"
   }
  }
 }
