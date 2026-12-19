@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dimouch-design/Leonida-Map-Tracker/releases/latest"><b>⬇️ Download (Original)</b></a> ·
+  <a href="https://github.com/dimouch-design/Leonida-Map-Tracker/releases/latest"><b>⬇️ Download</b></a> ·
   <a href="README.md#français">Français</a> ·
   <a href="README.md#english">English</a> ·
   <a href="CHANGELOG.md">Versionen (französisch)</a>
@@ -19,8 +19,6 @@
 </p>
 
 ---
-
-> **Zu diesem Fork:** Hier kommen die deutsche Übersetzung, das Theme „Glut“ und diese Anleitung dazu. Die Mod selbst stammt von [dimouch-design](https://github.com/dimouch-design/Leonida-Map-Tracker). Im Original-Download sind die deutschen Texte noch nicht enthalten. Wie du sie nachrüstest, steht unter [Deutsch einstellen](#deutsch-einstellen).
 
 Ein `.asi`-Plugin, das Sammelobjekte und interessante Orte **auf der Karte des Spiels** anzeigt, auf der großen Karte und auf der Minimap. Vieles von dem, was du findest, **hakt es selbst ab**.
 
@@ -65,7 +63,7 @@ Getestet ist die Mod mit ViceHook 0.10.0 und 0.3.3.
 
 - **Mit VISE** (einem anderen Loader): Kopiere dieselben Dateien in den Ordner `plugins` statt `mods`. Das hat ein Nutzer gemeldet, der Autor hat es nicht getestet.
 - **Prüfen, ob es läuft:** In `mods\ViceHook.log` steht eine Zeile `Initializing LeonidaNativeMap v1.29`.
-- **Aktualisieren:** Beende das Spiel und ersetze `LeonidaNativeMap.asi` sowie die Ordner `data` und `icons`. Behalte `LeonidaNativeMap.ini`, `filters.txt`, `presets.txt`, `progress.json` und `learned_items.txt`. Darin stecken deine Einstellungen, Filter, Vorlagen, dein Fortschritt und die gelernten Zuordnungen. Kopiere die deutschen Dateien danach neu hinein, falls die neue Version sie nicht enthält.
+- **Aktualisieren:** Beende das Spiel und ersetze `LeonidaNativeMap.asi` sowie die Ordner `data` und `icons`. Behalte `LeonidaNativeMap.ini`, `filters.txt`, `presets.txt`, `progress.json` und `learned_items.txt`. Darin stecken deine Einstellungen, Filter, Vorlagen, dein Fortschritt und die gelernten Zuordnungen.
 - **Nur eine Karten-Mod auf einmal:** Entferne `LeonidaMap.asi` (die ursprüngliche Ausgabe) und ältere Kopien dieser Mod unter anderem Namen. Sie würden sonst mitgeladen.
 - **Dein Fortschritt** liegt in `LeonidaMap\progress.json`, daneben eine Sicherung (`progress.json.bak`). Um bei null zu beginnen, beende das Spiel und lösche beide.
 - **Entfernen:** Lösche `LeonidaNativeMap.asi` und den Ordner `LeonidaMap`.
@@ -74,12 +72,7 @@ Getestet ist die Mod mit ViceHook 0.10.0 und 0.3.3.
 
 ## Deutsch einstellen
 
-Enthält deine Version schon Deutsch, genügt der letzte Schritt.
-
-1. Beende das Spiel.
-2. Kopiere [`assets/data/lang/de.txt`](assets/data/lang/de.txt) nach `mods\LeonidaMap\data\lang\`.
-3. Kopiere [`assets/data/markers.de.json`](assets/data/markers.de.json) nach `mods\LeonidaMap\data\`.
-4. Starte das Spiel, öffne die Karte und drücke `N`. Wähle in den Einstellungen unter „Sprache / Language“ **Deutsch**.
+Öffne die Karte und drücke `N`. Wähle in den Einstellungen unter „Sprache / Language“ **Deutsch**.
 
 | Quelle | Auf Deutsch |
 |---|---|
@@ -87,9 +80,7 @@ Enthält deine Version schon Deutsch, genügt der letzte Schritt.
 | MapGenie | alle Kategorien und Beschreibungen. Titel, die Eigennamen sind, bleiben unverändert |
 | Gamersky | alle Kategorien, dazu die 204 Zufallsereignisse und 83 Easter Eggs. Die übrigen Texte bleiben chinesisch |
 
-Die Gamersky-Texte, das Theme „Glut“ und die zusätzlichen Symbole brauchen neben den Dateien auch die Mod aus diesem Fork, siehe [Selbst bauen](#selbst-bauen).
-
-Einen Fehler in der Übersetzung gefunden? Eröffne gern ein [Issue](https://github.com/corgan2222/Leonida-Map-Tracker/issues) oder einen Pull Request.
+Einen Fehler in der Übersetzung gefunden? Eröffne gern ein [Issue](https://github.com/dimouch-design/Leonida-Map-Tracker/issues) oder einen Pull Request. Wie Übersetzungen aufgebaut sind, steht in [TRADUIRE.md](TRADUIRE.md#translating-leonida-map-tracker).
 
 ## Tasten
 
@@ -172,7 +163,7 @@ Nach einem Fund kann es ein paar Sekunden bis eine Minute dauern. Bleib so lange
 
 - **Der Bildschirm wird beim Öffnen der Karte schwarz:** Ein anderes Fenster liegt vor dem Spiel, etwa Discord oder eine Benachrichtigung. Ein Klick oder Alt+Tab holt das Spiel zurück. Das liegt nicht an der Mod.
 - **Eine Taste tut zwei Dinge mit [TrueKeys](https://github.com/FiveNine/truekeys):** Beide Mods benutzen `N`, `C` und `Tab`. Nimm in den Einstellungen andere Tasten, zum Beispiel `F9`, `K` und `J`.
-- **Linux (Proton):** Seit 1.26 sollten Karte und Menü erscheinen, bestätigt ist das noch nicht. Rückmeldungen sammelt das [Issue 8](https://github.com/dimouch-design/Leonida-Map-Tracker/issues/8) beim Original.
+- **Linux (Proton):** Seit 1.26 sollten Karte und Menü erscheinen, bestätigt ist das noch nicht. Rückmeldungen sammelt das [Issue 8](https://github.com/dimouch-design/Leonida-Map-Tracker/issues/8).
 - **Es erscheint gar nichts:** Such in `mods\ViceHook.log` nach `Initializing LeonidaNativeMap` und prüfe den Spiel-Build. Die Mod läuft nur mit `1794606036`.
 
 ## Verträglichkeit

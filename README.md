@@ -37,7 +37,7 @@ Un plugin `.asi` qui pose les objets à collectionner et les points d'intérêt 
 - 💯 **Onglet 100 %** : ce que le jeu compte, ligne par ligne, et ce qu'il vous reste à faire.
 - 📍 **Mini-carte** : les objets manquants les plus proches, avec les repères du jeu ou les icônes du mod (à activer).
 - 🔎 **Filtres, recherche, préréglages** et téléportation, depuis un menu dans le jeu.
-- 🌍 **Français, anglais, russe, chinois**, et [votre langue](TRADUIRE.md) si vous voulez l'ajouter.
+- 🌍 **Français, anglais, allemand, russe, chinois**, et [votre langue](TRADUIRE.md) si vous voulez l'ajouter.
 
 **Aller à** : [Installation](#installation) · [Raccourcis](#raccourcis) · [Fonctionnalités](#fonctionnalités) · [Ce qui se coche tout seul](#ce-qui-se-coche-tout-seul) · [Problèmes connus](#problèmes-connus)
 
@@ -102,7 +102,7 @@ Un plugin `.asi` qui pose les objets à collectionner et les points d'intérêt 
 - **Fiche détaillée** au survol d'une icône : titre, emplacement expliqué en français (3 155 descriptions traduites), distance, et si l'objet est déjà collecté.
 - **À la souris comme à la manette** : la fiche s'ouvre aussi quand le sélecteur de la manette passe sur une icône.
 - **Guide de configuration** à la première ouverture de la carte : langue, marqueurs, premier filtre, mini-carte, son… Il se rouvre depuis les réglages.
-- **Menu** (touche `N`) : filtres par catégorie, recherche, réglages, langue (français, anglais, russe, chinois). Vos filtres sont **gardés d'une partie à l'autre**.
+- **Menu** (touche `N`) : filtres par catégorie, recherche, réglages, langue (français, anglais, allemand, russe, chinois). Vos filtres sont **gardés d'une partie à l'autre**.
 - **Vos préréglages de filtres** : enregistrez jusqu'à 8 sélections sous un nom (« Cartes », « Braquages »…) avec `+` dans l'onglet Filtres, et passez de l'une à l'autre d'un clic.
 - **Traductions ouvertes** : chaque langue est un simple fichier texte. Vous pouvez ajouter la vôtre, avec l'aide d'une IA, et la proposer : voir [TRADUIRE.md](TRADUIRE.md).
 - **Téléportation** vers un point (touche `G`), au sol ou à la surface de l'eau, avec retour au départ si aucun sol n'est trouvé, et **marquage manuel** (touche `C`).
@@ -305,7 +305,7 @@ A `.asi` plugin that puts collectibles and points of interest **on the game's ow
 - 💯 **100% tab**: what the game counts, line by line, and what you have left to do.
 - 📍 **Minimap**: the nearest missing items, shown with the game's own blips or the mod's icons (turn it on in the menu).
 - 🔎 **Filters, search, presets** and teleport, from a menu inside the game.
-- 🌍 **English, French, Russian, Chinese**, and [your language](TRADUIRE.md#translating-leonida-map-tracker) if you want to add it: each one is a plain text file.
+- 🌍 **English, French, German, Russian, Chinese**, and [your language](TRADUIRE.md#translating-leonida-map-tracker) if you want to add it: each one is a plain text file.
 
 **Jump to**: [Installation](#installation-1) · [Keys](#keys) · [Features](#features) · [What gets ticked automatically](#what-gets-ticked-automatically) · [Known issues](#known-issues)
 
