@@ -32,6 +32,7 @@
   "Contact": "Kontakt",
   "Container": "Container",
   "Convenience Store": "Minimarkt",
+  "Criminals": "Verbrecher",
   "Curiosity": "Kuriosität",
   "Delights": "Delights",
   "Demolition Derby": "Demolition-Derby",
@@ -42,6 +43,7 @@
   "Electronics": "Elektronik",
   "Fast Food": "Fastfood",
   "Ferry Terminal": "Fährterminal",
+  "Final Chapter": "Final Chapter",
   "Fine Art": "Mobile Kunst",
   "Fishing Hotspot": "Angelstelle",
   "Footwear": "Schuhe",
@@ -62,8 +64,11 @@
   "Jack of Hearts": "Jack of Hearts",
   "Jason's Magazine Style": "Jasons Magazinstyles",
   "Kenton's Treasure": "Kentons Schatz",
+  "Kingfishers": "Kingfishers",
   "Kitty Litter Lab": "Katzenstreulabor",
   "Knife Flight": "Messerflug",
+  "Kolt & Associates": "Kolt & Associates",
+  "La Polilla Negra": "La Polilla Negra",
   "Landmark": "Sehenswürdigkeit",
   "Law & Order": "Recht & Ordnung",
   "Legends of Ratface": "Legends of Ratface",
@@ -78,6 +83,7 @@
   "Low-End Jewelry Store": "Einfacher Juwelier",
   "Lowriders": "Lowrider",
   "Lucia's Magazine Style": "Lucias Magazinstyles",
+  "M7": "M7",
   "Magazine Tattoo": "Tattoos aus Magazinen",
   "Magazine, Book, or Comic": "Magazin, Buch oder Comic",
   "Mattress": "Matratze",
@@ -89,6 +95,7 @@
   "Mudder": "Dreckschleuder",
   "Nine1Nine": "NINE1NINE",
   "NoFlusher Tag": "Nichtspüler-Tag",
+  "PTT Youngin$": "PTT Youngin$",
   "Pallet": "Palette",
   "Patriot": "Patriotisch",
   "Pawn Shop": "Pfandleihhaus",
@@ -108,6 +115,7 @@
   "Right Wing: America's Hero": "Right Wing: America's Hero",
   "Ripped & Shredded": "Ripped & Shredded",
   "Safe": "Tresor",
+  "San4San": "San4San",
   "Sculpture": "Skulptur",
   "Shipwreck": "Schiffswrack",
   "Shooting Range": "Schießstand",
@@ -120,6 +128,7 @@
   "Swamp Style": "Sumpf-Style",
   "TV": "Fernseher",
   "Tattoos": "Tattoos",
+  "The Guardia Brothers": "The Guardia Brothers",
   "Thrift": "Secondhandladen",
   "Thrillbilly Mud Club": "Thrillbilly Mud Club",
   "Throwback": "Throwback",
@@ -148,6 +157,7 @@
   "Collectible Cards": "Sammelkarten",
   "Exploration": "Erkundung",
   "Food & Drink": "Essen & Trinken",
+  "Illegal Operations": "Illegale Operationen",
   "Kenton's Treasures": "Kentons Schätze",
   "Points of Interest": "Interessante Orte",
   "Racing": "Rennen",
@@ -8317,6 +8327,154 @@
   "1091951": {
    "desc": "**Ort:** Oben auf einem braunen Ledersessel am Strand südwestlich von Grayson",
    "title": "Serena – Silber"
+  },
+  "1091952": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090292)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090293)\n- [Revolver Akulus „Kingfishers“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099362)",
+   "title": "Sunrise-Wohnmobilpark"
+  },
+  "1091953": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Scharfschützengewehr Laird 350 „Kingfishers“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099365)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090296)"
+  },
+  "1091954": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Kleinwild-Gewehr W-22 „Kingfishers“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099364)",
+   "title": "Angelhütten"
+  },
+  "1091955": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090328)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090327)\n- [Vapid Smuggler Caracara (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091198)\n- [Sturmgewehr 556 „Abgenutzt“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099323)"
+  },
+  "1091956": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090323)\n- [Schrotflinte Moreland 850 „Gutterball“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099387)\n- [Crowex Octane „Orca“ (Uhr)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099416)"
+  },
+  "1091957": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Vapid Firebug Dominator (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091197)\n- [MP VF5C „Zerfall“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099389)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090326)"
+  },
+  "1091958": {
+   "desc": "**Alarmanlage:** Mittel\n**Wertvolle Gegenstände:**\n- [Sturmgewehr 556 „Kolt & Associates“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099390)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090329)",
+   "title": "Drogenversteck"
+  },
+  "1091959": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [MP Vatra „Kolt & Associates“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099388)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090325)\n- [Vapid Truth & Justice Caracara (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091196)",
+   "title": "June-Lagerhaus"
+  },
+  "1091960": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Sturmgewehr KZ-59 „Marabunta Grande“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099363)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090294)\n- [Albany Teniente Manana (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091175)",
+   "title": "Nova-Auto-Schrottplatz"
+  },
+  "1091961": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090332)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090331)\n- [MP Type 9 „Marabunta Grande“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099391)\n- [Albany Verdant Buccaneer (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091199)",
+   "title": "Grasplantage"
+  },
+  "1091962": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Sturmgewehr KZ-59 „La Polilla Negra“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099367)\n- [Crowex Octaine „Elite“ (Uhr)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099412)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090299)",
+   "title": "Palmer-Fishing-Lagerhaus"
+  },
+  "1091963": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Sturmgewehr VF-G1 „La Polilla Negra“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099366)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090297)\n- [B&G Ark Royal Quantum (Uhr)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099403)\n- [Canis Black Moth Kamacho (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091176)",
+   "title": "Watson-Bay-Safehouse"
+  },
+  "1091964": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Schrotflinte Shortstraw „Final Chapter“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099384)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090320)\n- [Bravado Devil's Rope (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091193)",
+   "title": "Hog-Stars-Garage"
+  },
+  "1091965": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090319)\n- [Schrotflinte KVGA-12 „Final Chapter“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099383)"
+  },
+  "1091966": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090322)\n- [Schrotflinte Vero „Throttler“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099386)\n- [Wesetern Searing Zombie Bobber (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091195)",
+   "title": "Farm-Fix-Meth-Labor"
+  },
+  "1091967": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [LCC Monarch Avarus (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091194)\n- [Revolver H&L .38 „Ride Free“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099385)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090321)",
+   "title": "Biker-Versteck"
+  },
+  "1091968": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Pegassi Verkohlter Toros (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091191)\n- [MP W-10 „Chrom“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099381)",
+   "title": "La-Perle-Drogenhaus"
+  },
+  "1091969": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Declasse Pink Gin Tulip (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091190)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090315)\n- [Sturmgewehr KZ-59 „San4San“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099380)"
+  },
+  "1091970": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090317)\n- [Pistole K17 „San4San“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099382)\n- [Buckingham Bourbon Windsor (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091192)",
+   "title": "Sound4Sound-Studio"
+  },
+  "1091971": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090308)\n- [Schrotflinte Gorse 425 „San4San“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099375)"
+  },
+  "1091972": {
+   "desc": "**Alarmanlage:** Niedrig\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090316)",
+   "title": "Illegaler Sneakerhandel"
+  },
+  "1091973": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Novak Laurent, „Argonaut“ – Bijoux Fantaisie](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099421)\n- [Pistole K17 „PTT Youngin$“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099369)",
+   "title": "Kamar-Devon-Community-Center"
+  },
+  "1091974": {
+   "desc": "**Alarmanlage:** Mittel\n**Wertvolle Gegenstände:**\n- [B&G Ark Royal Ashore (Uhr)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099401)",
+   "title": "Southside-Drogenhaus"
+  },
+  "1091975": {
+   "desc": "## Exklusiv in der Ultimate Edition\n**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Maibatsu Tropical Manchez (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091177)\n- [MP DSG9 „Eris Fresh“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099370)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090302)",
+   "title": "Lager für illegale Waren"
+  },
+  "1091976": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Dundreary Cherry Bomb Chino (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091180)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090305)\n- [Pistole ES9 „Hüter“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099372)",
+   "title": "Saber-Shipping-Frachtlager"
+  },
+  "1091977": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090307)\n- [B&G Ark Royal Ashore (Uhr)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099402)\n- [MP VF5 „Guardia Brothers“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099374)",
+   "title": "Saber-Shipping-Anlage"
+  },
+  "1091978": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Sturmgewehr FRA „Guardia Brothers“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099373)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090306)\n- [Crowex Ambassador (Uhr)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099408)\n- [Benefactor Nightlight Schafter](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091181)"
+  },
+  "1091979": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Imponte Blutbad-Phoenix, Fahrzeug](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091178)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090303)"
+  },
+  "1091980": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090312)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090311)\n- [Sturmgewehr Heathen „Boss“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099378)\n- [Royal Ruby Emerus (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091188)"
+  },
+  "1091981": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Vapid Cultivator Sandking (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091179)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090304)\n- [MP Vatra „Chronic“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099371)",
+   "title": "Industrielle Grasplantage"
+  },
+  "1091982": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Canis Gunrunner Kamacho (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091189)\n- [Crowex Octane „Midas“ (Uhr)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099414)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090313)\n- [Sturmgewehr 556 „GRX“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099379)",
+   "title": "Leonida-Carrier-Lagerhaus"
+  },
+  "1091983": {
+   "desc": "**Alarmanlage:** Niedrig\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090324)",
+   "title": "Fassade für Grashandel im Hinterzimmer"
+  },
+  "1091984": {
+   "desc": "**Alarmanlage:** Niedrig\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090318)",
+   "title": "Tankstelle (Fassade für Meth)"
+  },
+  "1091985": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Progen Purple Drank Emerus (Fahrzeug)](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091182)\n- [Pistole ES9 „Viertelmeile“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099376)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090309)"
+  },
+  "1091986": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090300)\n- [Schrotflinte Super400 „Feindselig“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099368)",
+   "title": "Mill-Station-Radarbasis"
+  },
+  "1091987": {
+   "desc": "**Alarmanlage:** Mittel\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090301)",
+   "title": "Fassade für Handel mit exotischen Tieren"
+  },
+  "1091988": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090333)",
+   "title": "Carter-Mining-Bootshaus"
+  },
+  "1091989": {
+   "desc": "**Alarmanlage:** Hoch\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090330)"
+  },
+  "1091990": {
+   "desc": "**Alarmanlage:** Niedrig\n**Wertvolle Gegenstände:**\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090314)",
+   "title": "Zigarrenimport (Fassade)"
+  },
+  "1091991": {
+   "desc": "**Alarmanlage:** Mittel\n**Wertvolle Gegenstände:**\n- [Pistole Nipper .38 „Zodiac“](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099377)\n- [Tresor](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1090310)",
+   "title": "Ocean-Beach-Labor"
   },
   "1096599": {
    "title": "Geldautomat (abschleppbar)"
