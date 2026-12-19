@@ -6,6 +6,7 @@
   "All-Terrain": "All-Terrain",
   "America's Next Top Hooker": "America's Next Top Hooker",
   "Ammu-Nation": "Ammu-Nation",
+  "Arcade Machine": "Arcade-Automat",
   "Armchair": "Sessel",
   "B.A.M. Backyard Wrestling": "B.A.M. Backyard Wrestling",
   "Bank": "Bank",
@@ -39,6 +40,7 @@
   "Fast Food": "Fastfood",
   "Ferry Terminal": "Fährterminal",
   "Fine Art": "Mobile Kunst",
+  "Fishing Hotspot": "Angelstelle",
   "Footwear": "Schuhe",
   "Formal": "Elegant",
   "Fridge": "Kühlschrank",
@@ -99,6 +101,7 @@
   "Safe": "Tresor",
   "Sculpture": "Skulptur",
   "Shipwreck": "Schiffswrack",
+  "Shooting Range": "Schießstand",
   "Souvenir & Swimwear": "Souvenirs & Badebekleidung",
   "Sportswear": "Sportkleidung",
   "Stock Car": "Stockcar",
@@ -128,6 +131,7 @@
  },
  "groups": {
   "AHOL Street Art - Geographies of Trash": "Streetart von Ahol",
+  "Activities": "Aktivitäten",
   "Collectible Cards": "Sammelkarten",
   "Exploration": "Erkundung",
   "Food & Drink": "Essen & Trinken",
@@ -627,6 +631,64 @@
    "desc": "**Ort:** In der Tiki Touchdown Bar am Ende des Vordachs",
    "title": "Poolbillard – Tiki Touchdown"
   },
+  "1089580": {
+   "desc": "**Gebühr:** $5\nStände:\n- Griffin-Stand – Freies Schießen\n- Griffin-Parcours – 3-Punkt\n- Griffin-Parcours – Haken\n- Griffin-Parcours – Ring\n- Griffin-Parcours – Labyrinth\n- Griffin-Stand – Häuserkampf\n- Griffin-Parcours – Villa"
+  },
+  "1089581": {
+   "desc": "_Ein offener Stand, an dem du so lange auf Ziele schießen kannst, wie du willst, mit der Waffe deiner Wahl._",
+   "title": "Griffin Schießstand: Freies Schießen"
+  },
+  "1089582": {
+   "desc": "**Waffen:** Pistole, Schrotflinte, Gewehr\n_Bewege dich in gerader Linie zwischen drei Stationen und schalte an jeder die Ziele aus. Schaffe es in möglichst kurzer Zeit._",
+   "title": "Griffin-Parcours – 3-Punkt"
+  },
+  "1089583": {
+   "desc": "**Waffen:** Pistole, Schrotflinte, Gewehr\n_Schalte die Ziele an vier Stationen aus und biege dabei im Verlauf nach rechts ab._",
+   "title": "Griffin-Parcours – Haken"
+  },
+  "1089584": {
+   "desc": "**Waffen:** Pistole, Schrotflinte, Gewehr\n_Lauf eine kurze Runde und schalte an sieben Schießständen die Ziele aus._",
+   "title": "Griffin-Parcours – Ring"
+  },
+  "1089585": {
+   "desc": "**Waffen:** Pistole, Schrotflinte, Gewehr\n_Lauf einen langen Rundkurs ab und schieß auf die Ziele an vier Schießständen._",
+   "title": "Griffin-Parcours – Labyrinth"
+  },
+  "1089586": {
+   "desc": "**Waffen:** Pistole, Schrotflinte, Gewehr\n_Kämpf dich durch ein befestigtes Gelände und erledige die Ziele darin._",
+   "title": "Griffin-Stand – Häuserkampf"
+  },
+  "1089587": {
+   "desc": "**Waffen:** Pistole, Schrotflinte, Gewehr\n_Zieh durch eine Reihe von Wohnvillen und schalte unterwegs die Ziele aus._",
+   "title": "Griffin-Parcours – Villa"
+  },
+  "1089588": {
+   "desc": "Stände:\n- Rodgers-Ranch-Stand – Saloon\n- Rodgers-Ranch-Stand – Jagd\n- Rodgers-Ranch-Stand – Zombie\n- Rodgers-Ranch-Stand – Cops & Robbers\n- Rodgers-Ranch-Stand – Markt\n- Rodgers-Ranch-Stand – Aliens"
+  },
+  "1089589": {
+   "desc": "**Waffen:**\n- Anfänger: Revolver\n- Fortgeschritten: Taktisches Gewehr\n- Profi: Revolver\n- Meister: Taktisches Gewehr\n_Ein Stand im Stil eines Wild-West-Saloons, voller futuristischer Banditen._",
+   "title": "Rodgers-Ranch-Stand – Saloon"
+  },
+  "1089590": {
+   "desc": "**Waffen:**\n- Anfänger: Pistole\n- Fortgeschritten: Schrotflinte\n- Profi: Taktisches Gewehr\n- Meister: Pistole\n_Ein Stand im Wald, auf dem du dich an der Jagd versuchen kannst._",
+   "title": "Rodgers-Ranch-Stand – Jagd"
+  },
+  "1089591": {
+   "desc": "**Waffen:**\n- Anfänger: Maschinenpistole\n- Fortgeschritten: Schrotflinte\n- Profi: Sturmgewehr\n- Meister: Schrotflinte\n_Ein Stand, der eine Zombie-Apokalypse darstellt._",
+   "title": "Rodgers-Ranch-Stand – Zombie"
+  },
+  "1089592": {
+   "desc": "**Waffen:** Scharfschützengewehr\n_Ein Stand, der an einer Tankstelle mit einem Raubüberfall in vollem Gang aufgebaut ist._",
+   "title": "Rodgers-Ranch-Stand – Raubüberfall"
+  },
+  "1089593": {
+   "desc": "**Waffen:**\n- Anfänger: Pistole, Revolver\n- Fortgeschritten: Pistole, Revolver\n- Profi: Maschinenpistole, Sturmgewehr\n- Meister: Pistole, Revolver\n_Ein Stand, der eine Begegnung mit Besuchern aus einer anderen Welt darstellt._",
+   "title": "Rodgers-Ranch-Stand – Aliens"
+  },
+  "1089594": {
+   "desc": "**Waffen:** Pistole\n_Ein Stand, der einem Bauernmarkt voller frischer Waren nachempfunden ist._",
+   "title": "Rodgers-Ranch-Stand – Markt"
+  },
   "1089595": {
    "desc": "**Mitgliedschaft:** $750\n**Ausstattung:**\n- Essen\n- Umkleide"
   },
@@ -667,6 +729,159 @@
   },
   "1089608": {
    "desc": "**Ausstattung:**\n- Bar\n- Billardtisch\n- Geldautomat"
+  },
+  "1089609": {
+   "title": "Angelstelle – Gelbschwanz-Schnapper"
+  },
+  "1089610": {
+   "title": "Angelstelle – Amerikanischer Aal"
+  },
+  "1089611": {
+   "title": "Angelstelle – Atlantischer Fadenhering"
+  },
+  "1089612": {
+   "title": "Angelstelle – Atlantischer Spatenfisch"
+  },
+  "1089613": {
+   "title": "Angelstelle – Atlantischer Tarpun"
+  },
+  "1089614": {
+   "title": "Angelstelle – Schwarzer Trommler"
+  },
+  "1089615": {
+   "title": "Angelstelle – Schwarzer Zackenbarsch"
+  },
+  "1089616": {
+   "title": "Angelstelle – Blaustreifen-Grunzer"
+  },
+  "1089617": {
+   "title": "Angelstelle – Blauer Sonnenbarsch"
+  },
+  "1089618": {
+   "title": "Angelstelle – Marzipangasius"
+  },
+  "1089619": {
+   "title": "Angelstelle – Getüpfelter Gabelwels"
+  },
+  "1089620": {
+   "title": "Angelstelle – Cobia"
+  },
+  "1089621": {
+   "title": "Angelstelle – Gewöhnlicher Snook"
+  },
+  "1089622": {
+   "title": "Angelstelle – Leonida-Knochenhecht"
+  },
+  "1089623": {
+   "title": "Angelstelle – Großer Barrakuda"
+  },
+  "1089624": {
+   "title": "Angelstelle – Gelbschwanzmakrele"
+  },
+  "1089625": {
+   "title": "Angelstelle – Grüne Muräne"
+  },
+  "1089626": {
+   "title": "Angelstelle – Eber-Lippfisch"
+  },
+  "1089627": {
+   "title": "Angelstelle – Saugkarpfen"
+  },
+  "1089628": {
+   "title": "Angelstelle – Forellenbarsch"
+  },
+  "1089629": {
+   "title": "Angelstelle – Meerbrasse"
+  },
+  "1089630": {
+   "title": "Angelstelle – Mahi Mahi"
+  },
+  "1089631": {
+   "title": "Angelstelle – Permit"
+  },
+  "1089632": {
+   "title": "Angelstelle – Rotfeuerfisch"
+  },
+  "1089633": {
+   "title": "Angelstelle – Nördlicher Schnapper"
+  },
+  "1089634": {
+   "title": "Angelstelle – Rotbrust-Sonnenbarsch"
+  },
+  "1089635": {
+   "title": "Angelstelle – Rotflossenhecht"
+  },
+  "1089636": {
+   "title": "Angelstelle – Salzfisch"
+  },
+  "1089637": {
+   "title": "Angelstelle – Sägebarsch"
+  },
+  "1089638": {
+   "title": "Angelstelle – Spanische Makrele"
+  },
+  "1089639": {
+   "title": "Angelstelle – Jaguarmuräne"
+  },
+  "1089640": {
+   "title": "Angelstelle – Grüner Papageifisch"
+  },
+  "1089641": {
+   "title": "Angelstelle – Felsenbarsch"
+  },
+  "1089642": {
+   "title": "Angelstelle – Tiger-Zackenbarsch"
+  },
+  "1089643": {
+   "title": "Angelstelle – Gelbflossen-Thun"
+  },
+  "1089659": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089660": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089661": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089662": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089663": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089664": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089665": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089666": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089667": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089668": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089669": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089670": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089671": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089672": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089673": {
+   "title": "Street Trash 3: DeZombifier"
+  },
+  "1089674": {
+   "title": "Street Trash 3: DeZombifier"
   },
   "1089807": {
    "title": "Geldautomat"
