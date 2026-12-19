@@ -33,11 +33,13 @@
   "Garage": "Garage",
   "Gas Station": "Tankstelle",
   "Girly Pop": "Girly Pop",
+  "Gold Doubloon": "Golddublone",
   "Gym": "Fitnessstudio",
   "Hair & Beauty": "Haar & Kosmetik",
   "High-End Jewelry Store": "Edeljuwelier",
   "Hot Rods": "Hot Rods",
   "Jason's Magazine Style": "Jasons Magazinstyles",
+  "Kenton's Treasure": "Kentons Schatz",
   "Kitty Litter Lab": "Katzenstreulabor",
   "Law & Order": "Recht & Ordnung",
   "Leonida Man": "Leonida Man",
@@ -64,6 +66,7 @@
   "Retro": "Retro",
   "Ripped & Shredded": "Ripped & Shredded",
   "Safe": "Tresor",
+  "Shipwreck": "Schiffswrack",
   "Souvenir & Swimwear": "Souvenirs & Badebekleidung",
   "Sportswear": "Sportkleidung",
   "Stock Car": "Stockcar",
@@ -87,6 +90,7 @@
  "groups": {
   "Exploration": "Erkundung",
   "Food & Drink": "Essen & Trinken",
+  "Kenton's Treasures": "Kentons Schätze",
   "Points of Interest": "Interessante Orte",
   "Robberies": "Überfälle",
   "Standout Vehicles": "Außergewöhnliche Fahrzeuge",
@@ -5474,6 +5478,186 @@
   "1097658": {
    "title": "Labor im Lager North Crosstown"
   },
+  "1098837": {
+   "desc": "**Ort:** Am Bug des gesunkenen Schiffs",
+   "title": "Antike Schnupftabakdose"
+  },
+  "1098838": {
+   "desc": "Im Rumpf des Wracks",
+   "title": "Goldener Anhänger"
+  },
+  "1098839": {
+   "desc": "In der Nähe einer Truhe auf dem Meeresboden.",
+   "title": "Goldkelch"
+  },
+  "1098840": {
+   "desc": "Im Sand außerhalb des Wracks.",
+   "title": "Zeremonieller Löffel"
+  },
+  "1098841": {
+   "desc": "In einer Schatztruhe unter der Koralle.",
+   "title": "Abgenutzte Dublone"
+  },
+  "1098842": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora de la Noche.\n**Ort:** Etwas abseits, südlich des Schiffs, wobei der gebrochene Mast fast darauf zeigt. In der Nähe liegt ein Totenschädel.",
+   "title": "Antiker Kerzenhalter"
+  },
+  "1098843": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora de la Noche.\n**Ort:** Direkt neben dem Schiff, nördlich davon.",
+   "title": "Heiligenfigur aus Elfenbein"
+  },
+  "1098844": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora de la Noche.\n**Ort:** Am Heck des Schiffs.",
+   "title": "Lila Edelstein"
+  },
+  "1098845": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora de la Noche.\n**Ort:** An der Südseite des Schiffs, nahe dem Hauptmast.",
+   "title": "Drachenpfeife"
+  },
+  "1098846": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora de la Noche.\n**Ort:** In einer Truhe westlich des Hecks.",
+   "title": "Fleckige Dublone"
+  },
+  "1098847": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora de la Noche.\n**Ort:** Am vorderen Ende des Schiffs auf der Nordseite.",
+   "title": "Panzerhandschuh aus Zinn"
+  },
+  "1098848": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora de la Noche.\n**Ort:** Am vorderen Ende des Wracks.",
+   "title": "Schlangenfigur"
+  },
+  "1098849": {
+   "desc": "Zu finden am Schiffswrack Urca de Cinco Torres.\n**Ort:** Auf dem Meeresboden zwischen etwas Seegras südlich des Wracks.",
+   "title": "Antike zeremonielle Maske"
+  },
+  "1098850": {
+   "desc": "Zu finden am Schiffswrack Urca de Cinco Torres.\n**Ort:** Südöstlich des Wracks im Sand und zwischen Tonscherben.",
+   "title": "Zeremonielle Halskette"
+  },
+  "1098851": {
+   "desc": "Zu finden am Schiffswrack Urca de Cinco Torres.\n**Ort:** Am Ostende des Wracks, bei etwas Koralle.",
+   "title": "Goldener Handschuh"
+  },
+  "1098852": {
+   "desc": "Zu finden am Schiffswrack Urca de Cinco Torres.\n**Ort:** Mittschiffs auf der Südseite im Sand.",
+   "title": "Rostige Dublone"
+  },
+  "1098853": {
+   "desc": "Zu finden am Schiffswrack Urca de Cinco Torres.\n**Ort:** Nördlich des Wracks an einem Korallenfelsen.",
+   "title": "Zeremonieller Teller"
+  },
+  "1098854": {
+   "desc": "Zu finden am Schiffswrack Urca de Cinco Torres.\n**Ort:** Am vorderen Ende des Wracks auf der Westseite.",
+   "title": "Becher mit Jadeaugen"
+  },
+  "1098855": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora Lujuriosa.\n**Ort:** Am südöstlichen Heck des Schiffs.",
+   "title": "Zeremonielle Schale"
+  },
+  "1098856": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora Lujuriosa.\n**Ort:** Nordöstliche Seite des Wracks auf den Steinen",
+   "title": "Goldenes Lama"
+  },
+  "1098857": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora Lujuriosa.\n**Ort:** An der Nordseite des Wracks, etwa mittschiffs nahe dem vorderen Mast.",
+   "title": "Goldene Statuette"
+  },
+  "1098858": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora Lujuriosa.\n**Ort:** Ungefähr am Bug des Schiffs zwischen den Felsen",
+   "title": "Zeremonielles Messer"
+  },
+  "1098859": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora Lujuriosa.\n**Ort:** Nordwestlich des Wracks bei einem Korallenfleck.",
+   "title": "Glänzende Dublone"
+  },
+  "1098860": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora Lujuriosa.\n**Ort:** In der Mitte der Rumpfvorderseite auf der Südseite zwischen den Felsen.",
+   "title": "Krug mit Jadeohrläppchen"
+  },
+  "1098861": {
+   "desc": "Zu finden am Schiffswrack Urca de Santa Sierra.\n**Ort:** Zwischen Schiffstrümmern und roten Segeln westlich des Rumpfs, auf halber Schiffslänge.",
+   "title": "Stechzirkel"
+  },
+  "1098862": {
+   "desc": "Zu finden am Schiffswrack Urca de Santa Sierra.\n**Ort:** An der nordwestlichen Vorderseite des Rumpfs, nördlich der roten Segel im Sand.",
+   "title": "Sierra Santa Klingel"
+  },
+  "1098863": {
+   "desc": "Zu finden am Schiffswrack Urca de Santa Sierra.\n**Ort:** Auf dem verbliebenen Heckteil im Norden.",
+   "title": "Verzierte Taschenuhr"
+  },
+  "1098864": {
+   "desc": "Zu finden am Schiffswrack Urca de Santa Sierra.\n**Ort:** Direkt am Bug des Schiffs am Südende, auf der Westseite des Bugs.",
+   "title": "Messingfernglas"
+  },
+  "1098865": {
+   "desc": "Zu finden am Schiffswrack Urca de Santa Sierra.\n**Ort:** Ein Stück östlich vom Rumpf, bei ein paar Felsen und Korallen und einem großen Schiffsteil.",
+   "title": "Silberner Flachmann"
+  },
+  "1098866": {
+   "desc": "Zu finden am Schiffswrack Urca de Santa Sierra.\n**Ort:** Nördlich des Wracks im Sand neben einem korallenbewachsenen Felsen.",
+   "title": "Abgegriffene Dublone"
+  },
+  "1098867": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora del Ocio.\n**Ort:** Nördlich des Schiffsbugs bei verstreuten Tonscherben in einer Truhe.",
+   "title": "Golddublonen"
+  },
+  "1098868": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora del Ocio.\n**Ort:** Im Sand in der Öffnung des Laderaums zum Rumpf.",
+   "title": "Golddublone"
+  },
+  "1098869": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora del Ocio.\n**Ort:** Nördlich des Wracks am Fuß der pilzartigen Koralle.",
+   "title": "Golddublone"
+  },
+  "1098870": {
+   "desc": "Zu finden am Schiffswrack Nuestra Señora del Ocio.\n**Ort:** Etwas nordöstlich des Wracks auf dem Meeresboden unter der Koralle. Eine weitere Dublone liegt in der Nähe ebenfalls am Korallenrand.",
+   "title": "Golddublone"
+  },
+  "1098871": {
+   "desc": "Zu finden an der Tauchstelle Bobcat Dive Site.\n**Ort:** Neben einer kleinen Kiste bei einem Wrack auf dem Meeresboden, nahe einem großen Felsen, der aus dem Sand ragt",
+   "title": "Kapitänspfeife"
+  },
+  "1098872": {
+   "desc": "Zu finden an der Tauchstelle Bobcat Dive Site.\n**Ort:** In einem Sandfleck neben dem gesunkenen Schiffsrumpf auf dem Meeresboden, nahe einer Felsformation",
+   "title": "Gürtelschnalle eines Piraten"
+  },
+  "1098873": {
+   "desc": "Zu finden an der Tauchstelle Bobcat Dive Site.\n**Ort:** Im Sand eingebettet neben einem Schiffswrack und einem Fass auf dem Meeresboden",
+   "title": "Sonnenuhr aus Elfenbein"
+  },
+  "1098874": {
+   "desc": "Zu finden an der Tauchstelle Bobcat Dive Site.\n**Ort:** In einem kleinen Tal zwischen zwei Felsen auf ein paar flachen Steinen auf dem Meeresboden",
+   "title": "Schiffssanduhr"
+  },
+  "1098875": {
+   "desc": "Zu finden an der Tauchstelle Bobcat Dive Site.\n**Ort:** Am Fuß einer Holzkonstruktion an der Seite eines Felsens neben einer Kiste",
+   "title": "Astrolabium"
+  },
+  "1098876": {
+   "desc": "Zu finden an der Tauchstelle Bobcat Dive Site.\n**Ort:** Auf dem Meeresboden an einer großen Felsformation neben einer Kiste",
+   "title": "Keramikpirat"
+  },
+  "1098877": {
+   "desc": "Zu finden an der Tauchstelle Belpoint Strait Dive Site.\n**Ort:** Auf einem Absatz, der am Meeresboden ansteigt, zwischen zwei Kisten unter einem Schiffswrack",
+   "title": "Gral der Liebenden"
+  },
+  "1098878": {
+   "desc": "Zu finden an der Tauchstelle Belpoint Strait Dive Site.\n**Ort:** In einer kleinen, sandigen Lichtung neben einer Gruppe von Kisten in einem Tal zwischen zwei Felswänden auf dem Meeresboden",
+   "title": "Antikes Armband"
+  },
+  "1098879": {
+   "desc": "Zu finden an der Tauchstelle Belpoint Strait Dive Site.\n**Ort:** Zwischen einem Schiffswrack und einer Kiste am Grund der Schlucht zwischen den Felswänden auf dem Meeresboden",
+   "title": "Anitker Barren"
+  },
+  "1098880": {
+   "desc": "Zu finden an der Tauchstelle Belpoint Strait Dive Site.\n**Ort:** Am Ende einer Schlucht durch die Felsklippen, neben einer Tauchmaske und einer kleinen Kiste",
+   "title": "Goldener Fisch"
+  },
+  "1098881": {
+   "desc": "Zu finden an der Tauchstelle Belpoint Strait Dive Site.\n**Ort:** Zwischen ein paar alten Holzbalken neben einer Kiste, die im Sand am Grund einer Schlucht zwischen zwei Felsklippen auf dem Meeresboden eingebettet ist",
+   "title": "Vogeltafel"
+  },
   "1098942": {
    "desc": "Eine gesunkene spanische Galeone vor den Leonida Keys."
   },
@@ -5557,6 +5741,24 @@
   },
   "1098974": {
    "title": "Galeonenwrack"
+  },
+  "1098975": {
+   "desc": "**Schatz:**\n- Antike Schnupftabakdose\n- Abgenutzte Dublone\n- Zeremonieller Löffel\n- Goldkelch\n- Goldener Anhänger"
+  },
+  "1098976": {
+   "desc": "**Schätze:**\n- Antiker Kerzenhalter\n- Drachenpfeife\n- Heiligenfigur aus Elfenbein\n- Panzerhandschuh aus Zinn\n- Lila Edelstein\n- Schlangenfigur\n- Fleckige Dublone"
+  },
+  "1098977": {
+   "desc": "**Schatz:**\n- Antike zeremonielle Maske\n- Zeremonieller Teller\n- Goldener Handschuh\n- Becher mit Jadeaugen\n- Rostige Dublone\n- Zeremonielle Halskette"
+  },
+  "1098978": {
+   "desc": "**Schatz:**\n- Zeremonielle Schale\n- Zeremonielles Messer\n- Goldenes Lama\n- Goldene Statuette\n- Krug mit Jadeohrläppchen\n- Glänzende Dublone"
+  },
+  "1098979": {
+   "desc": "**Schatz:**\n- Messingfernglas\n- Stechzirkel\n- Verzierte Taschenuhr\n- Glocke der Santa Eulalia\n- Silberner Flachmann\n- Abgegriffene Dublone"
+  },
+  "1098982": {
+   "title": "Bobcat-Tauchspot"
   },
   "1099294": {
    "desc": "**Ort:** Verkauft bei Phil's Ammunation.\n**Preis:** $3,050"
@@ -6713,6 +6915,402 @@
   "1099608": {
    "desc": "**Ort:** Steht oben auf der kleinen Gruppe von Wasserfällen.",
    "title": "Kokainflamingo 125"
+  },
+  "1099609": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 01-05, die alle nahe beieinander liegen. Direkt nordöstlich vor der Küste von Millport im Millport Basin, nordwestlich von Little Hardin Island: Tauche unter den südlichen Teil des Riffvorsprungs nahe der Abbruchkante, zwischen Felsen und Sand des Riffbetts. Schwimm entweder an der Kante des Riffvorsprungs vorbei nach unten oder durch eine Spalte im Vorsprung, die zur Kante des Riffbetts hinabführt.",
+   "title": "Golddublone 01"
+  },
+  "1099610": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 01-05, die alle nahe beieinander liegen. Weiter südlich von Golddublone 01 im Millport Basin, also weiter hinauf und unter die obere Schicht des Riffs, weg von der dreieckigen Spaltenöffnung.",
+   "title": "Golddublone 02"
+  },
+  "1099611": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 01-05, die alle nahe beieinander liegen. In einer Mulde bei mehreren Löchern und Spalten, die zum oberen Vorsprung des Riffs führen, aber noch unter dem Riffvorsprung des Millport Basin, südlich von und über Golddublone 01 und 02 auf den Terrassenstufen des Riffs. Von oben kommend liegt sie am unteren Ende eines kleinen Tunnels, in dem eine weitere Golddublone liegt, der zwischen Felsen und Sand nach unten führt.",
+   "title": "Golddublone 03"
+  },
+  "1099612": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 01-05, die alle nahe beieinander liegen. Zwischen der Abbruchkante und den Terrassenstufen des Beckenriffs in einem kleinen Höhlentunnel. Ganz in der Nähe von Golddublone 03, die etwas tiefer liegt. Westlich von dieser Dublone liegt die Dublone auf den Terrassenstufen des Riffs.",
+   "title": "Golddublone 04"
+  },
+  "1099613": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 01-05, die alle nahe beieinander liegen. Wenn du vom Riffvorsprung nach unten tauchst, siehst du eine Reihe terrassenartiger „Stufen“, die tiefer ins Becken führen. Sie liegt auf halber Höhe zwischen dem oberen Vorsprung auf einer absteigenden Stufe. Östlich von dieser Dublone führt ein kleiner Höhlentunnel zu mehreren weiteren Dublonen in dichter Folge.",
+   "title": "Golddublone 05"
+  },
+  "1099614": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 06-12, die alle an der Ostküste von Waning Sands liegen. Gleich vor der nordöstlichen Spitze der Küste von Waning Sands, zwischen Meeresleben.",
+   "title": "Golddublone 06"
+  },
+  "1099615": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 06-12, die alle an der Ostküste von Waning Sands liegen. Auf dem sanft gewellten Meeresboden, bewacht von einer Seeigelkolonie. Etwa 100 Meter nord-nordwestlich liegt eine grüne Boje und etwa 200 Meter süd-südöstlich eine weitere.",
+   "title": "Golddublone 07"
+  },
+  "1099616": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 06-12, die alle an der Ostküste von Waning Sands liegen. Östlich von Vinewood Beach und direkt östlich der nördlichen Villen von Vinewood Beach. Diese Dublone liegt am Rand einer felsigen Riffgruppe, deren Boden nach Nordosten und Osten stetig abfällt.",
+   "title": "Golddublone 08"
+  },
+  "1099617": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 06-12, die alle an der Ostküste von Waning Sands liegen. Genau östlich der südlichsten Villa am Vinewood Beach. Liegt unter einem überhängenden Felsen am Meeresboden.",
+   "title": "Golddublone 09"
+  },
+  "1099618": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 06-12, die alle an der Ostküste von Waning Sands liegen. Ungefähr östlich der letzten beiden südlichen Villen am Vinewood Beach. Am Ostrand der Riffelsen vor der Abbruchkante. Dieser Felsen ragt weit genug heraus, um eine verdeckte Mulde zu bilden.",
+   "title": "Golddublone 10"
+  },
+  "1099619": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 06-12, die alle an der Ostküste von Waning Sands liegen. Östlich von Dwindle Wood am Vinewood Beach. Zwischen den Riffsteinen eingeklemmt, am stetigen Gefälle vor der Abbruchkante ins Becken.",
+   "title": "Golddublone 11"
+  },
+  "1099620": {
+   "desc": "**Ort:** Eine Golddublone aus dem Set der Golddublonen 06-12, die alle an der Ostküste von Waning Sands liegen. Gleich östlich der Seniorensiedlung südlich von Dwindle Wood. Liegt auf einem recht kahlen Stück Meeresboden zwischen etwas Seegras und einem kantigen Felsen. Über Wasser findest du die Stelle, indem du die rote Boje östlich des Strandes suchst und direkt südwestlich davon tauchst.",
+   "title": "Golddublone 12"
+  },
+  "1099621": {
+   "desc": "**Ort:** Eine von 4 Golddublonen in einem flachen Riff östlich vor Washington Beach. Es könnte Haie geben, komm also vorbereitet. Such am Rand der Felsen. Diese Dublone liegt in einer versteckten Spalte.",
+   "title": "Golddublone 13"
+  },
+  "1099622": {
+   "desc": "**Ort:** Eine von 4 Golddublonen in einem flachen Riff östlich vor Washington Beach. Südlich von Dublone 13. Hier gibt es reichlich Haie, bleib also in Bewegung. Diese liegt oben auf den Felsen und im Sand.",
+   "title": "Golddublone 14"
+  },
+  "1099623": {
+   "desc": "**Ort:** Eine von 4 Golddublonen östlich von Washington Beach. Südlich von Dublone 14, in flacherem Wasser, in einem Seegrasfleck, umgeben von spielenden Delfinen und Jetskifahrern, die über Wasser herumfahren.",
+   "title": "Golddublone 15"
+  },
+  "1099624": {
+   "desc": "**Ort:** Eine von 4 Golddublonen östlich von Washington Beach. Direkt östlich des Resorts im Bau, kurz hinter den Pfosten der Badezone. Südlich von Dublone 15, in flacherem Wasser, in einem Seegrasfleck, umgeben von kreisenden Haien.",
+   "title": "Golddublone 16"
+  },
+  "1099625": {
+   "desc": "**Ort:** Nördlich des Capri Sound zwischen dem Strand von Gellhorn und der Sandbank von Belpoint. Die Dublone liegt unter einem kleinen überhängenden Vorsprung im Riffgestein.",
+   "title": "Golddublone 92"
+  },
+  "1099626": {
+   "desc": "**Ort:** Nördlich des Capri Sound zwischen dem Strand von Gellhorn und der Sandbank von Belpoint. Such nach einem kleinen Tunnel, der durch das Riffgestein nach unten führt, und finde die Dublone zwischen den Seeigeln im Tunnel.",
+   "title": "Golddublone 93"
+  },
+  "1099627": {
+   "desc": "**Ort:** Gleich innerhalb der nördlichen Regionsgrenze von Belpoint, dort, wo sie auf die südöstlichste Ecke der Region Sandbars trifft. Die Dublone liegt tief unten in einem dunklen Graben auf einem Felsvorsprung, kurz bevor der Graben den Meeresboden erreicht. Eine Seeanemone markiert die Stelle.",
+   "title": "Golddublone 94"
+  },
+  "1099628": {
+   "desc": "**Ort:** In den Crude Islands an der Seite eines Gebäudes an der Ostseite des Komplexes. Die Dublone liegt unter dem Gebäude auf dem Meeresboden, zwischen der hängenden Kette und der Leiter.",
+   "title": "Golddublone 95"
+  },
+  "1099629": {
+   "desc": "**Ort:** Im giftgrünen Wasser gleich nordöstlich der Crude Islands und nordöstlich einer roten Boje. Die Dublone liegt im Sand, umgeben von spärlichem Seegras und Felsen.",
+   "title": "Golddublone 96"
+  },
+  "1099630": {
+   "desc": "**Ort:** In der Region Sandbars, nordwestlich von Wild Hog Point. Die Dublone liegt tief in einem dunklen Graben auf einem felsigen Abhang, kurz bevor er zu einem Felsvorsprung hin abfällt.",
+   "title": "Golddublone 97"
+  },
+  "1099631": {
+   "desc": "**Ort:** Südlich der Mülldeponie, entlang der Gebietsgrenze von Draper Bay Island und nordwestlich von Wild Hog Point. Die Dublone liegt an der Seite einer großen Felsformation im giftgrünen Wasser. Ein großer grauer Felsbrocken und aus der Formation ragende Seepocken markieren die Stelle.",
+   "title": "Golddublone 98"
+  },
+  "1099632": {
+   "desc": "**Ort:** Direkt westlich von Wild Hog Point. Die Dublone liegt an der Felswand eines großen Vorsprungs am Meeresboden. Ein kleiner Überhang mit Seepocken rechts davon markiert die Stelle.",
+   "title": "Golddublone 99"
+  },
+  "1099633": {
+   "desc": "**Ort:** Eine von 2 Golddublonen östlich von Ocean Beach. Südlich von Dublone 16, zwischen Delfinen und zerklüfteten Felsen am Meeresboden. Die Dublone liegt bei einem überdurchschnittlich großen Felsen mit goldfarbener Seite und angeschlagenen Kanten.",
+   "title": "Golddublone 17"
+  },
+  "1099634": {
+   "desc": "**Ort:** Eine von 2 Golddublonen östlich von Ocean Beach. Nordöstlich von Dublone 17. Liegt im flachen Wasser in einem Seegrasfleck, in dem Delfine umherschwimmen. Östlich der Partyboote und Jetskifahrer.",
+   "title": "Golddublone 18"
+  },
+  "1099635": {
+   "desc": "**Ort:** Nahe der Grenze von Gloriana Key. Such eine grüne Boje südöstlich des zweiten Steinstegs, der diagonal am Strand von Gloria Key entlangläuft, und geh dann etwa 200 Meter nordöstlich der grünen Boje. Halte dabei Ausschau nach dem Südende eines lückenhaften Seegrasbüschels, das von Süd nach Nord zwischen verstreuten Steinen verläuft, und einem größeren marmorierten Stein in der Nähe.",
+   "title": "Golddublone 19"
+  },
+  "1099636": {
+   "desc": "**Ort:** Südöstlich der südlichsten Reihe von Bahnschwellen-Mauern. Du bist an der richtigen Stelle, wenn du nach Norden die künstlichen Buchten an der Nordspitze der Insel siehst und der Beginn des Strandes nach Osten mit dem hohen Wolkenkratzer links fluchtet. Der Meeresboden wirkt kahl, bis auf Felsen und einen Streifen Seegras, der von Ost nach West verläuft. Die Dublone liegt in der Mitte dieses Seegrasstreifens.",
+   "title": "Golddublone 20"
+  },
+  "1099637": {
+   "desc": "**Ort:** Südöstlich der südlichsten Reihe von Bahnschwellen-Mauern. Du bist an der richtigen Stelle, wenn du nach Norden die künstlichen Buchten an der Nordspitze der Insel siehst und der Strandeingang nach Osten mit der Gebäudegruppe der Skyline fluchtet. Der Meeresboden wirkt kahl, bis auf Felsen und ein Stück Seegras, das wie ein linker Fußabdruck aussieht. Die Dublone liegt oben rechts am Fußabdruck, dort, wo der große Zeh wäre, wenn er einen hätte. Das Wasser ist hier recht flach.",
+   "title": "Golddublone 21"
+  },
+  "1099638": {
+   "desc": "**Ort:** Östlich der südlichen Bahnschwellen und südlich der Inselspitze. Wenn du nach Norden schaust, fluchtet das mittlere Hochhaus mit der Inselspitze. Wenn du nach Osten schaust, fluchtet das Gebäude rechts vom linken der höchsten Gebäude mit der Straßeneinfahrt zum Strand. Die Dublone liegt in recht flachem Wasser frei auf dem Meeresboden, mit großen Seegrasflächen westlich ihres Fundorts.",
+   "title": "Golddublone 22"
+  },
+  "1099639": {
+   "desc": "**Ort:** Östlich der Südspitze der Küstenlinie, direkt am Rand der Seegrasfelder unter flachen Wellen. Der Blick direkt nach Norden zeigt den größten Teil des Strandes der Insel. Der Blick von dieser Position nach Osten zeigt den Großteil der weitläufigen Skyline der Stadt und den gesamten Strand.",
+   "title": "Golddublone 23"
+  },
+  "1099640": {
+   "desc": "**Ort:** Südöstlich des nächsten Strandes und am äußeren Rand der Flachwasserzone. Zwischen sanft gewellten Sandflächen, spärlichen Felsen und zahlreichen Fischschwärmen liegt die Dublone auf einer sandigen Felsfläche am äußeren Rand des Seegrases.",
+   "title": "Golddublone 24"
+  },
+  "1099641": {
+   "desc": "**Ort:** Gleich im Atlantik, außerhalb der Südgrenze der Region Gloriana Key. Südöstlich des Strandes, knapp innerhalb des äußeren Rands des Seegrases, zwischen den Gräsern versteckt.",
+   "title": "Golddublone 25"
+  },
+  "1099642": {
+   "desc": "**Ort:** Direkt südlich der Brücke, die Gloriana Key und Catalan Key verbindet. Gleich östlich der Nordspitze des Strandes von Catalan Key. Liegt im abfallenden Sand in einem Seegrasfleck zwischen mächtigen Riffsteinen. Am Strand von Catalan Key steht möglicherweise ein Kajak bereit, um die Stelle zu erreichen. Nimm dich vor kreisenden Haien in Acht.",
+   "title": "Golddublone 26"
+  },
+  "1099643": {
+   "desc": "**Ort:** Direkt südlich der Brücke, die Gloriana Key und Catalan Key verbindet. Gleich östlich der Nordspitze des Strandes von Catalan Key. Liegt zwischen einem riesigen Riffstein und dem Meeresboden, neben einer großen Muschel eingeklemmt. Am Strand von Catalan Key steht möglicherweise ein Kajak bereit, um die Stelle zu erreichen. Nimm dich vor kreisenden Haien in Acht.",
+   "title": "Golddublone 27"
+  },
+  "1099644": {
+   "desc": "**Ort:** Direkt südlich der Brücke, die Gloriana Key und Catalan Key verbindet. Gleich östlich der Nordspitze des Strandes von Catalan Key. Liegt zwischen den mächtigen Riffsteinen. Am Strand von Catalan Key steht möglicherweise ein Kajak bereit, um die Stelle zu erreichen. Nimm dich vor kreisenden Haien in Acht.",
+   "title": "Golddublone 28"
+  },
+  "1099645": {
+   "desc": "**Ort:** Direkt südlich der Brücke, die Gloriana Key und Catalan Key verbindet. Gleich östlich der Nordspitze des Strandes von Catalan Key. Liegt in einem Riffstein, der wie das Maul einer riesigen Muschel aussieht. Such dazwischen und an der Wand ganz unten. Am Strand von Catalan Key steht möglicherweise ein Kajak bereit, um die Stelle zu erreichen. Nimm dich vor kreisenden Haien in Acht.",
+   "title": "Golddublone 29"
+  },
+  "1099646": {
+   "desc": "**Ort:** Direkt südlich der Brücke, die Gloriana Key und Catalan Key verbindet. Gleich östlich der Nordspitze des Strandes von Catalan Key. Liegt im Sand ganz unten an der Wand, dort, wo der abfallende Sand auf den großen Riffstein trifft. Am Strand von Catalan Key steht möglicherweise ein Kajak bereit, um die Stelle zu erreichen. Nimm dich vor kreisenden Haien in Acht.",
+   "title": "Golddublone 30"
+  },
+  "1099647": {
+   "desc": "**Ort:** Falls nötig, steht östlich am Strand von Corsair Key ein Boot bereit. Östlich von Corsair Key am Riff, in einer Spalte unter einem überhängenden großen Riffstein. Der Metalldetektor ist hier ein Muss, denn die Nische, in der sie steckt, ist schwer zu finden.",
+   "title": "Golddublone 31"
+  },
+  "1099648": {
+   "desc": "**Ort:** Falls nötig, steht östlich am Strand von Corsair Key ein Boot bereit. Östlich von Corsair Key am Riff. Liegt im Sand zwischen Riffsteinen an einem Hang, der in den Graben hinabführt. Such zwischen den hügelartigen Formationen.",
+   "title": "Golddublone 32"
+  },
+  "1099649": {
+   "desc": "**Ort:** Falls nötig, steht östlich am Strand von Corsair Key ein Boot bereit. Eingeklemmt in einer Spalte an einer hohen Riffsteinwand. Die gesamte Formation fällt in einen Graben ab, und die Nische, in der die Dublone liegt, befindet sich genau an der Kante dieses Abgrunds.",
+   "title": "Golddublone 33"
+  },
+  "1099650": {
+   "desc": "**Ort:** Falls nötig, steht östlich am Strand von Corsair Key ein Boot bereit. Östlich von Corsair Key am Riff. Liegt in einer Gruppe aus 3 Riffsteinen, hinter einem langen sandigen Stück Meeresboden östlich der Dublone. Unter einem überhängenden Riffstein, der wie eine Muschel aussieht.",
+   "title": "Golddublone 34"
+  },
+  "1099651": {
+   "desc": "**Ort:** Falls nötig, steht östlich am Strand von Corsair Key ein Boot bereit. Östlich von Corsair Key am Riff. Oben auf einer fußförmigen Riffsteinformation am Riffrand, neben einer Abbruchkante, mit einer weiteren langen, vorspringenden Formation östlich davon.",
+   "title": "Golddublone 35"
+  },
+  "1099652": {
+   "desc": "**Ort:** Falls nötig, steht östlich am Strand von Corsair Key ein Boot bereit. Östlich von Corsair Key am Riff. Oben auf einer Art UFO-förmiger Riffsteinformation am Riffrand, neben einer Abbruchkante, mit einer weiteren langen fußförmigen Formation nordöstlich davon, wo Dublone 35 liegt.",
+   "title": "Golddublone 36"
+  },
+  "1099653": {
+   "desc": "**Ort:** Falls nötig, steht östlich am Strand von Corsair Key ein Boot bereit. Östlich von Corsair Key am Riff. Unten im Graben an der Grabenwand des Riffs.",
+   "title": "Golddublone 37"
+  },
+  "1099654": {
+   "desc": "**Ort:** Auf einem Hügel im sanft gewellten, flachen Meeresboden aus Sand und Fels östlich der Ocean Sound Rd am Südende von Corsair Key.",
+   "title": "Golddublone 38"
+  },
+  "1099655": {
+   "desc": "**Ort:** Zwischen verstreuten Felsen am Meeresboden im sanft gewellten, flachen Meeresgrund aus Sand östlich der Ocean Sound Rd am Südende von Corsair Key.",
+   "title": "Golddublone 39"
+  },
+  "1099656": {
+   "desc": "**Ort:** Auf einer spärlich mit Felsen bedeckten, recht flachen Stelle des Meeresbodens im sanft gewellten Meeresgrund östlich der Ocean Sound Rd am Südende von Corsair Key.",
+   "title": "Golddublone 40"
+  },
+  "1099657": {
+   "desc": "**Ort:** In der Leonida Bay, nördlich der Riquezas Keys und der Mile Zero Air Station. Eine große, abfallende Riffsteinformation, bewachsen mit spärlichem Seegras, Seeanemonen und Seesternen. An ihrem Fuß befindet sich ein kleiner Überhang, der wie ein Fischmaul aussieht, und darin liegt die Dublone.",
+   "title": "Golddublone 76"
+  },
+  "1099658": {
+   "desc": "**Ort:** Liegt im hohen Gras und im trüben Flachwasser der Leonida Bay, nördlich der Mile Zero Air Station.",
+   "title": "Golddublone 77"
+  },
+  "1099659": {
+   "desc": "**Ort:** Nördlich der Nordspitze der Mile Zero Air Station, am Grund des sanft gewellten, sandigen Felsmeeresbodens.",
+   "title": "Golddublone 78"
+  },
+  "1099660": {
+   "desc": "**Ort:** Nordwestlich des Leuchtturms der Leonida Bay auf der walschwanzförmigen Insel, nördlich der Mile Zero Air Station. Die Dublone liegt zwischen dem Rand eines üppig wuchernden Korallenriffs und einem aufstrebenden Kelpwald auf einem Fleck aus felsigem Sand. Nach Norden setzt sich das Korallenriff mit ähnlichen Korallen und Lebewesen fort. Südlich der Dublone öffnet sich ein weites sandiges Gebiet, in dem bescheidene Riesenmuscheln leben.",
+   "title": "Golddublone 79"
+  },
+  "1099661": {
+   "desc": "**Ort:** Nordwestlich des Leuchtturms der Leonida Bay auf der walschwanzförmigen Insel, nördlich der Mile Zero Air Station. Die Dublone liegt umgeben von großen scheibenförmigen Korallen und üppigem Korallenriff, nahe einem aufstrebenden Kelpwald, auf einem Fleck aus felsigem Sand. Nach Norden setzt sich das Korallenriff mit ähnlichen Korallen und Lebewesen fort. Südlich der Dublone öffnet sich ein weites sandiges Gebiet, in dem bescheidene Riesenmuscheln leben.",
+   "title": "Golddublone 80"
+  },
+  "1099662": {
+   "desc": "**Ort:** Im Norden der Leonida Bay, westlich der Stege im Gebiet Watson Bay. Ziemlich in der Mitte mehrerer Korallenkolonien, die auf großen Felsbrocken wachsen und überwiegend aus pilzartigen Korallen bestehen. Diese liegt am Fuß einer Korallenkolonie am unteren Ende eines ansteigenden Hangs im Osten.",
+   "title": "Golddublone 81"
+  },
+  "1099663": {
+   "desc": "**Ort:** Im Norden der Leonida Bay, westlich von Bobcat Key. Die Dublone liegt geschützt in einem Hain aus niedrigen Riffsteinen im Flachwasser.",
+   "title": "Golddublone 82"
+  },
+  "1099664": {
+   "desc": "**Ort:** Im Gulf of Leonida bei den Quallenkuppeln an Bobcat Key. Die Dublone liegt am Fuß eines Pfeilers an der südlichsten Kuppel.",
+   "title": "Golddublone 83"
+  },
+  "1099665": {
+   "desc": "**Ort:** Im Gulf of Leonida bei den Quallenkuppeln an Bobcat Key. In der Mitte der drittsüdlichsten Quallenkuppel, nahe einem korallenbewachsenen Felsen.",
+   "title": "Golddublone 84"
+  },
+  "1099666": {
+   "desc": "**Ort:** Im Gulf of Leonida bei den Quallenkuppeln an Bobcat Key. Die Dublone liegt an der Westseite der nördlichsten Quallenkuppel.",
+   "title": "Golddublone 85"
+  },
+  "1099667": {
+   "desc": "**Ort:** Im Gulf of Leonida, westlich der Mitte von Bobcat Key. Die Dublone liegt im trüben Flachwasser und hohem Seegras. Hier könnte es Haie geben, sei also aufmerksam.",
+   "title": "Golddublone 86"
+  },
+  "1099668": {
+   "desc": "**Ort:** Im Gulf of Leonida, westlich des Nordteils von Bobcat Key, südwestlich von Bobcat Bight. Die Dublone liegt im trüben Flachwasser am Ostrand eines niedrigen Seegrasflecks.",
+   "title": "Golddublone 87"
+  },
+  "1099669": {
+   "desc": "**Ort:** Im Capri Sound westlich von Capri, zwischen dem Strand von Capri und dem Strand von Belpoint. Die Dublone liegt am Südende eines kleinen Grabens an einer kleinen Felswand.",
+   "title": "Golddublone 88"
+  },
+  "1099670": {
+   "desc": "**Ort:** Im Capri Sound westlich von Capri, zwischen dem Strand von Capri und dem Strand von Belpoint. Die Dublone liegt auf einem kleinen Seegrasfleck im ruhigen Sand.",
+   "title": "Golddublone 89"
+  },
+  "1099671": {
+   "desc": "**Ort:** Im Capri Sound westlich von Capri, zwischen der Nordspitze des Strandes von Capri und Belpoint. Die Dublone liegt in der Mitte eines felsigen Grabens. Eine von zwei im selben Gebiet, ganz nah beieinander.",
+   "title": "Golddublone 90"
+  },
+  "1099672": {
+   "desc": "**Ort:** Im Capri Sound westlich von Capri, zwischen der Nordspitze des Strandes von Capri und Belpoint. Die Dublone liegt in der Mitte eines felsigen Grabens. Eine von zwei im selben Gebiet, ganz nah beieinander.",
+   "title": "Golddublone 91"
+  },
+  "1099673": {
+   "desc": "**Ort:** Östlich des Nordens von Key Lento, in einem kleinen Tal im Riff eingebettet. Liegt am Meeresboden zwischen etwas Seegras am Fuß eines Riffsteins.",
+   "title": "Golddublone 41"
+  },
+  "1099674": {
+   "desc": "**Ort:** Östlich des Nordens von Key Lento, in einem tieferen Tal im Riff eingebettet, unter einer Ansammlung flacher, scheibenartiger Korallen an der Seite des Riffsteins.",
+   "title": "Golddublone 42"
+  },
+  "1099675": {
+   "desc": "**Ort:** Östlich der Nordspitze der Insel östlich von Key Lento. Liegt im Riff vor der Ostküste des nordöstlichen Key Lento. In einer tieferen Nische am Riffgrund, mit einer weiteren, tieferen Nische hinter der Fundstelle der Dublone.",
+   "title": "Golddublone 43"
+  },
+  "1099676": {
+   "desc": "**Ort:** Tiefer im Riffbecken und weiter östlich vor der Küste. Liegt in einem tiefen Einschnitt zwischen zwei großen Riffformationen am Grund. An der Ostküste kann man mehrere Boote oder Jetskis beschaffen, um dorthin zu gelangen.",
+   "title": "Golddublone 44"
+  },
+  "1099677": {
+   "desc": "**Ort:** Direkt östlich der Nordspitze der nördlichen Sandbank vor Key Lento. Weiter draußen vor der Küste, aber immer noch sehr flache Riffe, nimm dich also vor Haien in Acht. Dieses Riffgebiet ist verzweigt, mit vielen Tälern und Spalten, in denen Dublonen verloren gehen können.",
+   "title": "Golddublone 45"
+  },
+  "1099678": {
+   "desc": "**Ort:** Genau östlich der Doppelsandbank vor Key Lento. Die Dublone liegt in der Mitte des nordwestlichen Teils dieser kleinen Riffgruppe, die von sandigem Meeresboden umgeben ist.",
+   "title": "Golddublone 46"
+  },
+  "1099679": {
+   "desc": "**Ort:** Genau östlich der Doppelsandbank vor Key Lento. Die Dublone liegt am Nordrand des nordwestlichen Teils dieser kleinen Riffgruppe, die von sandigem Meeresboden umgeben ist.",
+   "title": "Golddublone 47"
+  },
+  "1099680": {
+   "desc": "**Ort:** Genau östlich der Doppelsandbank vor Key Lento. Die Dublone liegt am östlichen Ausläufer des nordwestlichen Teils dieser kleinen Riffgruppe, die von sandigem Meeresboden umgeben ist.",
+   "title": "Golddublone 48"
+  },
+  "1099681": {
+   "desc": "**Ort:** Genau östlich der Doppelsandbank vor Key Lento. Die Dublone liegt im östlichsten nördlichen Teil dieser kleinen Riffgruppe, die von sandigem Meeresboden umgeben ist.",
+   "title": "Golddublone 49"
+  },
+  "1099682": {
+   "desc": "**Ort:** Genau östlich der Doppelsandbank vor Key Lento. Die Dublone liegt am Ostende des nordwestlichsten Teils dieser kleinen Riffgruppe, die von sandigem Meeresboden umgeben ist.",
+   "title": "Golddublone 50"
+  },
+  "1099683": {
+   "desc": "**Ort:** Ein Stück östlich, zwischen den 2 südlichen Sandbänken von Key Lento. Diese Dublone liegt direkt am Rand der flachen, sandigen Felsen, kurz bevor der Hang in den Graben abfällt.",
+   "title": "Golddublone 51"
+  },
+  "1099684": {
+   "desc": "**Ort:** Ein Stück östlich des Nordpunkts der südlichen Sandbank und östlich von Key Lento. Diese Dublone liegt bei einer Seeanemone, am Anfang des Hangs, der in den Riffgraben hinabführt.",
+   "title": "Golddublone 52"
+  },
+  "1099685": {
+   "desc": "**Ort:** Ein Stück östlich des Nordendes der südlichen Sandbank von Key Lento. Diese Dublone liegt am südöstlichen Ende eines langen Korallenriff-Streifens, der sich von Südosten nach Nordwesten erstreckt.",
+   "title": "Golddublone 53"
+  },
+  "1099686": {
+   "desc": "**Ort:**\nEin Stück östlich des Nordpunkts der südlichen Sandbank und östlich von Key Lento. Diese Dublone liegt bei einer gelben Seeanemone, an der Klippenkante, die in den Riffgraben abfällt.",
+   "title": "Golddublone 54"
+  },
+  "1099687": {
+   "desc": "**Ort:** Ein Stück östlich des Nordendes der südlichen Sandbank von Key Lento. Diese Dublone liegt direkt am Rand der flachen, sandigen Felsen, kurz bevor der Hang in den Graben abfällt. Genauer: an einem großen Felsen auf dem Meeresboden, wo der Sand in Stein übergeht.",
+   "title": "Golddublone 55"
+  },
+  "1099688": {
+   "desc": "**Ort:** Tief, ganz tief in den Graben hinein, bis du in einer engen Spalte mit Anemonen und anderen Filtrierern bist.",
+   "title": "Golddublone 57"
+  },
+  "1099689": {
+   "desc": "**Ort:** Ein Stück südlich der Sandbank im Gebiet Abismo Key. Liegt an der Westseite eines Korallenriffsteins am Meeresboden.",
+   "title": "Golddublone 58"
+  },
+  "1099690": {
+   "desc": "**Ort:** Südlich der Mitte der Sandbank im Gebiet Abismo Key. Umgeben von Korallen auf einer kleinen freien Fläche am Meeresboden.",
+   "title": "Golddublone 59"
+  },
+  "1099691": {
+   "desc": "**Ort:** Südlich der Sandbank im Gebiet Abismo Key. Unter scheibenförmigen Korallen auf dem Riffstein.",
+   "title": "Golddublone 60"
+  },
+  "1099692": {
+   "desc": "**Ort:** Direkt südlich des südlichen Teils der Sandbank im Gebiet Abismo Key, an einer Bahn des Meeresbodens entlang. Die Dublone liegt direkt neben einem Stück scheibenförmigem Korallenriff, bevor das Riff endet. Gleich südlich davon liegt ein Felsen ohne Korallen.",
+   "title": "Golddublone 61"
+  },
+  "1099693": {
+   "desc": "**Ort:** Auf einem von zwei kleinen Flecken aus Korallenriffsteinen nördlich der Sandbank im Gebiet Abismo Key. Das Wasser ist hier noch sehr flach, daher ist sie am Meeresboden leicht zu finden.",
+   "title": "Golddublone 62"
+  },
+  "1099694": {
+   "desc": "**Ort:** Südöstlich der Brücke des Sunbelt Highway, entlang des Meeresbodenpfads, den die Strömungen in die Leonida Straits geschnitten haben. Die Dublone liegt in einem Fleck aus Korallen und Seegras.",
+   "title": "Golddublone 63"
+  },
+  "1099695": {
+   "desc": "**Ort:** Südöstlich der Brücke des Sunbelt Highway, entlang des Meeresbodenpfads, den die Strömungen in die Leonida Straits geschnitten haben. Die Dublone liegt in einem sehr kleinen Seegrasfleck mit ein paar verstreuten Steinen am südöstlichen Strömungspfad.",
+   "title": "Golddublone 64"
+  },
+  "1099696": {
+   "desc": "**Ort:** Südöstlich der Brücke des Sunbelt Highway, an der alten, zerbrochenen Versorgungsbrücke, an einem Brückenpfeiler im Sand. Der überhängende Fußgängerbalkon liegt nordöstlich der Dublone.",
+   "title": "Golddublone 65"
+  },
+  "1099697": {
+   "desc": "**Ort:** Im Flachwasser westlich des Sunbelt Hwy am Südende von Key Lento. Die Dublone liegt in einem kleinen, aber gewundenen Seegrasfleck.",
+   "title": "Golddublone 66"
+  },
+  "1099698": {
+   "desc": "**Ort:** Nordöstlich vom Steg in der Region Maroon Key, der dich praktisch direkt zu dieser Dublone führt. Sie liegt im trüben Flachwasser zwischen hohen Seegräsern.",
+   "title": "Golddublone 67"
+  },
+  "1099699": {
+   "desc": "**Ort:** Diese Dublone liegt in der Gegend von Maroon Key, direkt hinter dem Ende des Stegs im Wasser.",
+   "title": "Golddublone 68"
+  },
+  "1099700": {
+   "desc": "**Ort:** Liegt im tiefblauen, trüben Wasser nördlich von Maroon Key in einem hohen Seegrasfeld. Möglicherweise gibt es Haie.",
+   "title": "Golddublone 69"
+  },
+  "1099701": {
+   "desc": "**Ort:** Zwischen Marron Key und Gambit Bay, in tiefblauen, trüben Seegrasbetten am Grund. Nimm ein Boot in diese Gegend; am Steg von Maroon Key liegt eines.",
+   "title": "Golddublone 70"
+  },
+  "1099702": {
+   "desc": "**Ort:** Zwischen Marron Key und Gambit Bay, in violettblauem, trübem Wasser in Seegrasbetten am Grund. Nimm ein Boot in diese Gegend; am Steg von Maroon Key liegt eines. Halte nach Haien Ausschau.",
+   "title": "Golddublone 71"
+  },
+  "1099703": {
+   "desc": "**Ort:** In der Leonida Bay, nördlich von Maroon Key, liegt ein Korallenriff, auf dessen Felsformation alte, von Korallen überwucherte Busgerippe liegen. Unter dem Riff befindet sich eine Nische, in der diese Dublone versteckt liegt.",
+   "title": "Golddublone 72"
+  },
+  "1099704": {
+   "desc": "**Ort:** In der Leonida Bay, nördlich von Maroon Key, unter einer Korallenriff-Formation, die wie ein Schildkrötenkopf aussieht und auf der alte Busgerippe liegen, die das Korallenriff wieder aufbauen. Unter dem Riff befindet sich eine Nische, in der diese Dublone versteckt liegt.",
+   "title": "Golddublone 73"
+  },
+  "1099705": {
+   "desc": "**Ort:** Unter einer großen Riffsteinformation mit einem vorspringenden Sims findest du die Dublone nahe der Riffsteinwand, unter einem Stück überhängender Riffwand.",
+   "title": "Golddublone 74"
+  },
+  "1099706": {
+   "desc": "**Ort:** In der Leonida Bay, nördlich von Maroon Key, unter einer großen Korallenriffschicht in einer Nische nahe etwas Koralle. Unterhalb der Nische führt abfallender Sand zu einem großen Meeresboden.",
+   "title": "Golddublone 75"
+  },
+  "1099707": {
+   "desc": "**Ort:** Südlich der Sandbank im Gebiet Abismo Key. Ein paar Meter von einer weiteren Golddublone entfernt, unter der Koralle auf einem vorspringenden Felsen.",
+   "title": "Golddublone 56"
   },
   "1099708": {
    "desc": "**Ort:** In der Mitte des gespaltenen Wracks des Segelschiffs („Wrecked Sailing Ship“)",
