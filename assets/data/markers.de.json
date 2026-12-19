@@ -1,5 +1,6 @@
 {
  "categories": {
+  "1010 Mural": "1010s Streetart",
   "ATM": "Geldautomat",
   "ATM (Towable)": "Geldautomat (abschleppbar)",
   "All-Terrain": "All-Terrain",
@@ -8,6 +9,7 @@
   "Bar": "Bar",
   "Big Bank": "Große Bank",
   "Blinged Up": "Aufgebrezelt",
+  "Book Swap": "Buchtausch",
   "Bus Stop": "Bushaltestelle",
   "Cafes & Takeout": "Cafés & Take-away",
   "Car Wash": "Autowaschanlage",
@@ -15,6 +17,7 @@
   "Chopper": "Chopper",
   "Clout Chaser": "Clout Chaser",
   "Club": "Club",
+  "Cocaine Flamingo": "Kokainflamingo",
   "Contact": "Kontakt",
   "Convenience Store": "Minimarkt",
   "Demolition Derby": "Demolition-Derby",
@@ -43,6 +46,8 @@
   "Lowriders": "Lowrider",
   "Lucia's Magazine Style": "Lucias Magazinstyles",
   "Magazine Tattoo": "Tattoos aus Magazinen",
+  "Magazine, Book, or Comic": "Magazin, Buch oder Comic",
+  "Meteorite": "Meteorit",
   "Mod Shop": "Tuningwerkstatt",
   "Moses Vehicle": "Fahrzeug für Moses",
   "Mudder": "Dreckschleuder",
@@ -71,11 +76,16 @@
   "Topper": "Topper",
   "Train Station": "Bahnhof",
   "Ultra-Luxe": "Ultra-Luxe",
+  "Underwater Discoveries": "Unterwasserentdeckungen",
   "Unique Clothing": "Einzigartige Kleidung",
+  "Unique Playlist": "Einzigartige Playlist",
+  "Unique Weapon Variant": "Einzigartige Waffenvariante",
   "Watch": "Uhr",
-  "Wyman's Untowables": "Wymans Autoteile"
+  "Wyman's Untowables": "Wymans Autoteile",
+  "Yellow Box": "Gelbe Kiste"
  },
  "groups": {
+  "Exploration": "Erkundung",
   "Food & Drink": "Essen & Trinken",
   "Points of Interest": "Interessante Orte",
   "Robberies": "Überfälle",
@@ -4819,6 +4829,162 @@
   "1091627": {
    "title": "Chihuahua Hotdogs, Key Lento"
   },
+  "1091814": {
+   "desc": "**Ort:** Vor einem weißen Haus mit Flagge und einem Schild an der Vorderseite, an der Ecke von Beaumont Ave und Longship Dr in Watson Bay.\n**Buch:** The Wizard's Ruin: Loud Clap of the Night",
+   "title": "Buchtausch 1"
+  },
+  "1091815": {
+   "desc": "**Ort:** Vor einem blauen Haus an der Dolphin Dr, in einem schildkrötenförmigen Bücherregal neben der Straße im Nordosten von Key Lento.\n**Buch:** Mordsmäßiger Ball",
+   "title": "Buchtausch 2"
+  },
+  "1091816": {
+   "desc": "**Ort:** Vor einem roten Haus an der Ecke von SW 3rd Ave und SW 12th Ave in Southside.\n**Buch:** Thighlander: A Tale of True Scotsman",
+   "title": "Buchtausch 3"
+  },
+  "1091817": {
+   "desc": "**Ort:** Vor einem cremefarbenen Haus, in einem pilzförmigen Bücherregal an der Ecke der Mamey Cir in einem südlichen Vorort von Waning Sands.\n**Buch:** Outback-Benzinjunkie",
+   "title": "Buchtausch 4"
+  },
+  "1091818": {
+   "desc": "**Ort:** An der Ecke der Reservoir St im Freien neben zwei Bäumen, in einem bootsförmigen Bücherregal an der Südwestküste von Lake Leonida in Ambrosia.\n**Buch:** Mensch vs. All",
+   "title": "Buchtausch 5"
+  },
+  "1091819": {
+   "desc": "**Ort:** An der Ecke von Neptune Cir und Rialto Cswy vor einer Villa, in einem leuchtturmförmigen Bücherregal im Zentrum von Vespucci Island.\n**Buch:** Gute Nacht, Püppchen, Gute Nacht",
+   "title": "Buchtausch 6"
+  },
+  "1091820": {
+   "desc": "**Ort:** Vor dem Halloween-Haus, in einem sargförmigen Bücherregal an der Ecke von Fortuna St und Viola St im Zentrum von Capri.\n**Buch:** Badlands Revenge",
+   "title": "Buchtausch 7"
+  },
+  "1091821": {
+   "desc": "**Ort:** Auf der Werkbank im kleinen Schuppen unterhalb von Jasons Haus am Wasser im Norden von Key Lento"
+  },
+  "1091822": {
+   "desc": "**Ort:** Auf dem Esstisch im Wohnzimmer des cremefarbenen Hauses am Wasser an der Surfside Dr im Osten von Key Lento"
+  },
+  "1091823": {
+   "desc": "**Ort:** Auf einer Kommode im Wohnzimmer eines blau-weißen Mobilheims an der Washburn Ave im Norden von Port Gellhorn"
+  },
+  "1091824": {
+   "desc": "**Ort:** Auf dem Schrank an der Wand des einzelnen Modulhauses im Holzfällerlager südöstlich des Lake Tallaloko in Millport"
+  },
+  "1091825": {
+   "desc": "**Ort:** Auf der Ecke des Esstischs im weißen Haus am Wasser an der Sunset Dr im Südwesten von Key Lento"
+  },
+  "1091826": {
+   "desc": "**Ort:** Auf dem Sofa im Wohnzimmer des rot-weißen Mobilheims bei der Gellhorn Ave im Westen von Port Gellhorn"
+  },
+  "1091827": {
+   "desc": "**Ort:** Auf einem Jagdhochsitz an der Seite eines Baums mitten im Wald bei Dawson Dam im Mount Kalaga National Park"
+  },
+  "1091828": {
+   "desc": "**Ort:** Auf einer großen Werkbank an der Rückwand der Garage des großen Anwesens an der Nordseite der südlichen Insel von Peacock Estates"
+  },
+  "1091829": {
+   "desc": "**Ort:** Auf dem Tisch auf der oberen Terrasse hinter Jasons Haus am Wasser im Westen von Key Lento"
+  },
+  "1091830": {
+   "desc": "**Ort:** Auf einem Polsterblock in der Ecke des Zenith-Fitnessstudios im Moon Tower an der SW 2nd St im Süden von Downtown"
+  },
+  "1091831": {
+   "desc": "**Ort:** Auf einem Sims vor dem Fuel-Stop-Kiosk im Ajax Gym an der Vineyard Dr an der Westseite von Oldby Island"
+  },
+  "1091832": {
+   "desc": "**Ort:** Auf der Theke in der Garage einer großen Villa an der Neptune Cir im unteren Teil von Vespucci Island"
+  },
+  "1091833": {
+   "desc": "**Ort:** Auf einer Bierpalette im hinteren Teil eines verschlossenen, gelben Frachtcontainers, der auf einem Stapel Frachtcontainer neben den Bahngleisen in der Mitte von Draper Island steht"
+  },
+  "1091834": {
+   "desc": "**Ort:** Auf einem Tisch in der Mitte des Hauptbüros hinten im Gebäude von Dolos Exotic Car Rental an der North Vice Ave in der Mitte von Crosstown"
+  },
+  "1091835": {
+   "desc": "**Ort:** Auf einer Kiste mitten in einer freistehenden Garage voller Schaufensterpuppen bei einem Anwesen an der Palladia Ln im Süden von Peacock Estates"
+  },
+  "1091836": {
+   "desc": "**Ort:** Auf dem Bett im Schlafzimmer des Partyhauses an der Dolphin Dr im Norden von Key Lento"
+  },
+  "1091837": {
+   "desc": "**Ort:** Auf einem Zeitschriftenständer im hinteren Teil des geschlossenen Erotikladens Cougar's Cave an der Cargo Rd im Südosten von Buckskin Swamp"
+  },
+  "1091838": {
+   "desc": "**Ort:** Auf einem Fass im kleinen Raum hinten in Farmer Scrumpy's Red Apple Orchard bei der SR-73 im Westen von Manifest Canyon"
+  },
+  "1091839": {
+   "desc": "**Ort:** Auf dem Steg vor einem Klappstuhl an einem Schuppen in einer kleinen Fischersiedlung mitten im Wasser im Westen von Gullet Marsh"
+  },
+  "1091840": {
+   "desc": "**Ort:** Auf der Bettecke in der Garage eines großen gelben Hauses an der Grace Ave in Belville"
+  },
+  "1091841": {
+   "desc": "**Ort:** Auf einem Schrank in der Ecke des Raums im obersten Stockwerk des großen, modernen Anwesens im Nordwesten von Vespucci Island"
+  },
+  "1091842": {
+   "desc": "**Ort:** Im zweitniedrigsten Fach auf der linken Seite eines Bücherregals im Wohnzimmer einer weißen Villa am See im Süden von Waning Sands"
+  },
+  "1091843": {
+   "desc": "**Ort:** Auf der Sofaecke neben dem Pool hinten im großen Anwesen am Nordrand der Leaf Links"
+  },
+  "1091844": {
+   "desc": "**Ort:** Auf einem Bett im Schlafzimmer einer Wohnung im 1. Stock, der zweiten von links, im orangefarbenen Apartmentkomplex an der NW 4th Ave im Süden von Little Cuba"
+  },
+  "1091845": {
+   "desc": "**Ort:** Auf einer Toilette in einer Wohnung im Erdgeschoss, der zweiten von rechts, eines roten Apartmentkomplexes an der Formosa Ave in der Mitte von Hamlet"
+  },
+  "1091846": {
+   "desc": "**Ort:** Auf dem Sofa im Wohnzimmer eines weiß-gelben Mobilheims an der Caledonia Blvd im Osten von La Perle"
+  },
+  "1091847": {
+   "desc": "**Ort:** Auf dem Tresen des Rettungsschwimmers auf dem Pooldeck des Kreuzfahrtschiffs, das an der Nordseite von Port Vice City liegt"
+  },
+  "1091848": {
+   "desc": "**Ort:** Auf einem Gartentisch unter einem Pavillon auf der Terrasse eines Raums neben dem Kreisverkehr zum Gebäude Lotus Two an der Bayside Dr in der Nordecke von Tequesta Retreat"
+  },
+  "1091849": {
+   "desc": "**Ort:** Auf einem Tisch an der Wand des Lagerraums neben den Tonstudios im Obergeschoss des Clubs Jack of Hearts im Norden von Crosstown"
+  },
+  "1091850": {
+   "desc": "**Ort:** Hängt an der Seite einer Pinnwand im Eingang des Restaurants Aunt Zola's Soul Food an der NW 11th St im Süden von La Perle"
+  },
+  "1091851": {
+   "desc": "**Ort:** Auf der Theke des Ladens Drip Drops im Jule Shopping Center an der Del Rio Blvd in La Perle"
+  },
+  "1091852": {
+   "desc": "**Ort:** Auf einem Musikkoffer im Tonstudio im Obergeschoss des Clubs Jack of Hearts im Norden von Crosstown"
+  },
+  "1091853": {
+   "desc": "**Ort:** Auf dem Tisch im Eingang von Twa Ponya Tattoo an der Del Rio Blvd im Süden von La Perle"
+  },
+  "1091854": {
+   "desc": "**Ort:** Hängt an der Wand gegenüber dem seitlichen Empfangstresen im Eingangsflur des Clubs The Vault an der NW 6th St im Nordwesten von Downtown"
+  },
+  "1091855": {
+   "desc": "**Ort:** An der Wand im Flur auf der linken Seite hinter dem DJ-Pult, der an den Hauptbereich des Clubs The Vault an der NW 6th St im Nordwesten von Downtown anschließt"
+  },
+  "1091856": {
+   "desc": "**Ort:** An der Wand oben an der Treppe hinter dem Haupteingang mit dem Empfang, kurz vor dem Club The Vault an der NW 6th St im Nordwesten von Downtown"
+  },
+  "1091857": {
+   "desc": "**Ort:** Stell dich auf die Markierung auf dem Dach der Parlor Apartments an der Ecke von Northbrook Dr und Santiago Ave und mach ein Foto nach unten auf das Dach des bunten Regenbogengebäudes auf der anderen Straßenseite in Rockridge.",
+   "title": "Wurmlocharchitektur"
+  },
+  "1091858": {
+   "desc": "**Ort:** Stell dich auf die Markierung an der Ecke des Dachs des Gebäudes New Quay Plaza an der SE 1st Ave und mach ein Foto vom bunten Dach darunter in Downtown.",
+   "title": "Extraktionsdienst"
+  },
+  "1091859": {
+   "desc": "**Ort:** Stell dich neben das Schild auf dem Funkturm auf dem Dach des Piker Financial Center an der SE 2nd Ave und mach ein Foto vom bunten Dach darunter.",
+   "title": "Regelkonformität"
+  },
+  "1091860": {
+   "desc": "**Ort:** Stell dich auf die Markierung auf dem Gehweg entlang der Barlow St und mach ein Foto vom Wandbild, das an der Seite des öffentlichen Parkhauses im Nordwesten von Ocean Beach nach oben reicht.",
+   "title": "Privatisierter Schmerz, verstaatlichter Gewinn"
+  },
+  "1091861": {
+   "desc": "**Ort:** Stell dich auf die Markierung auf dem Gehweg entlang der NE 2nd Ave und mach ein Foto vom Wandbild am Bahnhof, während der bemalte Zug in den Bahnhof im Zentrum von Crosstown einfährt.",
+   "title": "Du hast den Nutzungsbedingungen zugestimmt"
+  },
   "1096599": {
    "title": "Geldautomat (abschleppbar)"
   },
@@ -5308,6 +5474,411 @@
   "1097658": {
    "title": "Labor im Lager North Crosstown"
   },
+  "1098942": {
+   "desc": "Eine gesunkene spanische Galeone vor den Leonida Keys."
+  },
+  "1098943": {
+   "title": "Burg-Einrichtung 2"
+  },
+  "1098944": {
+   "title": "Selfie-Kreis"
+  },
+  "1098945": {
+   "title": "Burg-Einrichtung 3"
+  },
+  "1098946": {
+   "title": "Kadaver in Capri Sound"
+  },
+  "1098947": {
+   "title": "Kraken-Skulptur"
+  },
+  "1098948": {
+   "title": "Kadaver in Bobcat Key"
+  },
+  "1098949": {
+   "title": "Knochen eines Meerestiers"
+  },
+  "1098950": {
+   "title": "Kadaver in Leonida Bay"
+  },
+  "1098952": {
+   "title": "Gesunkenes Kampfflugzeug"
+  },
+  "1098953": {
+   "title": "Segelbootwrack"
+  },
+  "1098954": {
+   "title": "Versunkene Yacht"
+  },
+  "1098955": {
+   "title": "Burg-Einrichtung 4"
+  },
+  "1098956": {
+   "title": "Havariertes Segelschiff"
+  },
+  "1098957": {
+   "title": "Straßenbahnriffe"
+  },
+  "1098958": {
+   "title": "Gesunkener Helikopter"
+  },
+  "1098959": {
+   "title": "Frachterwrack"
+  },
+  "1098960": {
+   "title": "Unterwasserhotel"
+  },
+  "1098961": {
+   "title": "Gesunkenes Angelboot"
+  },
+  "1098962": {
+   "title": "Altes Schiffswrack"
+  },
+  "1098963": {
+   "title": "Gesunkenes Passagierflugzeug"
+  },
+  "1098966": {
+   "title": "Burg-Einrichtung 5"
+  },
+  "1098967": {
+   "title": "Gesunkenes Fischerboot"
+  },
+  "1098969": {
+   "title": "Havariertes U-Boot"
+  },
+  "1098971": {
+   "title": "Korallenfarm"
+  },
+  "1098972": {
+   "title": "Abgestürzter Privatjet"
+  },
+  "1098973": {
+   "title": "Burg-Einrichtung 1"
+  },
+  "1098974": {
+   "title": "Galeonenwrack"
+  },
+  "1099294": {
+   "desc": "**Ort:** Verkauft bei Phil's Ammunation.\n**Preis:** $3,050"
+  },
+  "1099295": {
+   "desc": "**Ort:** Phil's Ammu-nation\n**Preis:** $3,780"
+  },
+  "1099296": {
+   "desc": "**Ort:** Barrage Gun Supply\n**Preis:** $1,890",
+   "title": "Mossy Mediator Taktisches Gewehr"
+  },
+  "1099297": {
+   "desc": "**Ort:** Chuck's Tackle and Shot\n**Preis:** $1,160"
+  },
+  "1099298": {
+   "desc": "**Ort:** Big Shots\n**Preis:** $2,210"
+  },
+  "1099299": {
+   "desc": "**Ort:** Big Shots\n**Preis:** $1,470"
+  },
+  "1099300": {
+   "desc": "**Ort:** Guns Aplenty!\n**Preis:** $2,000"
+  },
+  "1099301": {
+   "desc": "**Ort:** Tequesta Guns\n**Preis:** $1,557",
+   "title": "Moneymaker W-10 Mikro-MP"
+  },
+  "1099302": {
+   "desc": "**Ort:** Vice City Firearms\n**Preis:** $2,310"
+  },
+  "1099303": {
+   "desc": "**Ort:** Martez Empeños\n**Preis:** $3,570"
+  },
+  "1099304": {
+   "desc": "**Ort:** Quickscope\n**Preis:** $4,410"
+  },
+  "1099305": {
+   "desc": "**Ort:** Jackson Firearms\n**Preis:** $2,520",
+   "title": "Spangled Vatra Schwere MP"
+  },
+  "1099306": {
+   "desc": "**Ort:** Vice City Gun & Pawn\n**Preis:** $5,930",
+   "title": "Bruiser Super400 Schwere Schrotflinte"
+  },
+  "1099307": {
+   "desc": "**Ort:** Prestige Firearms\n**Preis:** $5,150"
+  },
+  "1099308": {
+   "desc": "**Ort:** Iron & Oak\n**Preis:** $1,260"
+  },
+  "1099309": {
+   "desc": "**Ort:** Iron & Oak\n**Preis:** $3,680",
+   "title": "Dazzler DW-9 Gefechts-MP"
+  },
+  "1099310": {
+   "desc": "**Ort:** Zenon's Pawn Shop\n**Preis:** $2,502",
+   "title": "Backdoor Hobo Abgesägte doppelläufige Flinte"
+  },
+  "1099311": {
+   "desc": "**Ort:** Black Eagle\n**Preis:** $4,830"
+  },
+  "1099312": {
+   "desc": "**Ort:** Black Eagle\n**Preis:** $2,050"
+  },
+  "1099313": {
+   "desc": "**Ort:** Tactical Outlet Guns\n**Preis:** $1,470"
+  },
+  "1099314": {
+   "desc": "**Ort:** Biff's Gun Supply\n**Preis:** $2,260"
+  },
+  "1099315": {
+   "desc": "**Ort:** R. Willis Jr. Supplies\n**Preis:** $3,890",
+   "title": "Firebreak SM-69 Jagd-Scharfschützengewehr"
+  },
+  "1099316": {
+   "desc": "**Ort:** Shrewsbury Drifter\n**Preis:** $2,420",
+   "title": "Darknite Drifter Doppelläufige Schrotflinte"
+  },
+  "1099317": {
+   "desc": "**Ort:** Pawn & Gun\n**Preis:** $1,790"
+  },
+  "1099318": {
+   "desc": "**Ort:** Woodhatch\n**Preis:** $2,990"
+  },
+  "1099319": {
+   "desc": "**Ort:** Richardson Hunting\n**Preis:** $2,940"
+  },
+  "1099320": {
+   "desc": "**Ort:** Am Meeresboden am Nordrand der Riquezas Keys. Halte nach verdächtigen Paketen Ausschau, die an der Oberfläche treiben, tauche hinab und suche unter einem gesunkenen Schnellboot, um die Drug Mule KZ-59 zu finden.",
+   "title": "Sturmgewehr KZ-59 „Drogenkurier“"
+  },
+  "1099321": {
+   "desc": "**Ort:** Versteckt in einem gestrandeten Schiff an der Südspitze einer kleinen Insel der Permit Keys. Geh an Bord des verlassenen Schiffs und öffne das Geheimfach in den Bodenplanken, um die Assassin Nipper .38 zu finden."
+  },
+  "1099322": {
+   "desc": "**Ort:** In den Baseball-Übungskäfigen von Dino Golf an der SR-32 in Frogswater. Geh einfach in die Übungskäfige und such rechts in einem der einzelnen Käfige den Baseballschläger „Battersaurier“."
+  },
+  "1099323": {
+   "desc": "**Ort:** Im 1. Stock einer Hütte, die zu einem größeren Gangsterlager bei Brooks Boatworks in Port Gellhorn gehört. Das Sturmgewehr 556 „Abgenutzt“ liegt oben an der Treppe auf einem Tisch in dem einzigen Raum, aber nimm dich vor den Gegnern in Acht, die das Gebiet bewachen. Das Sturmgewehr 556 „Abgenutzt“ ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates bei Brooks Boatworks.",
+   "title": "Clunker 556 Karabiner"
+  },
+  "1099324": {
+   "desc": "**Ort:** In einer Einzelgarage im Hof des Sunrise Motel in Tequesta im Vice-Dale County. Betritt die Garage von Süden und such hinter dem Stapel Toilettenpapier nach der Cockroach Xtreme 556."
+  },
+  "1099326": {
+   "desc": "**Ort:** Gleich hinter dem Eingang eines Bunkers in Big Pine im North Mariana County. Betritt das Bauwerk von Südwesten und such die 556 „Kalter Krieg“ hinten links vom Eingang, an eine hölzerne Frachtkiste gelehnt."
+  },
+  "1099327": {
+   "desc": "**Ort:** Im unterirdischen Teil von Emerald River, erreichbar über Selkie Hole. Geh durch Selkie Hole, um Tauchausrüstung und eine Taschenlampe aufzunehmen. Tauche ins Wasser und schwimm auf die Öffnung im Norden zu. Dort führt ein gelbes Seil, das am Boden festgenagelt ist, an einem Schild „STOP - Prevent Your Own Death“ vorbei. Folge der gelben Linie tiefer in den unterirdischen Wasserlauf, um das Entdeckermesser zu finden."
+  },
+  "1099328": {
+   "desc": "**Ort:** Neben einem Haikäfig, in dem ein unglücklicher Taucher und ein Hai feststecken, am Meeresgrund in einer Unterwasserschlucht nördlich der Saint Attaway Islands. Tauche hinab und such das Haimesser, das zwischen einer Anemone und dem Haikäfig im Boden steckt."
+  },
+  "1099329": {
+   "desc": "**Ort:** In einem teilweise versunkenen Panzer am mittleren Westufer zwischen Bobcat Bight und Bobcat Key. Öffne die Luke des Panzers, um das Soldier's Combat Knife zu finden."
+  },
+  "1099330": {
+   "desc": "**Ort:** Im 1. Stock einer Blockhütte namens Evergreen in einer kleinen Blockhüttensiedlung am Westufer des Lake Tallaloko im East Lummox County. Such dir einen Weg in die Hütte Evergreen, steig die Treppe hoch und geh durch die verschlossene Tür, um das Tallaloko Knife zu finden. Im Schließfach auf dem Konsolentisch liegt außerdem Schmuck im Wert von über 7.000 $."
+  },
+  "1099331": {
+   "desc": "**Ort:** Im nördlichen Teil von Bobcat Bight. Schau nach oben: Ein abgestürzter Buggy mit Fallschirm (ein Paratrike) hängt in einem Baum. Schieß auf die Seile, damit sich der Buggy vom Fallschirm löst und zu Boden fällt. Die Turnt Nipper .38 liegt auf dem Sitz des Buggys.",
+   "title": "Pistole Nipper .38 „Turnt“"
+  },
+  "1099332": {
+   "desc": "**Ort:** Neben der Leiche eines Geländemotorradfahrers.",
+   "title": "EJ's K17 Dienstpistole"
+  },
+  "1099333": {
+   "desc": "**Ort:** Unter einem kleinen Hochsitz im Wald, gleich östlich des Kalaga Reservoir im Lummox County. Such nach der Unfallstelle eines Jägers, dann liegt das Laird 350 „Zwilling“ in der Nähe auf dem Boden."
+  },
+  "1099334": {
+   "desc": "**Ort:** In einem angeschlossenen Badezimmer im Obergeschoss, hinter der Tür, in einem Haus an der Nordwestküste von Key Lento. Geh die Außentreppe hoch und brich in den ersten Stock ein. Geh von jeder der beiden Türen aus rechts den Flur entlang, biege links in ein hinteres Schlafzimmer ab und such links das angeschlossene Badezimmer. Betritt das Bad. Die Unpacked Comshot 12 steht hinter der Badezimmertür an die Wand gelehnt. Auf der Küchentheke liegt übrigens auch ein Zettel über die unausgepackte Waffe, der dich überhaupt erst auf ihr Versteck hinweist."
+  },
+  "1099336": {
+   "title": "Brainwasher 1922 Schwere Pistole"
+  },
+  "1099337": {
+   "desc": "**Ort:** Im Big Day Motel an der US-35, gleich nördlich von Ambrosia, in Zimmer 115. Lass dich von den Leuten im Zimmer nicht stören. Geh einfach hinein und such das K17 MCD „Stoner“ auf dem Nachttisch rechts vom Bett."
+  },
+  "1099338": {
+   "desc": "**Ort:** In einem Mobilheim am Südufer des Moreau River im East Lummox County. Erschrick nicht vor dem Mann, der auf dich zurennen könnte. Geh hinein und such auf dem Sofa rechts die Money Bag 1922."
+  },
+  "1099339": {
+   "desc": "**Ort:** In einem Mobilheim am Südufer des Moreau River im East Lummox County. Erschrick nicht vor dem Mann, der auf dich zurennen könnte. Geh hinein und such rechts auf dem Boden, bei den Füßen eines unglücklichen Mannes, die Deadringer 1922.",
+   "title": "Deadringer 1922 Schwere Pistole"
+  },
+  "1099340": {
+   "desc": "**Ort:** Im Kofferraum eines blauen Autos, das nach einem Erdrutsch festsitzt, direkt an der Küstenstraße in Bonanza. Klettere die Böschung hoch, an der der Erdrutsch abgegangen ist, und öffne den Kofferraum des Autos, um die Dirty Drifter zu finden.",
+   "title": "Dirty Drifter Doppelläufige Schrotflinte"
+  },
+  "1099341": {
+   "desc": "**Ort:** Im Kofferraum eines Autos in einer alten Scheune am Ende einer Sackgasse in Bonanza. Geh durch die Seitentür hinein und öffne dann den Kofferraum, um Lyle's H&L .38 zu finden."
+  },
+  "1099342": {
+   "desc": "**Ort:** Im Kamin einer alten, verlassenen „Gesetzlosenhütte“ in Moreau. Betritt den Keller des Bauwerks über die Treppe an der Südostseite. Steig die Treppe geradeaus hoch in den Hauptraum und durchsuche dann den Kamin, um Martha's 1922 zu finden.",
+   "title": "Martha's 1922 Schwere Pistole"
+  },
+  "1099343": {
+   "desc": "**Ort:** In einem versunkenen Auto im südwestlichen Teil des Kalaga Reservoir. Such am Ufer nach verstreutem Gepäck und anderen Gegenständen, dann tauche ins Wasser und such das versunkene Auto direkt hinter dem überwucherten Algenfeld. Nimm die Patriarch DRX neben dem Auto unter Wasser auf."
+  },
+  "1099344": {
+   "desc": "**Ort:** In einem unterirdischen Tunnel gleich nördlich des Leonida-Staatsgefängnisses im Kelly County. Betritt den Tunnel aus einer Scheune gleich nördlich der Stelle, an der die Convict Kalinga .50 auf der Karte eingezeichnet ist, und folge dem Tunnel bis zum Ende. An manchen Stellen musst du dich im Wasser ducken.",
+   "title": "Convict Kalinga Pistole Kaliber .50"
+  },
+  "1099345": {
+   "desc": "**Ort:** In einem gelben „Scoop“-Frachtcontainer im Nordteil des Frachtbereichs von Port Vice City im Vice-Dale County. Dort gibt es Wachen, die du meiden musst. Wir empfehlen daher, dich vom Wasser aus zu nähern, die Leiter hochzuklettern und dann auf den blauen Frachtcontainer zu springen, um den beigen zu erreichen. Brich von dort in den gelben Frachtcontainer ein, um die Mercenary LMG 6 zu finden."
+  },
+  "1099346": {
+   "desc": "**Ort:** In einem gelben „Scoop“-Frachtcontainer im Frachtbereich von Port Vice City. Hinter dem Stapel, in dem er steht, gibt es einen weiteren Stapel, auf dem ein Container niedrig genug zum Hochklettern ist. Klettere damit auf den Stapel und spring dann auf den rostigen Container. Klettere über den schwarzen Container, um auf der anderen Seite den gelben Frachtcontainer zu erreichen. Brich in den gelben Frachtcontainer ein, um die Cargo H&L .38 zu finden. Hüte dich hier vor den Wachen."
+  },
+  "1099347": {
+   "desc": "**Ort:** Im Sumpf südwestlich von Hamlet, in einem Bauwerk am Wasser. Die Swamp Bait Akulus liegt im größeren Bauwerk auf dem Boden."
+  },
+  "1099348": {
+   "desc": "**Ort:** Ganz oben auf dem Dach der Aichi Condominiums an der Northside Ave in Washington Beach."
+  },
+  "1099349": {
+   "desc": "**Ort:** Am Rand des Dachs eines Wolkenkratzers mit Blick nach Nordosten. Das Gebäude steht in Washington Beach, hat einen Hubschrauberlandeplatz und auf der Strandseite Mini-Villen.",
+   "title": "FIB SM-69 Jagd-Scharfschützengewehr"
+  },
+  "1099350": {
+   "desc": "**Ort:** Ganz oben auf einem Wolkenkratzer in Washington Beach, auf dem ein Hubschrauberlandeplatz ist. Am nordwestlichen Rand des Dachs des höchsten Gebäudes in diesem Abschnitt der Northside Ave."
+  },
+  "1099351": {
+   "desc": "**Ort:** Versteckt in einem Sofa, das vor einem Mobilheim an der Tanglewood Ln. in Port Gellhorn an einem Baum hängt. Schieß auf die Seile am Sofa, damit es zu Boden fällt. Setz dich dann auf das Sofa, um die Couch Potato Mustang .357 zu finden"
+  },
+  "1099352": {
+   "desc": "**Ort:** In einem verlassenen gelben Zugwaggon am Nordufer eines Flusses in Moreau. Betritt den Waggon durch eine Öffnung auf der Südseite und such hinten das W-22 „Redneck“.",
+   "title": "Kleinwild-Gewehr W-22 „Redneck“"
+  },
+  "1099353": {
+   "desc": "**Ort:** In einem Zimmer im 1. Stock des Sunlite Motel in Ocean Beach an der Shore Drive. Geh die Treppe unter der roten Markise hoch, dann siehst du rechts eine blutverschmierte Tür. Die Little Friend W-10 liegt gleich hinter der Tür auf dem Boden, mitten an einem Tatort."
+  },
+  "1099354": {
+   "desc": "**Ort:** Am Grund des Gulf Leonida, westlich von Bobcat Key im Mariana County. Die Double Cross Vatra liegt einfach im Sand am Meeresgrund. Drei Leichen, die nahe der Wasseroberfläche treiben (und möglicherweise ein Boot), markieren die Stelle darunter."
+  },
+  "1099355": {
+   "desc": "**Ort:** Im Norden der Permit Keys neben einem gestrandeten Dinghi. Die Smuggler Gorse 425 liegt einfach im Sand."
+  },
+  "1099356": {
+   "desc": "**Ort:** Auf dem Holzsteg einer Jagdhütte im Sumpf von Pelican Valley im Marion County. Die Cruel Huntsman's SM-69 liegt zwischen den beiden Gebäuden auf dem Boden, neben ein paar Alligatorkadavern."
+  },
+  "1099357": {
+   "desc": "**Ort:** Im Black-Eagle-Lagerhaus neben dem Ammu-Nation-Laden von Black Eagle in Balsero. Für diese Waffe musst du Lucia spielen. Geh durch die Garagenöffnung hinein und such hinter dem Lastwagen im Inneren die vergitterte Tür. Geh durch die vergitterte Tür und biege **sofort** links ab, um dich zwischen dem Stapel Pappkartons und dem Maschendrahtzaun hindurchzuquetschen. Jason passt hier nicht durch. Kurz dahinter steht die Black Eagle Import M306 TMR in einem Koffer. Vorsicht: Angestellte rufen die Polizei, also sei schnell oder leise."
+  },
+  "1099358": {
+   "desc": "**Ort:** Belohnung für eine Herausforderung an einem Zeltplatz an einer Nebenstraße in den Bergen im Westen des North Kelly County. Die Herausforderung beginnt, wenn man hier auf dem geschnitzten Holzthron etwas isst. Überlebe und schließe die Herausforderung ab, dann findest du die Comshot 12 „Höllenbrut“ an den Thron gelehnt. Außerdem bekommst du ein neues Circles-of-Hell-Shirt."
+  },
+  "1099359": {
+   "desc": "**Ort:** In einem unterirdischen Waffenlager unter einer Luke in einem Mobilheim in Balsero, gleich südwestlich des Griffin Shooting Range. Betritt das Mobilheim durch eine Seitentür, öffne den Riegel in der Tasche und klettere die Leiter hinunter, um die Type 9 „Verschwörung“ auf dem Tisch zu finden.\nHier gibt es außerdem einen kostenlosen, sehr frühen Raketenwerfer / RPG, den Hauners H-AT Rocket Launcher, und einen Haufen Granaten. Und du kannst schon in Kapitel 1 hierher gelangen!"
+  },
+  "1099360": {
+   "desc": "**Ort:** In einer Bootshütte, die zu einem verlassenen Forschungsposten in Pelican Valley gehört. Öffne die Tür vom Holzsteg aus mit dem Code. Die Crabshack VF5 liegt auf dem Boden neben einem Forscher, der ein unglückliches Ende gefunden hat.",
+   "title": "Crabshack VF5 Militär-MP"
+  },
+  "1099361": {
+   "desc": "**Ort:** Im Black-Eagle-Lagerhaus neben dem Black-Eagle-Laden in Balsero. Die Black Eagle Import Kalinga .50 liegt im Tresor im Büro in der vorderen Ecke. Den Code für den Tresor findest du auf dem Anmeldebildschirm des Computers im Büro. Auch das Büro ist durch einen Zahlencode gesichert."
+  },
+  "1099362": {
+   "desc": "**Ort:** In einem Osprey-Wohnmobil im Sunrise-Wohnmobilpark im Sumpf von Pelican Valley, während einer illegalen Operation der Kingfishers. Such die Akulus „Kingfishers“ auf dem Bett im Wohnmobil.",
+   "title": "Kingfishers Akulus Schwerer Revolver"
+  },
+  "1099363": {
+   "desc": "**Ort:** Unter der Metallmarkise beim Nova-Auto-Schrottplatz. Ein wertvoller Gegenstand der illegalen Operation von M7 beim Nova-Auto-Schrottplatz.",
+   "title": "Sturmgewehr KZ-59 „Marabunta Grande“"
+  },
+  "1099364": {
+   "desc": "**Ort:** Im größten Bauwerk bei den Stegen auf einer winzigen Insel in der Wetman Bay. Das W-22 „Kingfishers“ ist ein wertvoller Gegenstand der illegalen Operation der Kingfishers an den Fishing Docks.",
+   "title": "Kleinwild-Gewehr W-22 „Kingfishers“"
+  },
+  "1099365": {
+   "desc": "**Ort:** In einem Motelzimmer im Manatee Motel direkt außerhalb von Gullet Marsh, an der Aminita Rd. Das Laird 350 „Kingfishers“ ist ein wertvoller Gegenstand der illegalen Operation der Kingfishers im Manatee Motel."
+  },
+  "1099366": {
+   "desc": "**Ort:** Im 1. Stock des Watson-Bay-Safehouse, nahe dem Vordereingang, in einem Koffer. Das VF-G1 „La Polilla Negra“ ist ein wertvoller Gegenstand der illegalen Operation von La Polilla Negra im Watson-Bay-Safehouse."
+  },
+  "1099367": {
+   "desc": "**Ort:** Im Büro im Obergeschoss des Palmer-Fisheries-Gebäudes am Südende von Bobcat Key. Das KZ-59 „La Polilla Negra“ ist ein wertvoller Gegenstand der illegalen Operation von La Polilla Negra im Palmer Fishing Warehouse.",
+   "title": "Sturmgewehr KZ-59 „La Polilla Negra“"
+  },
+  "1099368": {
+   "desc": "**Ort:** In einem zentralen Raum mit Dachzugang in der Mill-Station-Radarbasis in Grassrivers. Geh die Treppe an der Südwestseite des Gebäudes hoch, um aufs Dach zu gelangen. Klettere durch die Öffnung nach unten, um diesen Raum zu finden. Die Super400 „Feindselig“ ist ein wertvoller Gegenstand der illegalen Operation in der Mill-Station-Radarbasis.",
+   "title": "Hostile Super400 Schwere Schrotflinte"
+  },
+  "1099369": {
+   "desc": "**Ort:** Auf der Küchentheke gleich hinter dem Eingang des Kamar-Devon-Community-Center an der El Joven Blvd in Southside. Die PTT Youngin$ K17 ist ein wertvoller Gegenstand der illegalen Operation von PTTYoungin$ im Kamar-Devon-Community-Center."
+  },
+  "1099370": {
+   "desc": "**Ort:** Im Hinterzimmerbüro des Lagers für illegale Waren (Krystal Inc. Electronics) an der SW 13th St im Nordteil von Southside. Die Bürotür an der Südostseite des Gebäudes ist von außen verschlossen, aber du kannst dort über die Frachtcontainer aufs Dach klettern. Lass dich durch die südliche Öffnung direkt über dem Büro hinunterfallen. Die Eris Fresh DSG Tactical SMG ist ein wertvoller Gegenstand der illegalen Operation von PTTYoungin$ im Lager für illegale Waren."
+  },
+  "1099371": {
+   "desc": "**Ort:** In einer umzäunten Waffenkammer am südöstlichen Ende der Lagerhalle der Industriellen Grasplantage im North Mariana County bei Tola Bay. Die Vatra „Chronic“ ist ein wertvoller Gegenstand der illegalen Operation in der Industriellen Grasplantage.",
+   "title": "Chronic Vatra Schwere MP"
+  },
+  "1099372": {
+   "desc": "**Ort:** Im Westteil des nördlichen Gebäudes im Saber Shipping Yard an der Northbrook Drive in Little Cuba. Du kannst hinten am Gebäude eine Leiter aufs Dach hochklettern und dich direkt dort hinunterfallen lassen, wo sie auf einem Tisch liegt. Die ES18 „Hüter“ ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers im Saber Shipping Yard."
+  },
+  "1099373": {
+   "desc": "**Ort:** Gleich links hinter dem Vordereingang der Casa Guardia an der NW 3rd Ave in Little Cuba. Die FRA „Guardia Brothers“ ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers in der Casa Guardia."
+  },
+  "1099374": {
+   "desc": "**Ort:** Auf einem Tisch im Aufenthaltsbereich auf dem oberen Treppenabsatz der Saber Shipping Facility an der Westbrook Drive in Balsero. Die Tür oben auf dem Dach führt dich direkt in diesen Bereich. Die VF5 „Guardia Brothers“ ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers in der Saber Shipping Facility."
+  },
+  "1099375": {
+   "desc": "**Ort:** Auf der Küchentheke einer Wohnung im Erdgeschoss des Gebäudes Parlor Apartments an der Northbrook Drive in Rockridge. Du kannst die Wohnung über den Haupteingang des Gebäudes betreten oder durch eine offene Garage an der Westseite des Gebäudes von der Northbrook Drive aus. Spring von der Garage durch die Öffnung in der Wand nach oben, halte dich links, dann liegt der Wohnungseingang links von dir. Die Gorse 425 „San4San“ ist ein wertvoller Gegenstand der illegalen Operation von San4San in den Parlor Apartments."
+  },
+  "1099376": {
+   "desc": "**Ort:** Im 1. Stock des Baustellenbüros von Chatfield Storage & Logistics auf Waxman Island. Die ES9 „Viertelmeile“ ist ein wertvoller Gegenstand der illegalen Operation bei Chatfield Storage & Logistics.",
+   "title": "Pistole ES9 „Viertelmeile“"
+  },
+  "1099377": {
+   "desc": "**Ort:** Hinten im Salongebäude von Gabriel Wexler (Ocean-Beach-Labor) an der Atlantic Ave in Ocean Beach. Betritt den Raum durch die Doppeltür in der Gasse an der Nordseite des Gebäudes. Die Zodiac Nipper .38 ist ein wertvoller Gegenstand der illegalen Operation im Ocean-Beach-Labor."
+  },
+  "1099378": {
+   "desc": "**Ort:** In einem Raum im 1. Stock der Vespucci Mansion mit Blick auf Pool und Kanal durch nach Westen ausgerichtete Glasschiebetüren. Den Raum erreichst du über diese Glasschiebetüren oder die Innentür. Die Vespucci Mansion liegt an der Neptune Circle auf Vespucci Island, das zu den Rialto Islands gehört. Die Heathen „Boss“ ist ein wertvoller Gegenstand der illegalen Operation in der Vespucci Mansion.",
+   "title": "Kingpin Heathen Bullpup-Gewehr"
+  },
+  "1099379": {
+   "desc": "**Ort:** Gleich hinter dem westlichen Garageneingang in der Waffenkammer im Leonida-Carrier-Lagerhaus in Balsero. Die 556 „GRX“ ist ein wertvoller Gegenstand der illegalen Operation im Leonida-Carrier-Lagerhaus.",
+   "title": "GRX 556 Karabiner"
+  },
+  "1099380": {
+   "desc": "**Ort:** In einem Bürobereich hinter dem nördlichen Garageneingang in Janjak's Garage, gleich nördlich der Del Rio Blvd in La Perle. Etwas unauffälliger kommst du hinein, wenn du die Leiter an der Westseite des Gebäudes außen hochkletterst und dich direkt auf das Büro hinunterfallen lässt. Die KZ-59 „San4San“ ist ein wertvoller Gegenstand der illegalen Operation von San4San in Janjak's Garage.",
+   "title": "Sturmgewehr KZ-59 „San4San“"
+  },
+  "1099381": {
+   "desc": "**Ort:** Auf dem Bett im vorderen Schlafzimmer des La-Perle-Drogenhauses an der NW 10th Ave. Betritt das Gebäude durch die Seitentür an der Südwestseite des Hauses und schleiche von dort ins Schlafzimmer neben dem Esstisch. Die W-10 „Chrom“ ist ein wertvoller Gegenstand der illegalen Operation von San4San im La-Perle-Drogenhaus.",
+   "title": "Chromium W-10 Mikro-MP"
+  },
+  "1099382": {
+   "desc": "**Ort:** Im Lagerraum rechts vom Eingang „Employees Only“ im Sound4Sound-Studio in Stockyard, nördlich von Vice City. Die K17 „San4San“ ist ein wertvoller Gegenstand der illegalen Operation von San4San im Sound4Sound-Studio.",
+   "title": "San4San K17 Dienstpistole"
+  },
+  "1099383": {
+   "desc": "**Ort:** An der Wand der Waffenkammer unter der Treppe im Irons Building Supply in Ambrosia. Die KVGA-12 „Final Chapter“ ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter bei Irons Building Supply."
+  },
+  "1099384": {
+   "desc": "**Ort:** An der Wand in der hinteren Bar der Hog-Stars-Garage an der Acacia St. in Ambrosia im Kelly County. Du kannst durch ein offenes Dachfenster auf dem Dach hineingelangen, indem du eine Leiter an der Südwestseite des Gebäudes hochkletterst. Vorsicht vor Hunden. Geh drinnen links durch die Öffnung unter dem Banner „Live and Ride Another Day“, dann findest du die Waffe an der Wand links. Die Shortstraw Sporting ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter in der Hog-Stars-Garage."
+  },
+  "1099385": {
+   "desc": "**Ort:** Im abgesperrten Hinterzimmer im Nordwesten von The Thirsty Wolf, einem Biker-Versteck, an der SR-27 im Norden von Belville. Du kannst von hinten direkt in diesen Raum einbrechen. Die Waffe liegt links von dieser Tür auf der Theke.\nDie Ride Free H&L .38 ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter im Biker-Versteck."
+  },
+  "1099386": {
+   "desc": "**Ort:** Auf dem Balkon im 1. Stock beim südöstlichen Büro des Farm Fix Meth Lab an der Chastity Ave im ländlichen Norden von Belville. Du kannst versuchen, am Klimagerät an der Nordseite des Gebäudes hochzuklettern und dich dann durch das südöstlichste Dachfenster direkt auf das Büro hinunterfallen zu lassen. Die Throttler Verro ist ein wertvoller Gegenstand der illegalen Operation von Final Chapter im Farm Fix Meth Lab.",
+   "title": "Throttler Verro Halbautomatische Stummelflinte"
+  },
+  "1099387": {
+   "desc": "**Ort:** Auf dem Billardtisch im Spielhallenbereich im Nordosten der verlassenen Kingpin-Bowlingbahn an der US-9 in Port Gellhorn. Du kannst eine Leiter an der Ostseite des Gebäudes aufs Dach hochklettern und dich dann in den Lagerbereich hinunterfallen lassen. Verlasse ihn durch die Tür an der Westseite und schau nach rechts, um den Billardtisch zu finden. Die Moreland 850 „Gutterball“ ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates bei Kingpin Bowling."
+  },
+  "1099388": {
+   "desc": "**Ort:** In einem Koffer im Südteil des June Warehouse an der US-9 und Glenwood Ave in Port Gellhorn. Betritt das Gebäude durch die Seitentür an der Südseite, dann liegt er gleich links von dir. Die Vatra „Kolt & Associates“ ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im June Warehouse."
+  },
+  "1099389": {
+   "desc": "**Ort:** Gleich hinter der nordwestlichen Außentür in einem Raum im obersten Stockwerk an der Nordwestseite des verlassenen La Cascara Motel am Strand von Port Gellhorn. Klettere die Treppe am Nordende des Gebäudes hoch und bring Haftbomben mit, um dir den Weg freizusprengen. Die VF5C „Zerfall“ ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im La Cascara Motel.",
+   "title": "Scrapper VF5C Kompakte Militär-MP"
+  },
+  "1099390": {
+   "desc": "**Ort:** Auf der Küchentheke des Drogenverstecks an der Gellhorn Ave in Port Gellhorn. Wenn du von der Gellhorn Ave aus vor dem Haus stehst, geh durch die Seitentür rechts (Südseite) des Hauses direkt in die Küche. Die 556 „Kolt & Associates“ ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates im Stash House."
+  },
+  "1099391": {
+   "desc": "**Ort:** In einer Waffenkammer in der südöstlichen Ecke der größten Lagerhalle von M7's Weed Grow in Tallaloko. Geh durch den Notausgang an der Nordwestseite hinein oder klettere an Gegenständen an einer der beiden Längsseiten des Gebäudes hoch, um durch das Dachfenster einzusteigen. Die Type 9 „Marabunta Grande“ ist ein wertvoller Gegenstand der illegalen Operation von M7 im Weed Grow."
+  },
   "1099392": {
    "desc": "**Ort:** Auf einem kleinen runden Tisch am Fenster im Schlafzimmer im 1. Stock einer modernen Villa an der Ravella Dr im Süden von Capri."
   },
@@ -5642,6 +6213,1773 @@
   },
   "1099483": {
    "desc": "**Ort:** Belohnung für das Abschließen einer Herausforderung an einem Lagerplatz abseits einer Nebenstraße in den Bergen im Westen von North Kelly County. Die Herausforderung wird ausgelöst, wenn du hier auf dem geschnitzten Holzthron etwas isst. Überlebe und schließe die Herausforderung ab, um das Circles-of-Hell-Shirt zu erhalten, und schnapp dir unbedingt die Comshot 12 „Höllenbrut“, die am Thron lehnt."
+  },
+  "1099484": {
+   "desc": "**Ort:** Steht auf einem kleinen Stück Land nahe dem Schiffswrack.",
+   "title": "Kokainflamingo 01"
+  },
+  "1099485": {
+   "desc": "**Ort:** Auf einem Stück Land nahe dem Schiffswrack, direkt neben einem langen Metallteil.",
+   "title": "Kokainflamingo 02"
+  },
+  "1099486": {
+   "desc": "**Ort:** Treibt im Wasser zwischen roten und blauen Containern.",
+   "title": "Kokainflamingo 03"
+  },
+  "1099487": {
+   "desc": "**Ort:** Oben auf einem weißen Container nahe dem Schiffswrack.",
+   "title": "Kokainflamingo 04"
+  },
+  "1099488": {
+   "desc": "**Ort:** Steht am Ufer der Insel.",
+   "title": "Kokainflamingo 05"
+  },
+  "1099489": {
+   "desc": "**Ort:** Liegt mit ein paar anderen Plastik-Flamingos am Rand der Insel.",
+   "title": "Kokainflamingo 06"
+  },
+  "1099490": {
+   "desc": "**Ort:** Oben auf einem halb versunkenen gelben Container.",
+   "title": "Kokainflamingo 07"
+  },
+  "1099491": {
+   "desc": "**Ort:** Liegt neben einer Leiche, ein kurzes Stück vom provisorischen Feuer am Strand entfernt.",
+   "title": "Kokainflamingo 08"
+  },
+  "1099492": {
+   "desc": "**Ort:** In einem Container am Strand.",
+   "title": "Kokainflamingo 09"
+  },
+  "1099493": {
+   "desc": "**Ort:** Steht neben einem angeschwemmten Boot.",
+   "title": "Kokainflamingo 10"
+  },
+  "1099494": {
+   "desc": "**Ort:** Mitten in einem Heckenlabyrinth in Flamingo-Form hinter einem Haus an der Flamingo Avenue.",
+   "title": "Kokainflamingo 11"
+  },
+  "1099495": {
+   "desc": "**Ort:** In der freistehenden Garage eines Hauses am Flamingo Parkway.",
+   "title": "Kokainflamingo 12"
+  },
+  "1099496": {
+   "desc": "**Ort:** In einer Garage am Wasser.",
+   "title": "Kokainflamingo 13"
+  },
+  "1099497": {
+   "desc": "**Ort:** Liegt auf einem Haufen Gerümpel und Schrott.",
+   "title": "Kokainflamingo 14"
+  },
+  "1099498": {
+   "desc": "**Ort:** Im Vorgarten eines mittelgroßen blauen Hauses an der Clovis Way.",
+   "title": "Kokainflamingo 15"
+  },
+  "1099499": {
+   "desc": "**Ort:** Im Gebäude, neben einem Stand mit Erin-Henshaw-Bannern.",
+   "title": "Kokainflamingo 16"
+  },
+  "1099500": {
+   "desc": "**Ort:** Lehnt an einem Felsen am westlichen Ende der Insel.",
+   "title": "Kokainflamingo 17"
+  },
+  "1099501": {
+   "desc": "**Ort:** Zwischen den Felsen und dem Müll am Ufer.",
+   "title": "Kokainflamingo 18"
+  },
+  "1099502": {
+   "desc": "**Ort:** Zwischen anderen Plastik-Flamingos im flachen Wasser neben der Insel.",
+   "title": "Kokainflamingo 19"
+  },
+  "1099503": {
+   "desc": "**Ort:** Im flachen Wasser am Ufer nördlich der I-297.",
+   "title": "Kokainflamingo 20"
+  },
+  "1099504": {
+   "desc": "**Ort:** Auf einem schlammigen Stück Land im Saputka River.",
+   "title": "Kokainflamingo 21"
+  },
+  "1099505": {
+   "desc": "**Ort:** Liegt nahe einem großen Betonblock am Flussufer.",
+   "title": "Kokainflamingo 22"
+  },
+  "1099506": {
+   "desc": "**Ort:** Zwischen Felsen am Flussrand.",
+   "title": "Kokainflamingo 23"
+  },
+  "1099507": {
+   "desc": "**Ort:** Zwischen den Mangroven südlich des Harbor Key Loop.",
+   "title": "Kokainflamingo 24"
+  },
+  "1099508": {
+   "desc": "**Ort:** Inmitten vieler anderer Plastik-Flamingos direkt am Wasser. Achte auf den weißen Schnabel und zwei Flamingos in der Nähe, die auf der Seite liegen.",
+   "title": "Kokainflamingo 25"
+  },
+  "1099509": {
+   "desc": "**Ort:** Neben einem grünen Wagen von Makenzi Souvenirs, ein kurzes Stück nordwestlich von Brodies Snack Bar - Catalan Key.",
+   "title": "Kokainflamingo 26"
+  },
+  "1099510": {
+   "desc": "**Ort:** Neben einem grünen Wagen von Makenzi Souvenirs, ein kurzes Stück nordwestlich von Brodies Snack Bar - Catalan Key.",
+   "title": "Kokainflamingo 27"
+  },
+  "1099511": {
+   "desc": "**Ort:** Am Eingang einer Höhle voller Flamingos am südwestlichen Rand der Insel.",
+   "title": "Kokainflamingo 28"
+  },
+  "1099512": {
+   "desc": "**Ort:** In einer Höhle voller Flamingos am südwestlichen Rand der Insel.",
+   "title": "Kokainflamingo 29"
+  },
+  "1099513": {
+   "desc": "**Ort:** Vor den orangen Absperrungen nahe einem Banner von Zotico's.",
+   "title": "Kokainflamingo 30"
+  },
+  "1099514": {
+   "desc": "**Ort:** Steht neben einem Schaltkasten in einem Bereich voller Topfpflanzen.",
+   "title": "Kokainflamingo 31"
+  },
+  "1099515": {
+   "desc": "**Ort:** Liegt auf dem Bücherregal in einer Gasse zwischen Gebäuden.",
+   "title": "Kokainflamingo 32"
+  },
+  "1099516": {
+   "desc": "**Ort:** Steht unter einem Vordach nördlich von J'American Roots",
+   "title": "Kokainflamingo 33"
+  },
+  "1099517": {
+   "desc": "**Ort:** Zwischen Felsen unter der Ostseite der Brücke.",
+   "title": "Kokainflamingo 34"
+  },
+  "1099518": {
+   "desc": "**Ort:** Liegt auf einer großen Schlammfläche im Fluss.",
+   "title": "Kokainflamingo 35"
+  },
+  "1099519": {
+   "desc": "**Ort:** Liegt auf den Felsen am Wasserrand, direkt unter einem Schild „For Sale / For Lease“.",
+   "title": "Kokainflamingo 36"
+  },
+  "1099520": {
+   "desc": "**Ort:** Am Rand der Insel, in einer zurückgesetzten Stelle des felsigen Ufers.",
+   "title": "Kokainflamingo 37"
+  },
+  "1099521": {
+   "desc": "**Ort:** Am Rand der Insel, in einer zurückgesetzten Stelle des felsigen Ufers.",
+   "title": "Kokainflamingo 38"
+  },
+  "1099522": {
+   "desc": "**Ort:** In dem ausgebrannten Rumpf eines Schiffs am Ufer.",
+   "title": "Kokainflamingo 39"
+  },
+  "1099523": {
+   "desc": "**Ort:** Liegt auf einem Felsen nahe dem ausgebrannten Rumpf eines Schiffs am Ufer.",
+   "title": "Kokainflamingo 40"
+  },
+  "1099524": {
+   "desc": "**Ort:** Liegt an Felsen neben einer beschädigten Betonmauer am Wasserrand.",
+   "title": "Kokainflamingo 41"
+  },
+  "1099525": {
+   "desc": "**Ort:** In einem abgelegenen Gebäude nahe den Baggern.",
+   "title": "Kokainflamingo 42"
+  },
+  "1099526": {
+   "desc": "**Ort:** Treibt neben einem Baumstumpf im Sumpf.",
+   "title": "Kokainflamingo 43"
+  },
+  "1099527": {
+   "desc": "**Ort:** Neben einer Leiche auf dem Steg.",
+   "title": "Kokainflamingo 44"
+  },
+  "1099528": {
+   "desc": "**Ort:** Auf der vorderen Veranda eines weißen Hauses an der Old Slipway Road",
+   "title": "Kokainflamingo 45"
+  },
+  "1099529": {
+   "desc": "**Ort:** Im Vorgarten eines extravagant dekorierten Hauses an der Surfside Drive.",
+   "title": "Kokainflamingo 46"
+  },
+  "1099530": {
+   "desc": "**Ort:** Steht neben einer Palme nahe dem Sitzbereich, ein kurzes Stück vom Riesenrad entfernt.",
+   "title": "Kokainflamingo 47"
+  },
+  "1099531": {
+   "desc": "**Ort:** Neben einem Holzboot auf einer abgelegenen Insel im Lake Leonida.",
+   "title": "Kokainflamingo 48"
+  },
+  "1099532": {
+   "desc": "**Ort:** Neben einem Schachbrett im Außenbereich im 4. Stock des Sumerian Hotel, erreichbar über den Aufzug hinten in der Bar im Erdgeschoss oder über die Treppe am östlichen Ende des Gebäudes.",
+   "title": "Kokainflamingo 49"
+  },
+  "1099533": {
+   "desc": "**Ort:** In einem Dachgarten über dem Einkaufszentrum. Erreichbar über die Treppe an der Ostseite des Innenhofs.",
+   "title": "Kokainflamingo 50"
+  },
+  "1099534": {
+   "desc": "**Ort:** Neben einem provisorischen Lager im Sumpf.",
+   "title": "Kokainflamingo 51"
+  },
+  "1099535": {
+   "desc": "**Ort:** Am Rand einer Insel in den krokodilverseuchten Gewässern.",
+   "title": "Kokainflamingo 52"
+  },
+  "1099536": {
+   "desc": "**Ort:** Im Seitengarten eines weißen Hauses an der Mamey Circle.",
+   "title": "Kokainflamingo 53"
+  },
+  "1099537": {
+   "desc": "**Ort:** Direkt vor der Glaswand, die den Pool hinter einem weißen Haus an der Mamey Circle umschließt.",
+   "title": "Kokainflamingo 54"
+  },
+  "1099538": {
+   "desc": "**Ort:** Zwischen den echten Flamingos mitten in einem schlammigen Gewässer.",
+   "title": "Kokainflamingo 55"
+  },
+  "1099539": {
+   "desc": "**Ort:** In einer Holzkiste im Sumpf.",
+   "title": "Kokainflamingo 56"
+  },
+  "1099540": {
+   "desc": "**Ort:** Zwischen zahlreichen anderen Plastik-Flamingos, die im flachen Sumpfwasser treiben.",
+   "title": "Kokainflamingo 57"
+  },
+  "1099541": {
+   "desc": "**Ort:** Im Grün vor einem Wohnwagen an der Tanglewood Lane.",
+   "title": "Kokainflamingo 58"
+  },
+  "1099542": {
+   "desc": "**Ort:** Zwischen den Felsen am Wasserrand nördlich der Sunset Drive.",
+   "title": "Kokainflamingo 59"
+  },
+  "1099543": {
+   "desc": "**Ort:** Neben den Müllcontainern in einem eingezäunten Bereich hinter Cross my Heart Tattoos an der North Vice Avenue.",
+   "title": "Kokainflamingo 60"
+  },
+  "1099544": {
+   "desc": "**Ort:** Am Ende einer Gasse neben dem Candy-Shore-Gebäude.",
+   "title": "Kokainflamingo 61"
+  },
+  "1099545": {
+   "desc": "**Ort:** Liegt auf dem Sand nahe dem Schiffswrack.",
+   "title": "Kokainflamingo 62"
+  },
+  "1099546": {
+   "desc": "**Ort:** Steht neben einer Arbeitsplatte im Hinterhof eines regenbogenfarbenen Hauses an der Vela Rota Drive.",
+   "title": "Kokainflamingo 63"
+  },
+  "1099547": {
+   "desc": "**Ort:** Auf einem schmalen Holzsteg unter der Brücke.",
+   "title": "Kokainflamingo 64"
+  },
+  "1099548": {
+   "desc": "**Ort:** Unter einem Kühlschrank, der an einem Haufen Gerümpel oben auf einem Hügel lehnt.",
+   "title": "Kokainflamingo 65"
+  },
+  "1099549": {
+   "desc": "**Ort:** Im flachen Wasser direkt am Pier.",
+   "title": "Kokainflamingo 66"
+  },
+  "1099550": {
+   "desc": "**Ort:** Im flachen Wasser neben dem Pier.",
+   "title": "Kokainflamingo 67"
+  },
+  "1099551": {
+   "desc": "**Ort:** Vor einer Hütte, die mit einer großen, freundlichen Sonnenblume geschmückt ist.",
+   "title": "Kokainflamingo 68"
+  },
+  "1099552": {
+   "desc": "**Ort:** Liegt auf einem flachen Felsen am Flussufer.",
+   "title": "Kokainflamingo 69"
+  },
+  "1099553": {
+   "desc": "**Ort:** Steht an einem provisorischen Lagerfeuer bei zwei alten Eisenbahnwaggons.",
+   "title": "Kokainflamingo 70"
+  },
+  "1099554": {
+   "desc": "**Ort:** In einem gefluteten Tunnel, der zwei Erdfälle verbindet.",
+   "title": "Kokainflamingo 71"
+  },
+  "1099555": {
+   "desc": "**Ort:** Im Vorgarten eines Gruselhauses an der Fortuna Street.",
+   "title": "Kokainflamingo 72"
+  },
+  "1099556": {
+   "desc": "**Ort:** Steht bedrohlich in der Mitte eines Ritualkreises im Gebäude mit der Kennzeichnung D-207",
+   "title": "Kokainflamingo 73"
+  },
+  "1099557": {
+   "desc": "**Ort:** Im Gras an der Straße, vor einer Mauer mit einem LaCosta-Schild.",
+   "title": "Kokainflamingo 74"
+  },
+  "1099558": {
+   "desc": "**Ort:** In einer Höhle direkt südlich der Brücke, die man erreicht, indem man hinter dem Wasserfall durch etwas Wasser schwimmt.",
+   "title": "Kokainflamingo 75"
+  },
+  "1099559": {
+   "desc": "**Ort:** Neben einem Autowrack am Rand eines abgelegenen Areals.",
+   "title": "Kokainflamingo 76"
+  },
+  "1099560": {
+   "desc": "**Ort:** In einem Frachtcontainer.",
+   "title": "Kokainflamingo 77"
+  },
+  "1099561": {
+   "desc": "**Ort:** Im Erdfall im Garten eines Hauses an der Seabell Avenue.",
+   "title": "Kokainflamingo 78"
+  },
+  "1099562": {
+   "desc": "**Ort:** An der Ecke eines Stelzenhauses an der Kingston Road.",
+   "title": "Kokainflamingo 79"
+  },
+  "1099563": {
+   "desc": "**Ort:** Zwischen Gerümpel in der Ecke vor einem Gebäude direkt an der Seabell Avenue.",
+   "title": "Kokainflamingo 80"
+  },
+  "1099564": {
+   "desc": "**Ort:** In einem leeren Pool im Vorgarten eines Hauses an der Ignatius Road.",
+   "title": "Kokainflamingo 81"
+  },
+  "1099565": {
+   "desc": "**Ort:** Unter einer Schar gnomfressender Flamingos neben einem blauen Haus an der Washburn Avenue.",
+   "title": "Kokainflamingo 82"
+  },
+  "1099566": {
+   "desc": "**Ort:** Im eingezäunten Garten eines blauen Hauses.",
+   "title": "Kokainflamingo 83"
+  },
+  "1099567": {
+   "desc": "**Ort:** Im Garten eines Hauses an der Harmony Drive.",
+   "title": "Kokainflamingo 84"
+  },
+  "1099568": {
+   "desc": "**Ort:** In einem kleinen Grünstreifen neben dem Gebäude.",
+   "title": "Kokainflamingo 85"
+  },
+  "1099569": {
+   "desc": "**Ort:** An der Hecke um ein weißes Gebäude an der Bonita Court.",
+   "title": "Kokainflamingo 86"
+  },
+  "1099570": {
+   "desc": "**Ort:** Am Rand eines eingezäunten Bereichs, bei Tischen voller Blumentöpfe.",
+   "title": "Kokainflamingo 87"
+  },
+  "1099571": {
+   "desc": "**Ort:** Im Vorgarten eines gelben Hauses an der NW 9th Avenue.",
+   "title": "Kokainflamingo 88"
+  },
+  "1099572": {
+   "desc": "**Ort:** Auf einem kleinen Rasenstück zwischen Garagen an der Mamey Circle.",
+   "title": "Kokainflamingo 89"
+  },
+  "1099573": {
+   "desc": "**Ort:** Zwischen dem Gerümpel in der Ecke eines leeren Grundstücks.",
+   "title": "Kokainflamingo 90"
+  },
+  "1099574": {
+   "desc": "**Ort:** Neben einem Mülleimer und einer Bank an der Ecke vor den öffentlichen Toiletten.",
+   "title": "Kokainflamingo 91"
+  },
+  "1099575": {
+   "desc": "**Ort:** Im Flur des Pfandleihhauses. Man kommt hinein, indem man vorne eine Tür aufbricht oder hinten ein Garagentor öffnet.",
+   "title": "Kokainflamingo 92"
+  },
+  "1099576": {
+   "desc": "**Ort:** Am Rand eines Teichs im Garten eines Hauses an der Emory Avenue.",
+   "title": "Kokainflamingo 93"
+  },
+  "1099577": {
+   "desc": "**Ort:** Neben der Tür der Grant Ashley Gallery.",
+   "title": "Kokainflamingo 94"
+  },
+  "1099578": {
+   "desc": "**Ort:** Zwischen Gerümpel neben einem Schild „LAND AVAILABLE“ an der Ecke Catalan Boulevard und Rialto Causeway.",
+   "title": "Kokainflamingo 95"
+  },
+  "1099579": {
+   "desc": "**Ort:** Direkt an der Haustür eines weißen Hauses an der Orchard Avenue.",
+   "title": "Kokainflamingo 96"
+  },
+  "1099580": {
+   "desc": "**Ort:** Neben dem Vogelbad im Vorgarten eines weißen Hauses an der Grace Avenue.",
+   "title": "Kokainflamingo 97"
+  },
+  "1099581": {
+   "desc": "**Ort:** An der Ecke eines Hauses direkt an der Straße US-9.",
+   "title": "Kokainflamingo 98"
+  },
+  "1099582": {
+   "desc": "**Ort:** Neben einem Münztelefon an der Südseite des Motels, direkt vor dem Büro.",
+   "title": "Kokainflamingo 99"
+  },
+  "1099583": {
+   "desc": "**Ort:** Bei einer blauen Plane in einem Bauwerk am Rand eines Feldes.",
+   "title": "Kokainflamingo 100"
+  },
+  "1099584": {
+   "desc": "**Ort:** Auf dem Dach eines gelben Hauses an der Gellhorn Avenue, neben dem Sofa.",
+   "title": "Kokainflamingo 101"
+  },
+  "1099585": {
+   "desc": "**Ort:** Vor einem abgelegenen weißen Gebäude mit vergittertem Fenster und vergitterter Tür.",
+   "title": "Kokainflamingo 102"
+  },
+  "1099586": {
+   "desc": "**Ort:** Im eingezäunten Vorgarten eines Hauses direkt an der SR-45.",
+   "title": "Kokainflamingo 103"
+  },
+  "1099587": {
+   "desc": "**Ort:** Ganz oben auf dem Belpoint Lighthouse.",
+   "title": "Kokainflamingo 104"
+  },
+  "1099588": {
+   "desc": "**Ort:** Im Vorgarten eines grünen Hauses an der Magnolia Road.",
+   "title": "Kokainflamingo 105"
+  },
+  "1099589": {
+   "desc": "**Ort:** Im Garten eines weißen Hauses mit amerikanischer Flagge an der Elm Street.",
+   "title": "Kokainflamingo 106"
+  },
+  "1099590": {
+   "desc": "**Ort:** Neben der Veranda eines beigen Hauses am Lakewood Way.",
+   "title": "Kokainflamingo 107"
+  },
+  "1099591": {
+   "desc": "**Ort:** Im straßenseitigen Grün eines Hauses an der Beaumont Avenue",
+   "title": "Kokainflamingo 108"
+  },
+  "1099592": {
+   "desc": "**Ort:** An einer zur Straße zeigenden Ecke eines braunen Bungalows an der Galerina Street",
+   "title": "Kokainflamingo 109"
+  },
+  "1099593": {
+   "desc": "**Ort:** Im Vorgarten eines mit Herzen geschmückten Bungalows an der SW 10th Avenue",
+   "title": "Kokainflamingo 110"
+  },
+  "1099594": {
+   "desc": "**Ort:** Steht neben einem Gerümpelhaufen im Gras zwischen SW 12th Avenue und SW 9th Avenue, direkt an einer Bushaltestelle.",
+   "title": "Kokainflamingo 111"
+  },
+  "1099595": {
+   "desc": "**Ort:** Im Vorgarten eines weißen Hauses an der Marina Vista Circle.",
+   "title": "Kokainflamingo 112"
+  },
+  "1099596": {
+   "desc": "**Ort:** Im Vorgarten eines orange-schwarzen Bungalows an der Bayside Drive.",
+   "title": "Kokainflamingo 113"
+  },
+  "1099597": {
+   "desc": "**Ort:** Auf dem oberen Laufgang eines Apartmenthauses an der Grape Street.",
+   "title": "Kokainflamingo 114"
+  },
+  "1099598": {
+   "desc": "**Ort:** Im Vorgarten eines weißen Hauses mit blauen Fensterläden an einer Abzweigung der Shorefront Avenue.",
+   "title": "Kokainflamingo 115"
+  },
+  "1099599": {
+   "desc": "**Ort:** Zwischen Sträuchern vor einem weißen Haus mit einem Max-Manhours-Banner davor.",
+   "title": "Kokainflamingo 116"
+  },
+  "1099600": {
+   "desc": "**Ort:** Steht an der Ecke eines Gebäudes mit grünem Bildschirm und einem Motivationsbanner.",
+   "title": "Kokainflamingo 117"
+  },
+  "1099601": {
+   "desc": "**Ort:** Im Vorgarten eines blassorangen Hauses an der Northbrook Drive.",
+   "title": "Kokainflamingo 118"
+  },
+  "1099602": {
+   "desc": "**Ort:** An der nordöstlichen Ecke des Hauses am östlichen Ende der Surfside Drive.",
+   "title": "Kokainflamingo 119"
+  },
+  "1099603": {
+   "desc": "**Ort:** Zwischen zwei Türen vor einem weißen Gebäude an der NW 9th Avenue.",
+   "title": "Kokainflamingo 120"
+  },
+  "1099604": {
+   "desc": "**Ort:** Neben einem Vogelbad im Vorgarten eines zweistöckigen blauen Hauses an der Sunset Drive.",
+   "title": "Kokainflamingo 121"
+  },
+  "1099605": {
+   "desc": "**Ort:** Im Vorgarten eines türkisfarbenen Bungalows an der Penny Bun Street",
+   "title": "Kokainflamingo 122"
+  },
+  "1099606": {
+   "desc": "**Ort:** Vor zwei weißen Bungalows an der SW 10th Ave, gegenüber einer Bushaltestelle.",
+   "title": "Kokainflamingo 123"
+  },
+  "1099607": {
+   "desc": "**Ort:** Liegt zwischen zwei Palmen, die man kurz nach dem Abbiegen von der Hauptstraße erreicht.",
+   "title": "Kokainflamingo 124"
+  },
+  "1099608": {
+   "desc": "**Ort:** Steht oben auf der kleinen Gruppe von Wasserfällen.",
+   "title": "Kokainflamingo 125"
+  },
+  "1099708": {
+   "desc": "**Ort:** In der Mitte des gespaltenen Wracks des Segelschiffs („Wrecked Sailing Ship“)",
+   "title": "Meteorit 001"
+  },
+  "1099709": {
+   "desc": "**Ort:** In der Kabine des versunkenen Fischerboots („The Submerged Fishing Boat“)",
+   "title": "Meteorit 002"
+  },
+  "1099710": {
+   "desc": "**Ort:** Unter der versunkenen Yacht („Sunken Yacht“)",
+   "title": "Meteorit 003"
+  },
+  "1099711": {
+   "desc": "**Ort:** Unter dem Segelbootwrack („Sailboat Wreck“)",
+   "title": "Meteorit 004"
+  },
+  "1099712": {
+   "desc": "**Ort:** Unter dem alten Schiffswrack („The Old Shipwreck“)",
+   "title": "Meteorit 005"
+  },
+  "1099713": {
+   "desc": "**Ort:** Unter dem Rumpf des versunkenen Fischkutters („Sunken Fishing Vessel“)",
+   "title": "Meteorit 006"
+  },
+  "1099714": {
+   "desc": "**Ort:** Im versunkenen Frachter („Sunken Freighter“), erreichbar durch den Spalt in der Mitte des Rumpfes",
+   "title": "Meteorit 007"
+  },
+  "1099715": {
+   "desc": "**Ort:** Unter dem Rumpf des Wracks des U-Boots („Wrecked Submarine“).",
+   "title": "Meteorit 008"
+  },
+  "1099716": {
+   "desc": "**Ort:** Im Heck des versunkenen Kampfflugzeugs („Sunken Fighter Plane“) eingeklemmt",
+   "title": "Meteorit 009"
+  },
+  "1099717": {
+   "desc": "**Ort:** Im Cockpit des versunkenen Passagierjets („Sunken Passenger Jet“) eingeklemmt",
+   "title": "Meteorit 010"
+  },
+  "1099718": {
+   "desc": "**Ort:** Im versunkenen Hubschrauber („Sunken Helicopter“)",
+   "title": "Meteorit 011"
+  },
+  "1099719": {
+   "desc": "**Ort:** Im Rumpf des abgestürzten Privatjets („Downed Private Jet“)",
+   "title": "Meteorit 012"
+  },
+  "1099720": {
+   "desc": "**Ort:** Liegt neben einer Anemone nahe einem Haikäfig mit einem Hai und einem Mann darin.",
+   "title": "Meteorit 013"
+  },
+  "1099721": {
+   "desc": "**Ort:** Liegt in einer Mulde einer großen Felsformation.",
+   "title": "Meteorit 014"
+  },
+  "1099722": {
+   "desc": "**Ort:** An der Seite der Felswand vor einem leichten Abfall, der über dem felsigen Meeresboden darunter überhängt",
+   "title": "Meteorit 015"
+  },
+  "1099723": {
+   "desc": "**Ort:** Unter einem großen Riffstein mit Korallen von oben bis unten an einem abfallenden Hang",
+   "title": "Meteorit 016"
+  },
+  "1099724": {
+   "desc": "**Ort:** Südwestlich der Coral Farm. Direkt unter einer grünen Kegeltonne in der Nische eines Korallenriffsteins",
+   "title": "Meteorit 017"
+  },
+  "1099725": {
+   "desc": "**Ort:** In einem Hain aus Riffsteinen.",
+   "title": "Meteorit 018"
+  },
+  "1099726": {
+   "desc": "**Ort:** Unter einem Riffstein, der wie eine Welle aussieht, mit dem Meteoriten darin.",
+   "title": "Meteorit 019"
+  },
+  "1099727": {
+   "desc": "**Ort:** In der Nähe einer roten Boje. Unter einer großen Muschel auf einem Riffstein entlang eines Grabens.",
+   "title": "Meteorit 020"
+  },
+  "1099728": {
+   "desc": "**Ort:** Vor dem Strand von Bobcat Bight. In einem ruhigen Graben in einer Anemonengruppe.",
+   "title": "Meteorit 021"
+  },
+  "1099729": {
+   "desc": "**Ort:** Näher am Bobcat Bight Key, aber noch innerhalb der Belpoint-Region. In einem ziemlich tiefen felsigen Riffgraben, in dem ein großer Stein auf dem Meeresboden eine kleine Stufe nach unten bildet.",
+   "title": "Meteorit 022"
+  },
+  "1099730": {
+   "desc": "**Ort:** In einem großen Graben in der Belpoint-Region näher an Bobcat Bight. Es gibt mehrere überbrückende Riffsteinformationen. Dieser Meteorit liegt unter einer nördlichen Brücke auf der Nordseite, nahe einem weiteren Meteoriten, etwa 25 bis 50 Meter nördlich von diesem.",
+   "title": "Meteorit 023"
+  },
+  "1099731": {
+   "desc": "**Ort:** In der Nähe der südwestlichen Ecke der Belpoint-Region. In einem felsigen Riffbereich in einem Graben nördlich einer Brückenformation.",
+   "title": "Meteorit 024"
+  },
+  "1099732": {
+   "desc": "**Ort:** Neben dem Kadaver am Bobcat Key im flachen Wasser.",
+   "title": "Meteorit 025"
+  },
+  "1099733": {
+   "desc": "**Ort:** In etwas, das einem Krater in einem sonst ziemlich flachen Meeresboden ähnelt.",
+   "title": "Meteorit 026"
+  },
+  "1099734": {
+   "desc": "**Ort:** Unter einer grünen Boje an der Oberfläche und umgeben von Riffsteinen darunter.",
+   "title": "Meteorit 027"
+  },
+  "1099735": {
+   "desc": "**Ort:** Unter der ersten großen Riffsteinformation an der abfallenden Seite eines Grabens mit gleichmäßigem Gefälle.",
+   "title": "Meteorit 028"
+  },
+  "1099736": {
+   "desc": "**Ort:** In einer Nische an der Ostseite einer riesigen Korallenriffformation",
+   "title": "Meteorit 029"
+  },
+  "1099737": {
+   "desc": "**Ort:** Auf dem Meeresboden zwischen zwei großen, weitläufigen Korallenriffformationen. Am Südende liegt die deutlich größere Formation Richtung Süden und Südosten. Oben auf dieser Formation ist eine Lücke, in der der Meteorit liegt, und nördlich davon ein kleinerer Riffstein.",
+   "title": "Meteorit 030"
+  },
+  "1099738": {
+   "desc": "**Ort:** An einem Stein an einem Hang, der bergab läuft und dann abrupt abfällt. Der Meteorit liegt in einer Kolonie von Anemonen.",
+   "title": "Meteorit 031"
+  },
+  "1099739": {
+   "desc": "**Ort:** Direkt auf einem Felsvorsprung vor einem Abfall nach Norden und Osten.",
+   "title": "Meteorit 032"
+  },
+  "1099740": {
+   "desc": "**Ort:** Direkt an einem Felsvorsprung nahe einem unmittelbaren Abfall von Nordwesten nach Südosten. Liegt neben einer Muschel.",
+   "title": "Meteorit 033"
+  },
+  "1099741": {
+   "desc": "**Ort:** Blick nach Südwesten und hinunter in ein Becken. Unten gibt es eine enge Höhle, in die du tauchen musst, dort liegt der Meteorit.",
+   "title": "Meteorit 034"
+  },
+  "1099742": {
+   "desc": "**Ort:** Blick nach Norden unter ein paar aufgetürmte Riffsteine, die nach Nordwesten unter einem Überhang an einem flachen Graben verlaufen.",
+   "title": "Meteorit 035"
+  },
+  "1099743": {
+   "desc": "**Ort:** Unter einem überhängenden Stein an einem Abhang, der in eine Senke mit Anemonen auf dem Meeresboden mündet.",
+   "title": "Meteorit 036"
+  },
+  "1099744": {
+   "desc": "**Ort:** Unter einem überhängenden Stein, der diese Riffsteinformation abschließt. Der Fundort ist durch eine Seeigelkolonie darüber und eine einzelne Anemone oben auf dem Stein markiert.",
+   "title": "Meteorit 037"
+  },
+  "1099745": {
+   "desc": "**Ort:** An einem Hang, der von Westen nach Osten in den Abgrund führt. Der Meteorit liegt auf der 3. und tiefsten stufenartigen Felsstufe am Hang.",
+   "title": "Meteorit 038"
+  },
+  "1099746": {
+   "desc": "**Ort:** An einem Riffsteinsims mit Blick auf einen mäßigen Abfall nach Westen.",
+   "title": "Meteorit 039"
+  },
+  "1099747": {
+   "desc": "**Ort:** In einem kleinen Graben in einem felsigeren Bereich des Meeresbodens liegt der Meteorit neben einem finnenartig aufragenden Stein in einem Anemonenfeld.",
+   "title": "Meteorit 040"
+  },
+  "1099748": {
+   "desc": "**Ort:** Eingeklemmt zwischen zwei von drei dicht beieinanderliegenden großen Riffsteinformationen",
+   "title": "Meteorit 041"
+  },
+  "1099749": {
+   "desc": "**Ort:** In einer Höhlung unter einem riesigen Riffstein",
+   "title": "Meteorit 042"
+  },
+  "1099750": {
+   "desc": "**Ort:** An einem Tal, das sich in drei Richtungen kreuzt, mit einem großen Felsbrocken in der Mitte eines der Täler.",
+   "title": "Meteorit 043"
+  },
+  "1099751": {
+   "desc": "**Ort:** Unter einer überhängenden Gesteinsschicht in einem breiten Talboden.",
+   "title": "Meteorit 044"
+  },
+  "1099752": {
+   "desc": "**Ort:** Unter einem vorstehenden Überhang einer sehr großen Riffsteinschicht an einem breiten Talboden im Meer.",
+   "title": "Meteorit 045"
+  },
+  "1099753": {
+   "desc": "**Ort:** An einer felsigen Wand, die in einen steilen Abfall übergeht, und von oben ragt eine hoch aufragende Riffsteinformation.",
+   "title": "Meteorit 046"
+  },
+  "1099754": {
+   "desc": "**Ort:** An der Seite eines hervorstehenden Riffsteins, an einem angrenzenden Grabenhang, der in die Tiefe stürzt.",
+   "title": "Meteorit 047"
+  },
+  "1099755": {
+   "desc": "**Ort:** An einem abfallenden Riffhang auf einem nach oben ragenden Stein, der mit bunten Anemonen bewachsen ist, mit zwei Muscheln in der Nähe des Meteoriten. Neben einem abfallenden Graben.",
+   "title": "Meteorit 048"
+  },
+  "1099756": {
+   "desc": "**Ort:** Auf einem Seetangfeld auf einer vorspringenden Formation an einem Hang.",
+   "title": "Meteorit 049"
+  },
+  "1099757": {
+   "desc": "**Ort:** An der Seite der Korallenwand am Abfall.",
+   "title": "Meteorit 050"
+  },
+  "1099758": {
+   "desc": "**Ort:** Unter einem großen Riffstein im flacheren offenen Wasser. Dieser Stein liegt am Anfang eines Grabens. Haie lauern in der Nähe.",
+   "title": "Meteorit 051"
+  },
+  "1099759": {
+   "desc": "**Ort:** In einer vertieften Mulde im Riffsteinboden neben dem abfallenden Graben.",
+   "title": "Meteorit 052"
+  },
+  "1099760": {
+   "desc": "**Ort:** Sitzt in einer Riffsteinmulde am Kopf eines breiten, abfallenden Hangs.",
+   "title": "Meteorit 053"
+  },
+  "1099761": {
+   "desc": "**Ort:** Unter einem überhängenden Riffsteinsims kurz vor einem abfallenden Hang.",
+   "title": "Meteorit 054"
+  },
+  "1099762": {
+   "desc": "**Ort:** Am Rand des Riffs vor dem Abfall, markiert durch zwei weiße Steine.",
+   "title": "Meteorit 055"
+  },
+  "1099763": {
+   "desc": "**Ort:** Am Fuß eines Hangs, auf zerklüfteten Felsen, die tiefer in den Graben abfallen.",
+   "title": "Meteorit 056"
+  },
+  "1099764": {
+   "desc": "**Ort:** Am Rand eines Felsvorsprungs, der tief ins Becken abfällt",
+   "title": "Meteorit 057"
+  },
+  "1099765": {
+   "desc": "**Ort:** Am Rand des Riffs vor einem steilen Hang ins Becken.",
+   "title": "Meteorit 058"
+  },
+  "1099766": {
+   "desc": "**Ort:** In einer Anemonenkolonie am Abstieg des felsigen Riffs ins Becken.",
+   "title": "Meteorit 059"
+  },
+  "1099767": {
+   "desc": "**Ort:** In einem kleinen Höhlensystem abseits eines weiteren Durchgangs, der ins Becken hinabführt.",
+   "title": "Meteorit 060"
+  },
+  "1099768": {
+   "desc": "**Ort:** Unter einer Unterwasserbrückenformation.",
+   "title": "Meteorit 061"
+  },
+  "1099769": {
+   "desc": "**Ort:** Mitten in einem Korallenriff dicht über dem Meeresboden",
+   "title": "Meteorit 062"
+  },
+  "1099770": {
+   "desc": "**Ort:** Tauch ins Becken und unter eine Unterwasserbrückenformation, eingeklemmt in der untersten Spalte.",
+   "title": "Meteorit 063"
+  },
+  "1099771": {
+   "desc": "**Ort:** Im flachen Wasser in der Nähe des Kadavers in Capri Sound im Seegras liegend.",
+   "title": "Meteorit 064"
+  },
+  "1099772": {
+   "desc": "**Ort:** An einer kleinen Riffsteinformation auf einer großen Riffsteinformation in trübem grünem Wasser",
+   "title": "Meteorit 065"
+  },
+  "1099773": {
+   "desc": "**Ort:** Unter einem Überhang einer Riffsteinformation an einem kleinen gewundenen Tal.",
+   "title": "Meteorit 066"
+  },
+  "1099774": {
+   "desc": "**Ort:** In einer Mulde im Felsboden an einem flachen Meeresgraben, der sich wie ein Tal windet.",
+   "title": "Meteorit 067"
+  },
+  "1099775": {
+   "desc": "**Ort:** Liegt in mehreren Seeanemonen zwischen sanft gewellten Riffsteinen in trübem grünem Wasser",
+   "title": "Meteorit 068"
+  },
+  "1099776": {
+   "desc": "**Ort:** In einem felsigen Tal, tief unter einer überhängenden Riffsteinformation mit einer Meeresbodenstufe darauf.",
+   "title": "Meteorit 069"
+  },
+  "1099777": {
+   "desc": "**Ort:** In einer V-förmigen Spalte einer Riffsteinformation, die sich zu einem gewundenen felsigen Talboden unter einer überhängenden Felswand öffnet.",
+   "title": "Meteorit 070"
+  },
+  "1099778": {
+   "desc": "**Ort:** An einer Riffwand in einem breiten Tal mit verstreuten Steinen am Meeresboden",
+   "title": "Meteorit 071"
+  },
+  "1099779": {
+   "desc": "**Ort:** Im Tal an einem Hang in flachem, trübem Wasser an einem Stein und Seegras.",
+   "title": "Meteorit 072"
+  },
+  "1099780": {
+   "desc": "**Ort:** Auf dem Beckenboden zwischen einer Anemonenkolonie",
+   "title": "Meteorit 074"
+  },
+  "1099781": {
+   "desc": "**Ort:** Einen Hang hinunter, der an die Wand eines Riffsockels stößt. Der Meteorit liegt an der Wand und nahe einer Riffsteinformation, die am Hang hervorragt.",
+   "title": "Meteorit 075"
+  },
+  "1099782": {
+   "desc": "**Ort:** Tauch ins Becken hinab und bewege dich durch die Spalten.",
+   "title": "Meteorit 076"
+  },
+  "1099783": {
+   "desc": "**Ort:** Tauch tief ins Becken, du findest ihn an der Seite einer Riffsteinformation.",
+   "title": "Meteorit 077"
+  },
+  "1099784": {
+   "desc": "**Ort:** Tauch tief in die Dunkelheit und finde diesen Meteoriten auf dem Meeresboden in einer Riesenmuschel.",
+   "title": "Meteorit 078"
+  },
+  "1099785": {
+   "desc": "**Ort:** An einem gleichmäßigen Gefälle ins tiefe Becken der Bucht, in der Nähe einiger größerer Steine.",
+   "title": "Meteorit 079"
+  },
+  "1099786": {
+   "desc": "**Ort:** Tief im dunklen Wasser unter einer überhängenden Felswand zu finden, die einem Maul voller Seepockenzähne ähnelt.",
+   "title": "Meteorit 080"
+  },
+  "1099787": {
+   "desc": "**Ort:** An einem Talgraben in der Nähe eines Lochs in der Felswand",
+   "title": "Meteorit 081"
+  },
+  "1099788": {
+   "desc": "**Ort:** Auf einer Strandinsel unter einem Campingstuhl und einigen anderen Gegenständen.",
+   "title": "Meteorit 082"
+  },
+  "1099789": {
+   "desc": "**Ort:** Am Strand zwischen Blumen und Wellen.",
+   "title": "Meteorit 083"
+  },
+  "1099790": {
+   "desc": "**Ort:** Am Strand zwischen Felsen und anbrandenden Wellen",
+   "title": "Meteorit 084"
+  },
+  "1099791": {
+   "desc": "**Ort:** Unter der Brücke",
+   "title": "Meteorit 085"
+  },
+  "1099792": {
+   "desc": "**Ort:** Am Ufer zwischen Unrat und einem kantigen Stein.",
+   "title": "Meteorit 086"
+  },
+  "1099793": {
+   "desc": "**Ort:** Am Strand zwischen Felsen und Wellen zu finden.",
+   "title": "Meteorit 087"
+  },
+  "1099794": {
+   "desc": "**Ort:** Auf einem großen Stück Treibholz am Fluss",
+   "title": "Meteorit 088"
+  },
+  "1099795": {
+   "desc": "**Ort:** In den Gezeitentümpeln am Ufer",
+   "title": "Meteorit 089"
+  },
+  "1099796": {
+   "desc": "**Ort:** In den Gezeitentümpeln voller Seetang",
+   "title": "Meteorit 090"
+  },
+  "1099797": {
+   "desc": "**Ort:** Versteckt in einem Betonrohr mit einem Gartenzwerg.",
+   "title": "Meteorit 091"
+  },
+  "1099798": {
+   "desc": "**Ort:** An den Uferfelsen und Wellen.",
+   "title": "Meteorit 092"
+  },
+  "1099799": {
+   "desc": "**Ort:** Unter dem Bett in einer Garage.",
+   "title": "Meteorit 093"
+  },
+  "1099800": {
+   "desc": "**Ort:** Unter einer Veranda mit einem Gartenzwerg.",
+   "title": "Meteorit 094"
+  },
+  "1099801": {
+   "desc": "**Ort:** Auf einer Raketenstufe am Hang",
+   "title": "Meteorit 095"
+  },
+  "1099802": {
+   "desc": "**Ort:** Neben Trümmern auf einer Insel",
+   "title": "Meteorit 096"
+  },
+  "1099803": {
+   "desc": "**Ort:** Unter einem Trümmerteil",
+   "title": "Meteorit 097"
+  },
+  "1099804": {
+   "desc": "**Ort:** Auf einem großen Felsen auf einer Insel",
+   "title": "Meteorit 098"
+  },
+  "1099805": {
+   "desc": "**Ort:** Unter dem Leuchtturm am Wasserrand",
+   "title": "Meteorit 099"
+  },
+  "1099806": {
+   "desc": "**Ort:** Unter einem großen Stück Treibholz.",
+   "title": "Meteorit 100"
+  },
+  "1099807": {
+   "desc": "**Ort:** An einem seetangbedeckten Strand in einem vom Gezeitenwasser zurückgelassenen Tümpel",
+   "title": "Meteorit 101"
+  },
+  "1099808": {
+   "desc": "**Ort:** Am Strand in einem Haufen Seetang in der Nähe eines Kadavers",
+   "title": "Meteorit 102"
+  },
+  "1099809": {
+   "desc": "**Ort:** Am Strand zwischen Sand und Felsen",
+   "title": "Meteorit 103"
+  },
+  "1099810": {
+   "desc": "**Ort:** Unter dem Steg in der Nähe eines Gartenzwergs",
+   "title": "Meteorit 104"
+  },
+  "1099811": {
+   "desc": "**Ort:** Am Strand unter der Wurzel des Treibholzes.",
+   "title": "Meteorit 105"
+  },
+  "1099812": {
+   "desc": "**Ort:** Am Inselstrand im Gewirr aus Treibholz",
+   "title": "Meteorit 106"
+  },
+  "1099813": {
+   "desc": "**Ort:** Unter dem Steg der Austernbar neben einem Gartenzwerg",
+   "title": "Meteorit 107"
+  },
+  "1099814": {
+   "desc": "**Ort:** Im Unterwasserhabitat auf der Theke",
+   "title": "Meteorit 108"
+  },
+  "1099815": {
+   "desc": "**Ort:** Am Strand unter einem großen Stück Treibholz.",
+   "title": "Meteorit 109"
+  },
+  "1099816": {
+   "desc": "**Ort:** Am seetangübersäten Strand in der Nähe einer Kiste und anderer Gegenstände.",
+   "title": "Meteorit 110"
+  },
+  "1099817": {
+   "desc": "**Ort:** Am Strand in den Wellen, mit etwas Müll in der Nähe",
+   "title": "Meteorit 111"
+  },
+  "1099818": {
+   "desc": "**Ort:** Oben auf dem Eingang des Eisenbahntunnels in der Nähe eines Steinhaufens",
+   "title": "Meteorit 112"
+  },
+  "1099819": {
+   "desc": "**Ort:** Unter dem Bogen und an der Ecke der Eisenbahnbrücke",
+   "title": "Meteorit 113"
+  },
+  "1099820": {
+   "desc": "**Ort:** Am Rand eines Teichs an der Bahnstrecke",
+   "title": "Meteorit 114"
+  },
+  "1099821": {
+   "desc": "**Ort:** Am Rand eines Teichs in der Nähe der Bahngleise",
+   "title": "Meteorit 115"
+  },
+  "1099822": {
+   "desc": "**Ort:** In der Nähe gestapelter Balancesteine in einer Pfütze",
+   "title": "Meteorit 116"
+  },
+  "1099823": {
+   "desc": "**Ort:** Am Rand eines Teichs entlang der Waldstraße",
+   "title": "Meteorit 117"
+  },
+  "1099824": {
+   "desc": "**Ort:** Unter einem Felsbrocken, am Rand eines Teichs entlang der Waldstraße",
+   "title": "Meteorit 118"
+  },
+  "1099825": {
+   "desc": "**Ort:** Am oberen Rand eines Teichs neben einem Felsbrocken",
+   "title": "Meteorit 119"
+  },
+  "1099826": {
+   "desc": "**Ort:** Oben auf einem Berg neben einem Becken im Stein",
+   "title": "Meteorit 120"
+  },
+  "1099827": {
+   "desc": "**Ort:** Oben auf einem Berg in einem Spalt neben einem großen Teich im Gestein des Berges",
+   "title": "Meteorit 121"
+  },
+  "1099828": {
+   "desc": "**Ort:** Im Wasserrad an einem Bach auf einem Bauernhof verfangen. Es ist einer von zwei an dieser Stelle.",
+   "title": "Meteorit 122"
+  },
+  "1099829": {
+   "desc": "**Ort:** Im Wasserrad an einem Bach auf einem Bauernhof verfangen. Es ist einer von zwei an dieser Stelle.",
+   "title": "Meteorit 123"
+  },
+  "1099830": {
+   "desc": "**Ort:** An einem reißenden Bach zwischen zwei Steinen eingeklemmt",
+   "title": "Meteorit 126"
+  },
+  "1099831": {
+   "desc": "**Ort:** Hinter einem Wasserfall flussaufwärts der Fußgängerbrücken",
+   "title": "Meteorit 125"
+  },
+  "1099832": {
+   "desc": "**Ort:** In der Nähe eines Feuerwachturms neben einem Teich an der Felsseite",
+   "title": "Meteorit 124"
+  },
+  "1099833": {
+   "desc": "**Ort:** In einem Brunnen unter einer Glocke in einem Amphitheater",
+   "title": "Meteorit 128"
+  },
+  "1099834": {
+   "desc": "**Ort:** Unter einer Brücke an einem ihrer Stützpfeiler",
+   "title": "Meteorit 127"
+  },
+  "1099835": {
+   "desc": "**Ort:** Auf einem Pfad mit Blick auf den Dawson Dam, unter einem Felsbrocken",
+   "title": "Meteorit 129"
+  },
+  "1099836": {
+   "desc": "**Ort:** Am Wasserrand in der Nähe der verfallenen Brücke",
+   "title": "Meteorit 130"
+  },
+  "1099837": {
+   "desc": "**Ort:** Im schnell fließenden Wasser des Bachs unterhalb der Brücke",
+   "title": "Meteorit 131"
+  },
+  "1099838": {
+   "desc": "**Ort:** In einem schrumpeligen Loch im Riffstein. Südlich davon gibt es einen Abfall.",
+   "title": "Meteorit 132"
+  },
+  "1099839": {
+   "desc": "**Ort:** Tief unten an der Riffwand des Abhangs.",
+   "title": "Meteorit 133"
+  },
+  "1099840": {
+   "desc": "**Ort:** Auf einer Riffsteinformation am Ende des Sandbodens vor dem Abstieg ins Becken.",
+   "title": "Meteorit 134"
+  },
+  "1099841": {
+   "desc": "**Ort:** Unter dem Überhang eines massiven, blockartigen Riffsteins, der oben durch einen einzelnen Seetangstrang markiert ist.",
+   "title": "Meteorit 135"
+  },
+  "1099842": {
+   "desc": "**Ort:** An der Riffsteinwand auf einem kleinen Vorsprung mit Blick auf das Becken.",
+   "title": "Meteorit 136"
+  },
+  "1099843": {
+   "desc": "**Ort:** An dem gleichmäßig abfallenden Hang kurz vor einer stufenartigen Formation im Riff.",
+   "title": "Meteorit 137"
+  },
+  "1099844": {
+   "desc": "**Ort:** Im Becken an einer engen Stelle neben einer Muschel",
+   "title": "Meteorit 138"
+  },
+  "1099845": {
+   "desc": "**Ort:** Auf dem Beckenboden unter einer vorstehenden Felsformation.",
+   "title": "Meteorit 139"
+  },
+  "1099846": {
+   "desc": "**Ort:** Im Beckengang in einer Gruppe von Anemonen",
+   "title": "Meteorit 140"
+  },
+  "1099847": {
+   "desc": "**Ort:** Am Boden des Beckens durch eine Spalte am Grund, oder von oben in eine Art Grube kommend",
+   "title": "Meteorit 141"
+  },
+  "1099848": {
+   "desc": "**Ort:** Zwischen zwei Felsformationen, die vom sandigen oberen Sockel hinunter in tiefere Gründe führen.",
+   "title": "Meteorit 142"
+  },
+  "1099849": {
+   "desc": "**Ort:** In einer Spalte, den gleichmäßigen Hang hinunter und in einer Spur aus Anemonen.",
+   "title": "Meteorit 143"
+  },
+  "1099850": {
+   "desc": "**Ort:** In der Nische einer Brückenformation im Riffstein.",
+   "title": "Meteorit 144"
+  },
+  "1099851": {
+   "desc": "**Ort:** Auf felsigem, welligem Meeresboden, oben auf einer welligen Riffformation über einem gewundenen kleinen Becken, zwischen einem Zebrastein und einer Riesenmuschel",
+   "title": "Meteorit 145"
+  },
+  "1099852": {
+   "desc": "**Ort:** Am Hang, der vom Felssteg hinunterführt. In der Nähe eines langen Vorsprungs und einer kraterartigen Senke.",
+   "title": "Meteorit 146"
+  },
+  "1099853": {
+   "desc": "**Ort:** Am Rand eines kleinen Abfalls vom oberen Meeresbodensockel.",
+   "title": "Meteorit 147"
+  },
+  "1099854": {
+   "desc": "**Ort:** An der Riffsteinwand in der Nähe der Kraken-Skulptur, am Kopf eines Grabens, der direkt in den tieferen Ozean hinabführt.",
+   "title": "Meteorit 148"
+  },
+  "1099855": {
+   "desc": "**Ort:** Am Fuß einer Felswand, unter einem Überhang an einem steilen Hang, der tiefer führt.",
+   "title": "Meteorit 149"
+  },
+  "1099856": {
+   "desc": "**Ort:** Auf dem ersten Absatz aus zerklüftetem Riffstein, nachdem der Sockel abfällt und sich absenkt.",
+   "title": "Meteorit 150"
+  },
+  "1099857": {
+   "desc": "**Ort:** Am Ende eines Korallenriffs, mit einem Hang, der tiefer hinabführt.",
+   "title": "Meteorit 151"
+  },
+  "1099858": {
+   "desc": "**Ort:** Auf einer Riffformation, flankiert von zwei Gräben, die in die Tiefe abfallen",
+   "title": "Meteorit 152"
+  },
+  "1099859": {
+   "desc": "**Ort:** Unter einer Statue, als hätten sie sie fallen lassen wie eine heiße Kartoffel, aber sie ist nicht heiß, weil die Statuen gefroren sind.",
+   "title": "Meteorit 153"
+  },
+  "1099860": {
+   "desc": "**Ort:** In einem Seegrasfeld auf offenem, ruhigem Meeresboden",
+   "title": "Meteorit 154"
+  },
+  "1099861": {
+   "desc": "**Ort:** Auf einem ruhigen Meeresboden in einem windigen Seegrasfeld.",
+   "title": "Meteorit 155"
+  },
+  "1099862": {
+   "desc": "**Ort:** In einer Höhlung zwischen zerklüfteten Riffformationen.",
+   "title": "Meteorit 156"
+  },
+  "1099863": {
+   "desc": "**Ort:** Eine enge, dunkle Spalte hinunter, entlang eines kugelförmigen Riffsteins, der vom oberen Meeresbodensockel abgeht.",
+   "title": "Meteorit 157"
+  },
+  "1099864": {
+   "desc": "**Ort:** Auf dem oberen Meeresbodensockel auf dem Riffstein vor dem Abfall",
+   "title": "Meteorit 158"
+  },
+  "1099865": {
+   "desc": "**Ort:** Auf den Riffsteinen in einer flachen Spalte unterhalb der wissenschaftlichen Forschungseinrichtung",
+   "title": "Meteorit 159"
+  },
+  "1099866": {
+   "desc": "**Ort:** Am Rand des Riffs, unterhalb des ruhigeren Meeresbodens.",
+   "title": "Meteorit 160"
+  },
+  "1099867": {
+   "desc": "**Ort:** In einer dreieckigen Höhlung im Sockelboden eines überhängenden Riffs an einem Beckengraben",
+   "title": "Meteorit 073"
+  },
+  "1099868": {
+   "desc": "**Ort:** An der Seite einer Unterwasserklippe auf einem kleinen Vorsprung südöstlich von Key Lento in der Nähe einer gelben Boje",
+   "title": "Meteorit 161"
+  },
+  "1099869": {
+   "desc": "**Ort:** In einem kleinen Krater im Meeresboden unter Wasser vor der Südostküste von Key Lento",
+   "title": "Meteorit 162"
+  },
+  "1099870": {
+   "desc": "**Ort:** Auf einem kleinen Blumenvorsprung unter Wasser vor der Ostküste von Ocean Beach",
+   "title": "Meteorit 163"
+  },
+  "1099871": {
+   "desc": "**Ort:** Auf einem kleinen Klippenvorsprung unter Wasser vor der Südostküste von Ocean Beach",
+   "title": "Meteorit 164"
+  },
+  "1099872": {
+   "desc": "**Ort:** In einer kleinen Spalte im Meeresboden an der Ostseite der Sandbars südlich von Draper Bay eingeklemmt",
+   "title": "Meteorit 165"
+  },
+  "1099873": {
+   "desc": "**Ort:** Auf einem flachen Vorsprung einer Sandbank zwischen den Sandbars und der südwestlichen Insel in der Draper Bay",
+   "title": "Meteorit 166"
+  },
+  "1099874": {
+   "desc": "**Ort:** Auf einem großen Stein unter Wasser neben einer Muschel zwischen den Sandbars und Draper Bay",
+   "title": "Meteorit 167"
+  },
+  "1099875": {
+   "title": "Meteorit 168"
+  },
+  "1099876": {
+   "desc": "**Ort:** In einer kleinen Unterwasserhöhle, erreichbar durch eine Spalte in einem Felsen westlich der Crude Islands. Direkt westlich des Hubschrauberlandeplatzes.",
+   "title": "Meteorit 169"
+  },
+  "1099877": {
+   "desc": "**Ort:** Unter einem flachen Felsvorsprung in einer kleinen Spalte unter Wasser zwischen den Sandbars und den Crude Islands eingeklemmt",
+   "title": "Meteorit 170"
+  },
+  "1099878": {
+   "desc": "**Ort:** Unter einem flachen Felsvorsprung in einer kleinen Spalte unter Wasser zwischen den Sandbars und den Crude Islands eingeklemmt",
+   "title": "Meteorit 171"
+  },
+  "1099879": {
+   "desc": "**Ort:** Auf einem flachen Vorsprung unter Wasser zwischen den Sandbars und den Crude Islands",
+   "title": "Meteorit 172"
+  },
+  "1099880": {
+   "desc": "**Ort:** Auf einem Vorsprung in einer kleinen Spalte eingeklemmt, direkt vor der Küste von Millport",
+   "title": "Meteorit 173"
+  },
+  "1099881": {
+   "desc": "**Ort:** Auf dem Boden unter Wasser neben einem vergrabenen Schiffscontainer nahe dem Ufer von Millport",
+   "title": "Meteorit 174"
+  },
+  "1099882": {
+   "desc": "**Ort:** Vor der Küste von East Lummox County, auf einem flachen Vorsprung zwischen einer großen Muschel und einer Felswand unter einem felsigen Überhang.",
+   "title": "Meteorit 175"
+  },
+  "1099883": {
+   "title": "Meteorit 176"
+  },
+  "1099884": {
+   "title": "Meteorit 177"
+  },
+  "1099885": {
+   "title": "Meteorit 178"
+  },
+  "1099886": {
+   "desc": "**Ort:** Nordöstlich vor der Südküste der Hauptinsel der Zephyr Islands, in der Nähe einer grünen Boje. Der Meteorit liegt unten über dem Rand des Riffsteins, in einer Mulde einer Stufe nach unten.",
+   "title": "Meteorit 179"
+  },
+  "1099887": {
+   "desc": "**Ort:** Wo der Meeresboden abzufallen beginnt, stehen zwei große Riffsteinformationen. Sieh dir die größere Formation direkt vor dem Abfall an. Der Meteorit liegt unter einem Überhang in einer Höhlung.",
+   "title": "Meteorit 180"
+  },
+  "1099888": {
+   "title": "Meteorit 181"
+  },
+  "1099889": {
+   "title": "Meteorit 182"
+  },
+  "1099890": {
+   "desc": "**Ort:** Tauch unter die große gelbe Bojenplattform. Im Unterwasser-Forschungslabor von Burg auf der Werkbank.",
+   "title": "Meteorit 183"
+  },
+  "1099891": {
+   "title": "Meteorit 184"
+  },
+  "1099892": {
+   "desc": "**Ort:** Auf der nördlichen Insel von Little Hardin Island, nordwestlich des quadratischen Steingebäudes. Der Meteorit ist an die Felsen gespült worden.",
+   "title": "Meteorit 185"
+  },
+  "1099893": {
+   "desc": "**Ort:** Am Nordende und auf der Ostseite von Little Hardin Island. Der Meteorit liegt auf der Südseite des kleinen Stegs, auf dem Sand und an den Felsen.",
+   "title": "Meteorit 186"
+  },
+  "1099894": {
+   "desc": "**Ort: Am Südende des Westufers von Little Hardin Island, angespült unter einem großen Stück Treibholz.**",
+   "title": "Meteorit 187"
+  },
+  "1099895": {
+   "desc": "**Ort:** Auf der nordwestlichen Küsteninsel von Draper Island. Der Meteorit ist am felsigen Strand angespült worden.",
+   "title": "Meteorit 188"
+  },
+  "1099896": {
+   "desc": "**Ort:** Vor der Ostküste von Key Lento, am südlichen Ende einer Sandbank. Der Meteorit liegt am Ende eines Treibholzstamms.",
+   "title": "Meteorit 189"
+  },
+  "1099897": {
+   "desc": "**Ort:** Am südlichen Ende der Sandbank gegenüber von Kentons Laden. Der Meteorit liegt am Strand am Fuß eines Baums.",
+   "title": "Meteorit 190"
+  },
+  "1099898": {
+   "desc": "**Ort:** Zwischen den Mangroven in den Permit Keys.",
+   "title": "Meteorit 191"
+  },
+  "1099899": {
+   "desc": "**Ort:** In den Gezeitentümpeln am Südende der Sandbank der Permit Keys.",
+   "title": "Meteorit 192"
+  },
+  "1099900": {
+   "desc": "**Ort:** Am Strand, in der Nähe eines Kadavers und unter einem Baum.",
+   "title": "Meteorit 193"
+  },
+  "1099901": {
+   "desc": "**Ort:** Am Südweststrand des Permit Key, der Southwind am nächsten liegt, an einem umgekippten Dingi.",
+   "title": "Meteorit 194"
+  },
+  "1099902": {
+   "desc": "**Ort:** Am Strand des südwestlichen Permit Key. Der Meteorit liegt in den Wellen.",
+   "title": "Meteorit 195"
+  },
+  "1099903": {
+   "desc": "**Ort:** Direkt am Strand von Bobcat Key unter einem großen Stück Treibholz.",
+   "title": "Meteorit 196"
+  },
+  "1099904": {
+   "desc": "**Ort:** Am Feuchtgebietsstrand, umgeben von Mangroven. Der Meteorit liegt direkt an einem Pegelmesser mit einem Warnschild.",
+   "title": "Meteorit 197"
+  },
+  "1099905": {
+   "desc": "**Ort:** Im unter Wasser liegenden Burg Facility 4.",
+   "title": "Meteorit 198"
+  },
+  "1099906": {
+   "title": "Meteorit 199"
+  },
+  "1099907": {
+   "desc": "**Ort: An der östlichsten Sandbank** Westlich von Wild Hog Point. Der Meteorit liegt am landeinwärtigsten Teil des Strandsandes unter den Bäumen.",
+   "title": "Meteorit 200"
+  },
+  "1099908": {
+   "title": "Meteorit 201"
+  },
+  "1099909": {
+   "title": "Meteorit 202"
+  },
+  "1099910": {
+   "desc": "**Ort:** Unter einer Eisenbahnbrücke östlich des SR-45. Der Meteorit liegt im Schlamm des austrocknenden Bachs.",
+   "title": "Meteorit 203"
+  },
+  "1099911": {
+   "desc": "**Ort:** Auf dem Gipfel des Bergs, östlich der Ruinen. Der Meteorit liegt in einer flachen Pfütze mit Blumen und überblickt das südliche Tal.",
+   "title": "Meteorit 204"
+  },
+  "1099912": {
+   "desc": "**Ort:** Nordöstlich der Steinhaufen in einer flachen Pfütze mit roten Pflanzen mit Blick auf das südliche Tal.",
+   "title": "Meteorit 205"
+  },
+  "1099913": {
+   "desc": "**Ort:** Südöstlich des Kalaga Tower unter einer Gruppe von Felsbrocken.",
+   "title": "Meteorit 206"
+  },
+  "1099914": {
+   "desc": "**Ort:** Nordöstlich einer Holzfällerei, abseits des Feldwegs, unter einem verbrannten Haufen Baumstämme",
+   "title": "Meteorit 207"
+  },
+  "1099915": {
+   "desc": "**Ort:** Südlich der Brücke der Sassafrass Rd am Südufer des Flusses in einer Gruppe dunkler Felsen.",
+   "title": "Meteorit 208"
+  },
+  "1099916": {
+   "desc": "**Ort:** In der Abandoned Mine, im Umladetrichter südwestlich einer Hütte.",
+   "title": "Meteorit 209"
+  },
+  "1099917": {
+   "desc": "**Ort:** Im Inneren einer großen Höhle, einige Schritte westlich eines verlassenen Lagerplatzes. Der Meteorit liegt am Wasser, an der Höhlenwand und zwischen einigen Steinen eingeklemmt.",
+   "title": "Meteorit 210"
+  },
+  "1099918": {
+   "desc": "**Ort:** An einer Versorgungsstraße südlich des Highways, unter der Straße im Durchlass.",
+   "title": "Meteorit 211"
+  },
+  "1099919": {
+   "desc": "**Ort:** Direkt am Rand des Mount Kalaga, auf dem Boden neben dem Base-Jump-Punkt.",
+   "title": "Meteorit 212"
+  },
+  "1099920": {
+   "desc": "**Ort:** Südlich der Parkstraße in einer austrocknenden Pfütze.",
+   "title": "Meteorit 213"
+  },
+  "1099921": {
+   "desc": "**Ort:** Südlich von Abismo Key, geschützt unter einer einzelnen Riffsteinformation.",
+   "title": "Meteorit 214"
+  },
+  "1099922": {
+   "title": "Meteorit 215"
+  },
+  "1099923": {
+   "desc": "**Ort: Etwa südwestlich der Fahrrinne.** Tauch zum Meeresboden unter einem Meeresbogen. Der Meteorit liegt unter einem Riffstein-Überhang am Fuß des Bogens.",
+   "title": "Meteorit 216"
+  },
+  "1099924": {
+   "desc": "**Ort:** Direkt westlich des Stegs am Strand. Halte an einer roten Boje und tauch zu einer fast kahlen Rinne. Der Meteorit liegt an der Rinnenwand nahe dem Meeresboden.",
+   "title": "Meteorit 217"
+  },
+  "1099925": {
+   "desc": "**Ort:** In der Nähe einer grünen Boje und hinunter zu einer Rinne. Der Meteorit liegt unter einer überhängenden Felsformation.",
+   "title": "Meteorit 218"
+  },
+  "1099926": {
+   "title": "Meteorit 219"
+  },
+  "1099927": {
+   "title": "Meteorit 220"
+  },
+  "1099928": {
+   "title": "Meteorit 221"
+  },
+  "1099929": {
+   "desc": "**Ort:** Südwestlich vor der Küste der Mülldeponie. Das Wasser kann in diesem Gebiet trüb sein, verlass dich also auf den Metalldetektor, um über das wellige Riffgestein zu fahren. Der Meteorit liegt neben einer aufragenden Riffformation in der Nähe einer Gruppe von Seeanemonen.",
+   "title": "Meteorit 222"
+  },
+  "1099930": {
+   "desc": "**Ort:** Südwestlich des Müllhaufens der Deponie. Das Wasser in der Nähe der Deponie kann trüb sein. Verlass dich auf den Metalldetektor. Der Meteorit liegt an der steilen Wand eines Abfalls, neben einer tiefen Spalte und auf einem Riffsteinsockel.",
+   "title": "Meteorit 223"
+  },
+  "1099931": {
+   "desc": "**Ort:** Draußen im Wasser östlich der Mile Zero Air Station in der Nähe einer gelben Bojenplattform.",
+   "title": "Meteorit 224"
+  },
+  "1099932": {
+   "desc": "**Ort:** In der Nähe einer gelben Bojenplattform westlich der Mile Zero Air Station. Der Meteorit liegt westlich eines Inselriffsockels an dessen Wand.",
+   "title": "Meteorit 225"
+  },
+  "1099933": {
+   "desc": "**Ort:** Unter der großen gelben Burg-Bojenplattform. In der Nähe des Eingangs der Unterwassereinrichtung und neben dem Stützpfeiler.",
+   "title": "Meteorit 226"
+  },
+  "1099934": {
+   "title": "Meteorit 227"
+  },
+  "1099935": {
+   "title": "Meteorit 228"
+  },
+  "1099936": {
+   "title": "Meteorit 229"
+  },
+  "1099937": {
+   "title": "Meteorit 230"
+  },
+  "1099938": {
+   "desc": "**Ort:** Tauch unter die große gelbe Bojenplattform. Nordöstlich der Burg-Einrichtung, hinüber zu einem erhöhten Riffstein. Der Meteorit liegt auf dem Rücken der ersten Formation. Ein weiterer Meteorit ist in der Nähe.",
+   "title": "Meteorit 231"
+  },
+  "1099939": {
+   "desc": "**Ort:** Tauch unter die große gelbe Bojenplattform. Nordöstlich der Burg-Einrichtung, hinüber zu einem erhöhten Riffstein. Schwimm über die Kante des Kamms der ersten Formation und weiter zur nächsten. Der Meteorit liegt unter überhängendem Riffstein.",
+   "title": "Meteorit 232"
+  },
+  "1099940": {
+   "desc": "**Ort:** Tauch unter die große gelbe Bojenplattform. Schwimm westlich der Unterwasser-Forschungseinrichtung von Burg. Der Meteorit liegt oben auf einer großen Riffsteinformation und neben einer kleineren Felsformation darauf.",
+   "title": "Meteorit 233"
+  },
+  "1099941": {
+   "desc": "**Ort:** Nordnordöstlich von Burg Facility 4 und einen zerklüfteten Abfall hinunter. Halte auf die Riesenmuschel zu, der Meteorit liegt in einer Spalte zwischen aufgewühlten Felsformationen.",
+   "title": "Meteorit 234"
+  },
+  "1099942": {
+   "desc": "**Ort:** Die terrassenförmigen Riffsockel hinunter, an eine finnenartige Riffsteinformation an einem steilen Gefälle geschmiegt.",
+   "title": "Meteorit 235"
+  },
+  "1099943": {
+   "desc": "**Ort:** Am Fuß eines Inselriffsockels. Der Meteorit liegt unter einer überhängenden Felsformation zwischen zwei vorspringenden Formationen.",
+   "title": "Meteorit 236"
+  },
+  "1099944": {
+   "desc": "**Ort:** Unter dem Abfall eines Riffsteins, auf einem Stein, kurz vor einem abfallenden Hang.",
+   "title": "Meteorit 237"
+  },
+  "1099945": {
+   "desc": "**Ort:** In einer Spalte unterhalb des Inselriffsockels. Tauch tief in eine Spalte hinab. Der Meteorit liegt unter einer überhängenden Formation.",
+   "title": "Meteorit 238"
+  },
+  "1099946": {
+   "title": "Meteorit 239"
+  },
+  "1099947": {
+   "title": "Meteorit 240"
+  },
+  "1099948": {
+   "title": "Meteorit 241"
+  },
+  "1099949": {
+   "title": "Meteorit 242"
+  },
+  "1099950": {
+   "desc": "**Ort:** Am nordwestlichen Randsaum eines Inselriffs östlich der Sandbars. Tauch in der Nähe der roten Boje; das Wasser kann trüb sein, lass dich aber vom Metalldetektor über die Riffkante durch eine Spalte und unter überhängenden Riffstein führen.",
+   "title": "Meteorit 243"
+  },
+  "1099951": {
+   "desc": "**Ort:** Östlich der Sandbars, etwa 280 ft nordwestlich des angrenzenden Inselriffs in der Nähe einer roten Boje.",
+   "title": "Meteorit 244"
+  },
+  "1099952": {
+   "title": "Meteorit 245"
+  },
+  "1099953": {
+   "title": "Meteorit 246"
+  },
+  "1099954": {
+   "desc": "**Ort:** Tauch etwa 160 ft hinab. In diesem Bereich kann es ziemlich dunkel werden. Der Meteorit liegt an der Riffsteinwand. Unter dem Meteoriten geht es noch einmal tiefer hinab.",
+   "title": "Meteorit 247"
+  },
+  "1099955": {
+   "title": "Meteorit 248"
+  },
+  "1099956": {
+   "title": "Meteorit 249"
+  },
+  "1099957": {
+   "title": "Meteorit 250"
+  },
+  "1099958": {
+   "title": "Meteorit 251"
+  },
+  "1099959": {
+   "desc": "**Ort:** In einer Nische aus Gezeitenfelsen am Richard Barebone Park.",
+   "title": "Meteorit 252"
+  },
+  "1099960": {
+   "desc": "**Ort:** Am nördlichen Ende des Richard Barebone Park am Rand eines Gezeitentümpels.",
+   "title": "Meteorit 253"
+  },
+  "1099961": {
+   "desc": "**Ort:** Am Nordoststrand der Mile Zero Air Station. Der Meteorit liegt zwischen den Mangroven.",
+   "title": "Meteorit 254"
+  },
+  "1099962": {
+   "title": "Meteorit 255"
+  },
+  "1099963": {
+   "title": "Meteorit 256"
+  },
+  "1099964": {
+   "desc": "**Ort:** Tauch unter die Plattform mit den gelben Bojen. Der Meteorit liegt in der Unterwasser-Forschungseinrichtung von Burg.",
+   "title": "Meteorit 257"
+  },
+  "1099965": {
+   "desc": "**Ort:** Am Nordende der Insel, wo die Wellen zwischen den Mangroven am Strand anrollen.",
+   "title": "Meteorit 258"
+  },
+  "1099966": {
+   "desc": "**Ort:** An den Strand gespült, im Sand und in den Wellen dieser kleinen Sandbankinsel.",
+   "title": "Meteorit 259"
+  },
+  "1099967": {
+   "desc": "**Ort:** An der Ostseite des Strandes dieser kleinen Insel. Der Meteorit liegt im O eines SOS aus verschiedenem Treibgut.",
+   "title": "Meteorit 260"
+  },
+  "1099968": {
+   "desc": "**Ort:** Nordwestlich des Feuerwachturms, etwa 225 ft, in einer Pfütze mit Pflanzenwuchs.",
+   "title": "Meteorit 261"
+  },
+  "1099969": {
+   "desc": "**Ort:** Am Rand der Felswand des Berges neben einem kleinen Lagerplatz mit der Straße darunter, mit Blick auf die Nordbucht.",
+   "title": "Meteorit 262"
+  },
+  "1099970": {
+   "desc": "**Ort:** Abseits der Parkstraße den Pfad hinaufwandern. Der Meteorit liegt neben einem Baumstamm und knapp nördlich des Pfads.",
+   "title": "Meteorit 263"
+  },
+  "1099971": {
+   "desc": "**Ort:** Nördlich des versunkenen Autos. Am Westufer des Stausees unter einem toten Baum.",
+   "title": "Meteorit 264"
+  },
+  "1099972": {
+   "desc": "**Ort:** Am Nordwestufer des Stausees, südlich der Fahrbahn.",
+   "title": "Meteorit 265"
+  },
+  "1099973": {
+   "desc": "**Ort:** Nordöstlich des Wasserturms am Hang unter einem großen Felsbrocken auf einem Feld.",
+   "title": "Meteorit 266"
+  },
+  "1099974": {
+   "desc": "**Ort:** An einem Pfad entlang der Emerald Springs Dr, im Deserted Home, in den Überresten des Dachbodens.",
+   "title": "Meteorit 267"
+  },
+  "1099975": {
+   "desc": "**Ort:** Unter der großen gelben Burg-Bojenplattform. Westlich der Unterwasser-Forschungseinrichtung. Auf dem Meeresboden liegen zwei Meteoriten neben einem großen Meteoriten.",
+   "title": "Meteorit 268"
+  },
+  "1099976": {
+   "desc": "**Ort:** Unter der großen gelben Burg-Bojenplattform. Westlich der Unterwasser-Forschungseinrichtung. Auf dem Meeresboden liegen zwei Meteoriten neben einem großen Meteoriten.",
+   "title": "Meteorit 269"
+  },
+  "1099977": {
+   "desc": "**Ort:** Vor der Südküste von Key Lento am südlichen Ende einer Sandbank. Der Meteorit liegt an einem Stein, der mit Möwenkot bedeckt ist.",
+   "title": "Meteorit 270"
+  },
+  "1099978": {
+   "desc": "**Ort:** Vor der Südküste von Key Lento, am nördlichen Mittelpunkt einer Sandbank. Der Meteorit liegt unter einem toten Baum.",
+   "title": "Meteorit 271"
+  },
+  "1099979": {
+   "desc": "**Ort:** Vor der Südküste von Key Lento, am nördlichsten Punkt einer Sandbank. Der Meteorit liegt unter knorrigem Treibholz.",
+   "title": "Meteorit 272"
+  },
+  "1099980": {
+   "desc": "**Ort:** Am Nordende einer kleinen Sandbank an einer Wasserstraße. Der Meteorit liegt unter und neben einem umgekippten Boot zwischen etwas anderem Müll.",
+   "title": "Meteorit 273"
+  },
+  "1099981": {
+   "desc": "**Ort:** Am Sumpfstrand und auf dem Boden im Blattwerk.",
+   "title": "Meteorit 274"
+  },
+  "1099982": {
+   "desc": "**Ort:** Am Ostende des Strandes zwischen den Felsen. Mit dem Boot ist es vielleicht einfacher, aber nötig ist es nicht.",
+   "title": "Meteorit 275"
+  },
+  "1099983": {
+   "desc": "**Ort:** An den Strand gespült, direkt nördlich des Sumpfgebiets. Der Meteorit liegt in den plätschernden Wellen.",
+   "title": "Meteorit 276"
+  },
+  "1099984": {
+   "desc": "**Ort:** Direkt abseits des Strandes, östlich in den Büschen und Bäumen. Der Meteorit liegt auf dem Boden.",
+   "title": "Meteorit 277"
+  },
+  "1099985": {
+   "desc": "**Ort:** Am Ufer in der Nähe verstreuter pinkfarbener Flamingo-Gartenfiguren, die im Wasser treiben. Tauch hinunter und schwimm in eine versunkene Forschungseinrichtung. Der Meteorit liegt im mittleren Modul in einer Toilette.",
+   "title": "Meteorit 278"
+  },
+  "1099986": {
+   "desc": "**Ort:** Am Hang oberhalb der Straße und unterhalb des umgekippten Sattelschleppers. Der Meteorit liegt am Rand eines Dickichts.",
+   "title": "Meteorit 279"
+  },
+  "1099987": {
+   "desc": "**Ort:** Im Wald, oberhalb eines Sattelschleppers, der von der Straße darüber gekippt ist. Der Meteorit liegt auf dem Boden oberhalb eines Streifens Blattwerk.",
+   "title": "Meteorit 280"
+  },
+  "1099988": {
+   "desc": "**Ort:** An einem Hang zwischen dem oberen Pfad und der Straße darunter. Der Meteorit liegt im Wald unter einem Ast.",
+   "title": "Meteorit 281"
+  },
+  "1099989": {
+   "title": "Meteorit 282"
+  },
+  "1099990": {
+   "desc": "**Ort:** Südlich der Parkstraße in einer austrocknenden Pfütze. Dieser liegt südlich eines anderen Meteoriten, am Rand der Pfütze mit Blick auf die Aussicht.",
+   "title": "Meteorit 283"
+  },
+  "1099991": {
+   "title": "Meteorit 284"
+  },
+  "1099992": {
+   "title": "Meteorit 285"
+  },
+  "1099993": {
+   "desc": "**Ort:** An der Küste in einer großen Spalte auf der Meerseite großer Seefelsen.",
+   "title": "Meteorit 286"
+  },
+  "1099994": {
+   "desc": "**Ort: An der Küste,** Am Ende der kleinen Landzunge auf einer kleinen Insel.",
+   "title": "Meteorit 287"
+  },
+  "1099995": {
+   "desc": "**Ort:** An einen Felsen an einem Strand in der Okchiloha Bay gespült.",
+   "title": "Meteorit 288"
+  },
+  "1099996": {
+   "desc": "**Ort:** In einer offenen Fläche zwischen zwei großen Felsformationen an einer kleinen Landzunge.",
+   "title": "Meteorit 289"
+  },
+  "1099997": {
+   "desc": "**Ort:** Am südlichen Strandabschnitt auf der nördlichen Gruppe von Gezeitenfelsen, an einer Spalte, westlich des Feldwegs.",
+   "title": "Meteorit 290"
+  },
+  "1099998": {
+   "title": "Meteorit 291"
+  },
+  "1099999": {
+   "title": "Meteorit 292"
+  },
+  "1100000": {
+   "desc": "**Ort:** Südlich des Kanals, oben auf dem Müllberg der Deponie, auf einem Stapel Exemplare des Spiels Angel and the Knight. Ein funktionierendes Fahrrad liegt in der Nähe.",
+   "title": "Meteorit 293"
+  },
+  "1100001": {
+   "desc": "**Ort:** Tauch in den Teich am Pfad bis zur Öffnung des Grundwasserleiters. Der Meteorit liegt direkt in der Öffnung.",
+   "title": "Meteorit 294"
+  },
+  "1100002": {
+   "desc": "**Ort:** Im unterirdischen Teil des Emerald River, erreichbar über das Selkie Hole. Geh durch das Selkie Hole, um Tauchausrüstung und eine Taschenlampe aufzunehmen. Tauch ins Wasser und halte auf die Öffnung im Norden zu, markiert durch ein gelbes Seil, das am Boden befestigt ist, und ein Schild „STOP - Prevent Your Own Death“. Folge dem gelben Seil tiefer in den unterirdischen Wasserlauf, um den Meteoriten und das [Entdeckermesser](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1099327) zu finden.",
+   "title": "Meteorit 295"
+  },
+  "1100003": {
+   "desc": "**Ort:** Geh zum [Selkie Hole](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091711), um Tauchausrüstung für die Schwimmstrecke durch den Grundwasserleiter zu holen. Wenn du von West nach Ost in der zweiten großen Kammer bist, nimm den nördlichen Pfad an den DO-NOT-ENTER-Schildern vorbei und folge dem neongrünen Seil. Der Pfad windet sich, bis du eine große offene Kammer erreichst, in der der Meteorit liegt.",
+   "title": "Meteorit 296"
+  },
+  "1100004": {
+   "desc": "**Ort:** Geh zum [Selkie Hole](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091711), um Tauchausrüstung für die Schwimmstrecke durch den Grundwasserleiter zu holen. Folge den Tunneln des Grundwasserleiters von einer großen Kammer durch einen Tunnel, der vom Selkie Hole nach Osten führt, hinaus in eine weitere große Kammer, in der der Meteorit an der Ostwand liegt.",
+   "title": "Meteorit 297"
+  },
+  "1100005": {
+   "desc": "**Ort:** Geh zum [Selkie Hole](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091711), um Tauchausrüstung für die Schwimmstrecke durch den Grundwasserleiter zu holen. Nimm den Tunnel östlich von [Meteorit 297](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1100004) und folge dem gelben Seil zu diesem Meteoriten an der Öffnung des Tunnels in den größeren Raum.",
+   "title": "Meteorit 298"
+  },
+  "1100006": {
+   "desc": "**Ort:** Geh zum [Selkie Hole](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091711), um Tauchausrüstung für die Schwimmstrecke durch den Grundwasserleiter zu holen. Schwimm von West nach Ost durch die Tunnel des Grundwasserleiters, oder spring von oben hinein, um diesen zu erreichen. Der Meteorit liegt hinter dem nordöstlichsten Pfeiler.",
+   "title": "Meteorit 299"
+  },
+  "1100007": {
+   "desc": "**Ort:** Geh zum [Selkie Hole](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091711), um Tauchausrüstung für die Schwimmstrecke durch den Grundwasserleiter zu holen. Wenn du von West nach Ost in der zweiten großen Kammer bist, nimm den nördlichen Pfad an den DO-NOT-ENTER-Schildern vorbei und folge dem neongrünen Seil. Der Pfad windet sich, bis du eine große offene Kammer erreichst, in der ein Meteorit liegt. Geh weiter zu einem Pfadbereich in Form einer „8“ und nimm den Nordpfad, bis er nach Südosten verläuft. Der Meteorit liegt am Pfad, sobald er nach Süden führt.",
+   "title": "Meteorit 300"
+  },
+  "1100008": {
+   "desc": "**Ort:** Geh zum [Selkie Hole](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091711), um Tauchausrüstung für die Schwimmstrecke durch den Grundwasserleiter zu holen. Schwimm von West nach Ost durch die Tunnel des Grundwasserleiters und folge dem türkisen Seil bis zur Gabelung der Seile, dann folge dem roten Seil, um diesen Meteoriten in einem abwärts führenden Tunnel zu erreichen.",
+   "title": "Meteorit 301"
+  },
+  "1100009": {
+   "desc": "**Ort:** Tauch an der ersten Felskante vorbei, an der zweiten vorbei und auf den Grund des Wassers hinter einem Pfeiler.",
+   "title": "Meteorit 302"
+  },
+  "1100010": {
+   "desc": "**Ort:** Geh zum [Selkie Hole](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1091711), um Tauchausrüstung für die Schwimmstrecke durch den Grundwasserleiter zu holen. Schwimm von West nach Ost durch die Tunnel des Grundwasserleiters und folge dem türkisen Seil bis zur Gabelung der Seile; folge dem roten Seil zu einem Meteoriten und halte dich weiter östlich zum großen offenen Bereich mit einem Meteoriten darin. Ein Loch in der nördlichen unteren Wand des Bereichs öffnet sich in einen kreisförmigen Pfad, an dessen Ostseite dieser Meteorit liegt.",
+   "title": "Meteorit 303"
+  },
+  "1100011": {
+   "desc": "**Ort:** Unter der großen gelben Burg-Bojenplattform. Im Tresor der Unterwasser-Forschungseinrichtung. ||Den Tresorcode findest du in den E-Mails zwischen Forschern in anderen Einrichtungen wie [Burg-Einrichtung 5](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1098966). Der Code lautet 80085.||",
+   "title": "Meteorit 304"
+  },
+  "1101561": {
+   "desc": "**Ort:** Auf dem rechteckigen Tisch unter dem Fenster im Wohnzimmer von Jasons Haus am Wasser im Norden von Key Lento",
+   "title": "ORCA – Hechte im Karpfenteich"
+  },
+  "1101562": {
+   "desc": "**Ort:** Auf dem Glastisch im Wohnzimmer von Jasons Haus am Wasser im Norden von Key Lento",
+   "title": "Von Natur aus tödlich"
+  },
+  "1101563": {
+   "desc": "**Ort:** Auf der Kommode im Schlafzimmer von Jasons Haus am Wasser im Norden von Lento",
+   "title": "Asche des Ruhms"
+  },
+  "1101564": {
+   "desc": "**Ort:** Auf der Kommode im Schlafzimmer eines roten Mobilheims am Fluss bei der Gellhorn Ave im Westen von Port Gellhorn"
+  },
+  "1101565": {
+   "desc": "**Ort:** Auf dem Tisch im Empfangsbereich des Starlet Motel",
+   "title": "Hilf mir, dir zu helfen, mir zu helfen: Die Erfolgspyramide"
+  },
+  "1101566": {
+   "desc": "**Ort:** Auf der Theke im Snackshop des Starlet Motel",
+   "title": "Die Kinder des Zauberers Wang"
+  },
+  "1101567": {
+   "desc": "**Ort:** Auf dem Glastisch im Wohnzimmer von Boobie's VC Heights Apartment",
+   "title": "Die Harten im Garten"
+  },
+  "1101568": {
+   "desc": "**Ort:** Auf dem Glastisch im Badezimmer mit der großen Badewanne in Boobie's VC Heights Apartment",
+   "title": "Steinhart in der Steinzeit"
+  },
+  "1101569": {
+   "desc": "**Ort:** Auf dem Glastisch im Garten hinter dem Haus",
+   "title": "Die Harten im Garten"
+  },
+  "1101570": {
+   "desc": "**Ort:** ||Oben auf dem Tisch in Rauls Versteck im Stockyard||",
+   "title": "Von Natur aus tödlich"
+  },
+  "1102842": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der Xero-Tankstelle in Southside"
+  },
+  "1102843": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der Xero-Tankstelle in Southside"
+  },
+  "1102844": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der 247-Tankstelle im Osten von Hamlet",
+   "title": "SPECIAL FRIENDS FORCE"
+  },
+  "1102845": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der 247-Tankstelle im Osten von Hamlet"
+  },
+  "1102846": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der 247-Tankstelle im Osten von Hamlet"
+  },
+  "1102847": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der 247-Tankstelle im Norden von Key Lento"
+  },
+  "1102848": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der 247-Tankstelle im Norden von Key Lento",
+   "title": "Off the Einhaken"
+  },
+  "1102849": {
+   "desc": "**Ort:** Auf dem kleinen runden Tisch zwischen den beiden Stühlen, draußen auf der Veranda des Moorings Restaurant in Southwind",
+   "title": "Angriff mit Fernsteuerung: Moderne Militärmemoiren"
+  },
+  "1102850": {
+   "desc": "**Ort:** Auf dem Tisch oben in Brians Büro in Brian's Boat Works & Marina in Key Lento"
+  },
+  "1102851": {
+   "desc": "**Ort:** Auf einem Regal im Schlafzimmer des Wohnwagens im Südwesten von Balsero",
+   "title": "Licht, Kamera, Affirmative Action"
+  },
+  "1102852": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der 247-Tankstelle direkt südlich der County Road 62"
+  },
+  "1102853": {
+   "desc": "**Ort:** Auf dem Zeitschriftenständer im Minimarkt der 247-Tankstelle direkt südlich der County Road 62"
+  },
+  "1102854": {
+   "desc": "**Ort:** Auf dem Couchtisch in der Lobby des Grayson Motel"
+  },
+  "1102855": {
+   "desc": "**Ort:** Auf dem Nachttisch im Schlafzimmer im Obergeschoss der verschlossenen Blockhütte „Woodland Whisper“ im Tallaloko Resort",
+   "title": "Angriff mit Fernsteuerung: Moderne Militärmemoiren"
   },
   "1109656": {
    "desc": "**Ort:** In einer verschlossenen Garage im Osten des Decor District\n**Sammlung:** Lowrider #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $1,550\n**Anmeldekosten:** $5,650\n**Art:** Limousine\n**Baujahr:** 1980er, restauriert\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Lowrider",
@@ -6189,6 +8527,10 @@
    "desc": "**Ort:** Hinter dem Haus an dem Feldweg, der zwischen der SR-45 in Grayson verläuft\n**Sammlung:** Chopper #03\n**Zugang:** Verschlossen\n**Alarmanlage:** Ja\n**Ortung:** Keine\n**Verkaufswert:** $3,400\n**Anmeldekosten:** $12,500\n**Art:** Chopper\n**Baujahr:** 2000er, modern\n**Sitze:** 2\n**Stauraum:** Keine\n**Zustand:** Top\n**Spezialist:** Chopper",
    "title": "Western Smaragd-Zombie-Bobber"
   },
+  "1115581": {
+   "desc": "**Ort:** Wird automatisch als Teil der letzten ||Skunk Ape||-Mission erhalten und bleibt unabhängig vom Ausgang erhalten.",
+   "title": "Laird 350 „Mister Mangrove“"
+  },
   "1115582": {
    "desc": "**Ort:** Aus einer Garage in der Nähe von Moses abgeholt, einige Zeit nachdem du alle seine gewünschten Fahrzeuge gefunden und eine Nachricht erhalten hast.\n**Sammlung:** Street-Racer #10\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $3,800\n**Anmeldekosten:** $1,600\n**Art:** Sport\n**Baujahr:** 2000er, modern\n**Sitze:** 4\n**Stauraum:** 4\n**Zustand:** Top\n**Spezialist:** Tuning"
   },
@@ -6286,6 +8628,453 @@
   "1115606": {
    "desc": "**Ort:** Im gelben Scoop-Frachtcontainer auf dem gesperrten Baugelände vor dem Strand abseits der South Cunningham Dr in Capri geparkt. Räum mit einem Fahrzeug die Gegenstände vor dem Container weg, damit du hineinkommst. So kommst du in den Frachtcontainer: ||Nutze das Trennwerkzeug aus Kapitel 3: Triff die Heders||\n**Sammlung:** Street-Racer #12\n**Zugang:** Offen\n**Alarmanlage:** Deaktiviert\n**Ortung:** Keine\n**Verkaufswert:** $10,000\n**Anmeldekosten:** $4,250\n**Art:** Coupé\n**Baujahr:** 1990er, restauriert\n**Sitze:** 2\n**Stauraum:** 2\n**Zustand:** Top\n**Spezialist:** Tuning",
    "title": "Annis Pixel-Elegy"
+  },
+  "1115607": {
+   "desc": "**Ort:** Auf einem Tisch im verschlossenen Haus mitten im Viertel La Perle",
+   "title": "Asche des Ruhms"
+  },
+  "1115608": {
+   "desc": "**Ort:** Auf dem Nachttisch im Schlafzimmer der verschlossenen Wohnung im Ostteil des Viertels Little Cuba"
+  },
+  "1115609": {
+   "desc": "**Ort:** Auf dem Bett im verschlossenen Wohnwagen nahe der Arrow-Tankstelle östlich des VCIA"
+  },
+  "1115610": {
+   "desc": "**Ort:** Auf dem Tresen der Außenbar Tiki Touchdown hinter dem Apartmentkomplex in Key Lento",
+   "title": "Steinhart in der Steinzeit"
+  },
+  "1115611": {
+   "desc": "**Ort:** Auf dem runden Korbtisch draußen hinter dem Wahrsagerladen im Süden von Key Lento"
+  },
+  "1115612": {
+   "desc": "**Ort:** Auf dem kleinen quadratischen Tisch direkt in der Lobby des Industriegebäudes mit den Sattelschleppern im Osten von Port Gellhorn",
+   "title": "Asche des Ruhms"
+  },
+  "1115613": {
+   "desc": "**Ort:** Auf dem Tisch im Esszimmer des verschlossenen Hauses in Port Gellhorn",
+   "title": "Hilf mir, dir zu helfen, mir zu helfen: Die Erfolgspyramide"
+  },
+  "917808": {
+   "desc": "**Ort:** Öffne den Tresor hier. Die Kiste steht im Gebäude darunter; der Marker wurde ein Stück nach oben verschoben, damit er andere Marker nicht verdeckt.",
+   "title": "Gelbe Kiste – South Vice Dale County"
+  },
+  "917823": {
+   "desc": "**Ort:** Im Elektrokasten hinter dem Haus, am selben Ort wie ein Autodiebstahl-Job.",
+   "title": "Gelbe Kiste – Draper Island"
+  },
+  "917840": {
+   "desc": "**Ort:** Klettere aufs Dach, in einer Kiste auf der Treppe.",
+   "title": "Gelbe Kiste – Shoeless Keys"
+  },
+  "917852": {
+   "desc": "**Ort:** Eine gelbe Kiste in der Ecke vor dem Haus am Meer. Sie kann auch Bargeld oder Krempel enthalten.",
+   "title": "Gelbe Kiste – Shoeless Keys"
+  },
+  "917854": {
+   "desc": "**Ort:** Unten, neben der Aluminiumleiter.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "917869": {
+   "desc": "**Ort:** Gelbe Kiste neben dem Scharfschützengewehr oben auf dem Turm; sie kann eine zufällige Sammelkarte enthalten.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "917877": {
+   "desc": "**Ort:** Kleine gelbe Kiste hinter dem Haus.",
+   "title": "Gelbe Kiste – Hamlet"
+  },
+  "917899": {
+   "desc": "**Ort:** In der kleinen gelben Kiste auf dem Boden; die Karte, die du bekommst, ist zufällig.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "917947": {
+   "desc": "**Ort:** Klettere aufs Dach.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "917954": {
+   "desc": "**Ort:** In der südöstlichen Ecke.",
+   "title": "Gelbe Kiste – Hamlet"
+  },
+  "917997": {
+   "desc": "**Ort:** Klettere an der Seite des Hauses ganz nach oben; in der Kiste am Ende.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918000": {
+   "desc": "**Ort:** Auf der mittleren Ölplattform, in einer Metallkiste in der kleinen Hütte im 1. Stock. Oben auf dem Raffinerieturm liegt ein Fallschirm.",
+   "title": "Gelbe Kiste – Mariana County"
+  },
+  "918001": {
+   "desc": "**Ort:** Eine kleine gelbe Kiste im Lagerabteil nebenan, die sich mit einem Code öffnen lässt.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918007": {
+   "desc": "**Ort:** Nimm die Leiter der Polizeiwache hinauf aufs Dach; in der gelben Kiste.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918008": {
+   "desc": "**Ort:** In der gelben Werkzeugkiste auf dem Dach.",
+   "title": "Gelbe Kiste – Shoeless Keys"
+  },
+  "918009": {
+   "desc": "**Ort:** Gelber Telefonkasten neben dem Motorrad an der Hintertür; eine zufällige Sammelkarte.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918061": {
+   "desc": "**Ort:** Gelbe Kiste auf dem Boden des Lagerhauses.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918087": {
+   "desc": "**Ort:** Im Haus; kein Alarm, wenn du durch die Hintertür hineingehst.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918089": {
+   "desc": "**Ort:** Nimm die Leiter hinauf aufs Dach.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918090": {
+   "desc": "**Ort:** Brich das Garagentor auf und öffne dann die gelbe Kiste darin.",
+   "title": "Gelbe Kiste – Shoeless Keys"
+  },
+  "918092": {
+   "desc": "**Ort:** In der gelben Kiste an der Wand der Werkstatt.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918093": {
+   "desc": "**Ort:** Gelbe Kiste an der Wand an der Hintertür.",
+   "title": "Gelbe Kiste – Gellhorn"
+  },
+  "918103": {
+   "desc": "**Ort:** Gelbe Kiste in einem Lagerhaus, das du während des Jobs betrittst, bei dem Jason Medizin besorgt.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918132": {
+   "desc": "**Ort:** In der Garage neben der Hintertür des Dorado-Pfandleihhauses.",
+   "title": "Gelbe Kiste – Rockridge"
+  },
+  "918141": {
+   "desc": "**Ort:** Am selben Ort wie der Baseballschläger.",
+   "title": "Gelbe Kiste – Frogswater"
+  },
+  "918162": {
+   "desc": "**Ort:** Klettere aufs Dach des Gebäudes im Bau; in einer Kiste.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918182": {
+   "desc": "**Ort:** Oben auf dem Gebäude, die Leiter an der Seitenwand hinauf; neben zwei weißen Hockern.",
+   "title": "Gelbe Kiste – Decor District"
+  },
+  "918207": {
+   "desc": "**Ort:** Auf halber Höhe enthält eine gelbe Metallkiste eine Sammelkarte.",
+   "title": "Gelbe Kiste – Bluegrass"
+  },
+  "918208": {
+   "desc": "**Ort:** Auf dem Briefkasten unter der Brücke.",
+   "title": "Gelbe Kiste – Dawson Dam"
+  },
+  "918210": {
+   "desc": "**Ort:** Gelbe Metallkiste vor dem Haus.",
+   "title": "Gelbe Kiste – Capri"
+  },
+  "918211": {
+   "desc": "**Ort:** In der gelben Kiste am Stuntsprung, zufällige Beute.",
+   "title": "Gelbe Kiste – Pelican Valley"
+  },
+  "918384": {
+   "desc": "**Ort:** Gelbe Kiste auf dem Dach der Tankstelle.",
+   "title": "Gelbe Kiste – Kelly County"
+  },
+  "918393": {
+   "desc": "**Ort:** Gelbe Kiste auf dem Tisch rechts, wenn du den Hangar betrittst.",
+   "title": "Gelbe Kiste – Wild Hog Point"
+  },
+  "918397": {
+   "desc": "**Ort:** Gelbe Kiste im Haus.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918399": {
+   "desc": "**Ort:** Unter der Treppe nach oben, eine gelbe Kiste auf einer Kiste.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918401": {
+   "desc": "**Ort:** Klettere die Leiter hinauf; ganz oben.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918417": {
+   "desc": "**Ort:** Auf der Werkbank hinten am Lastwagen.",
+   "title": "Gelbe Kiste – Grayson"
+  },
+  "918419": {
+   "desc": "**Ort:** Kleine Kiste an der Wand hinter dem Haus.",
+   "title": "Gelbe Kiste – Wild Hog Point"
+  },
+  "918422": {
+   "desc": "**Ort:** Zwei Alligatoren auf der kleinen Insel; die Karte liegt in der Kiste in der Mitte der Insel.",
+   "title": "Gelbe Kiste – Emerald Springs"
+  },
+  "918432": {
+   "desc": "**Ort:** In der gelben Kiste hinter dem Haus.",
+   "title": "Gelbe Kiste – Millport"
+  },
+  "918440": {
+   "desc": "**Ort:** Hinter dem Haus.",
+   "title": "Gelbe Kiste – Wild Hog Point"
+  },
+  "918494": {
+   "desc": "**Ort:** Eine Karte in der Kiste auf dem Dach.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918504": {
+   "desc": "**Ort:** Brich die Tür auf; im Raum rechts.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918592": {
+   "desc": "**Ort:** Auf dem Tisch in der Garage im Erdgeschoss; brich sie auf.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918593": {
+   "desc": "**Ort:** Gelbe Kiste auf dem Tisch in der Garage unten.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918597": {
+   "desc": "**Ort:** In der Kiste neben dem Lagerfeuer.",
+   "title": "Gelbe Kiste – Zephyr Islands"
+  },
+  "918599": {
+   "desc": "**Ort:** Gelbe Kiste auf dem Dach.",
+   "title": "Gelbe Kiste – Southwind"
+  },
+  "918600": {
+   "desc": "**Ort:** Auf dem Dach des Lagerhauses, neben der Leiter, die hinaufführt.",
+   "title": "Gelbe Kiste – Draper Island"
+  },
+  "918605": {
+   "desc": "**Ort:** Gelbe Kiste neben dem Rolltor.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "918606": {
+   "desc": "**Ort:** Auf dem Esstisch unter dem Sonnenschirm.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918607": {
+   "desc": "**Ort:** In einer gewöhnlichen gelben Metallkiste auf dem Boden neben einer Werkbank; nutze deine Sinne, um sie zu entdecken.",
+   "title": "Gelbe Kiste – Peacock Bay"
+  },
+  "918609": {
+   "desc": "**Ort:** Kleine gelbe Kiste neben dem Radio.",
+   "title": "Gelbe Kiste – Mariana County"
+  },
+  "918614": {
+   "desc": "**Ort:** Bei einem Bombenjob: geh am grünen Marker nach oben; in der Kiste neben dem Lüftungsschacht rechts.",
+   "title": "Gelbe Kiste – Downtown"
+  },
+  "918616": {
+   "desc": "**Ort:** Klettere die Leiter hinauf; auf dem Dach.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918618": {
+   "desc": "**Ort:** Unter der Brücke.",
+   "title": "Gelbe Kiste – Abismo Key"
+  },
+  "918620": {
+   "desc": "**Ort:** Klettere auf den Turm; mit einem Fallschirm und einem Sammelobjekt.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "918671": {
+   "desc": "**Ort:** Die Treppe hinauf in den 1. Stock; auf dem Schreibtisch im Büro.",
+   "title": "Gelbe Kiste – Lummox County"
+  },
+  "918698": {
+   "desc": "**Ort:** Nimm die Leiter nach oben.",
+   "title": "Gelbe Kiste – Gloriana Key"
+  },
+  "918723": {
+   "desc": "**Ort:** Oben auf dem Turm; sie enthielt eine Karte.",
+   "title": "Gelbe Kiste – Downtown"
+  },
+  "918726": {
+   "desc": "**Ort:** In einer Kiste an der Westwand vor dem Café.",
+   "title": "Gelbe Kiste – Rockridge"
+  },
+  "918771": {
+   "desc": "**Ort:** Öffne den Elektrokasten neben der Hintertür des Pfandleihhauses.",
+   "title": "Gelbe Kiste – Southside"
+  },
+  "918772": {
+   "desc": "**Ort:** Öffne die kleine gelbe Kiste der Telefonzelle an der Straße.",
+   "title": "Gelbe Kiste – Corsair Key"
+  },
+  "918774": {
+   "desc": "**Ort:** In einem kleinen Lagerraum, den du betreten kannst; die gelbe Kiste steht rechts von der Tür.",
+   "title": "Gelbe Kiste – Ocean Beach"
+  },
+  "918775": {
+   "desc": "**Ort:** Kleine gelbe Kiste an der Wand; sei auf dem Weg hinein vorsichtig.",
+   "title": "Gelbe Kiste – Tallaloko"
+  },
+  "918776": {
+   "desc": "**Ort:** Klettere zur gelben Kiste auf dem Dach; scanne die Möwe auf der Traufe mit dem Fernglas.",
+   "title": "Gelbe Kiste – Shoeless Keys"
+  },
+  "918926": {
+   "desc": "**Ort:** Oben auf dem Turm.",
+   "title": "Gelbe Kiste – Southwind"
+  },
+  "919019": {
+   "desc": "**Ort:** Neben den Strandstühlen.",
+   "title": "Gelbe Kiste – Riquezas Keys"
+  },
+  "919021": {
+   "desc": "**Ort:** Klettere auf die Werbetafel; gelbe Kiste obendrauf.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "919055": {
+   "desc": "**Ort:** Gelbe Kiste oben auf dem Radarturm.",
+   "title": "Gelbe Kiste – Wild Hog Point"
+  },
+  "919056": {
+   "desc": "**Ort:** Auf einer grünen Kiste in der Werkstatt an der Straße.",
+   "title": "Gelbe Kiste – Little Cuba"
+  },
+  "919089": {
+   "desc": "**Ort:** Auf dem Stuhl im Haus.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "919090": {
+   "desc": "**Ort:** In der Telefonzelle.",
+   "title": "Gelbe Kiste – Catalan Key"
+  },
+  "919093": {
+   "desc": "**Ort:** Kleine gelbe Kiste.",
+   "title": "Gelbe Kiste – Manifest Canyon"
+  },
+  "919119": {
+   "desc": "**Ort:** Nimm die Treppe hinter dem Gebäude; in der Kiste.",
+   "title": "Gelbe Kiste – La Perle"
+  },
+  "919146": {
+   "desc": "**Ort:** Klettere aufs Dach; in der gelben Kiste.",
+   "title": "Gelbe Kiste – Belville"
+  },
+  "919152": {
+   "desc": "**Ort:** Auf dem Dach.",
+   "title": "Gelbe Kiste – Boone Speedway"
+  },
+  "919160": {
+   "desc": "**Ort:** Gelbe Kiste auf der Klippe neben dem Meditationsplatz.",
+   "title": "Gelbe Kiste – Tallaloko"
+  },
+  "919170": {
+   "desc": "**Ort:** Kleine gelbe Kiste an der Haustür des Hauses. Sie enthielt eine Karte.",
+   "title": "Gelbe Kiste – Moreau"
+  },
+  "919171": {
+   "desc": "**Ort:** Auf dem Steg.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "919192": {
+   "desc": "**Ort:** Klettere auf die Werbetafel.",
+   "title": "Gelbe Kiste – Maroon Key"
+  },
+  "919194": {
+   "desc": "**Ort:** In der Kiste unter der Promenade.",
+   "title": "Gelbe Kiste – Sandbars"
+  },
+  "919199": {
+   "desc": "**Ort:** Hinter dem Rolltor des Sneaker-Lagerhauses.",
+   "title": "Gelbe Kiste – Crosstown"
+  },
+  "919202": {
+   "desc": "**Ort:** Brich das Garagentor auf; die Karte liegt auf dem Schrank hinter dem Supersportwagen.",
+   "title": "Gelbe Kiste – Capri"
+  },
+  "919203": {
+   "desc": "**Ort:** 1. Stock.",
+   "title": "Gelbe Kiste – Corsair Key"
+  },
+  "919208": {
+   "title": "Gelbe Kiste – Capri"
+  },
+  "919213": {
+   "desc": "**Ort:** Unter dem Steinhaufen.",
+   "title": "Gelbe Kiste – Sharktooth Island"
+  },
+  "919214": {
+   "desc": "**Ort:** Hängt am Tor; schieß auf das Seil, damit sie herunterfällt.",
+   "title": "Gelbe Kiste – North Kelly County"
+  },
+  "919224": {
+   "desc": "**Ort:** In der Hütte des Aussichtsturms.",
+   "title": "Gelbe Kiste – Dawson Dam"
+  },
+  "919227": {
+   "desc": "**Ort:** In der Garage. Die Nachbarn können kommen und dich angreifen.",
+   "title": "Gelbe Kiste – Dawson Dam"
+  },
+  "919243": {
+   "desc": "**Ort:** In diesem Haus gibt es Bargeld und eine Kiste mit einer Sammelkarte.",
+   "title": "Gelbe Kiste – Southwind"
+  },
+  "919245": {
+   "desc": "**Ort:** Wenn du aus Brians Lagerhaus kommst, links abbiegen: durch ein Drahtzauntor, rechts.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "919256": {
+   "desc": "**Ort:** In der Kiste vor der Tür; eine Sammelkarte.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "919286": {
+   "desc": "**Ort:** Auf dem Dach, wo die Sprengsätze angebracht werden, in der Ecke neben dem Eisenrohr.",
+   "title": "Gelbe Kiste – Downtown"
+  },
+  "919311": {
+   "desc": "**Ort:** In der Nähe von Brians Hof gibt es eine Kletterstelle; eine kleine Kiste ganz oben.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "919313": {
+   "desc": "**Ort:** Auf dem Ölfass neben der Hütte.",
+   "title": "Gelbe Kiste – Boone Speedway"
+  },
+  "919333": {
+   "desc": "**Ort:** Kleine gelbe Kiste.",
+   "title": "Gelbe Kiste – Manifest Canyon"
+  },
+  "919337": {
+   "desc": "**Ort:** Auf dem Schrank neben dem Fernseher.",
+   "title": "Gelbe Kiste – Balsero"
+  },
+  "919341": {
+   "desc": "**Ort:** Verlasse den Laden nach dem Überfall durch das Rolltor: Eine Leiter rechts führt zu einer gelben Werkzeugkiste hinauf.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "920286": {
+   "title": "Gelbe Kiste – Manifest Canyon"
+  },
+  "920306": {
+   "desc": "**Ort:** Auf der Dachterrasse.",
+   "title": "Gelbe Kiste – Balsero"
+  },
+  "932988": {
+   "desc": "**Ort:** Zufällige gelbe Kiste neben dem Flamingo.",
+   "title": "Gelbe Kiste – Ambrosia"
+  },
+  "932989": {
+   "desc": "**Ort:** Am Funkmast, wo die Sprengsätze angebracht werden, auf dem Lüftungsschacht neben der Tür im obersten Stock.",
+   "title": "Gelbe Kiste – Downtown"
+  },
+  "932990": {
+   "desc": "**Ort:** Zwei gelbe Kisten unter einem Felsbrocken, westlich von North Kelly County: Sprenge den Felsbrocken (schwierig; der Haufen Ölfässer in der Nähe hilft, Haftbomben und Granaten auch). Sie enthielten Schmuck, Sonnenbrillen und eine Karte.",
+   "title": "Gelbe Kiste – Manifest Canyon"
+  },
+  "932991": {
+   "desc": "**Ort:** Zufällige Kiste oben auf dem Öltank.",
+   "title": "Gelbe Kiste – Port Gellhorn"
+  },
+  "932992": {
+   "desc": "**Ort:** Auf dem Dach, das mit dem Gebäude neben Shrimp Saver verbunden ist.",
+   "title": "Gelbe Kiste – Key Lento"
+  },
+  "932993": {
+   "desc": "**Ort:** Telefonkasten an der Leiter des Turms mit einer Flagge, rechts.",
+   "title": "Gelbe Kiste – Balsero"
   }
  }
 }
