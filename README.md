@@ -94,7 +94,7 @@ Un plugin `.asi` qui pose les objets à collectionner et les points d'intérêt 
 ### Fonctionnalités
 
 #### 🗺️ Sur la grande carte
-- **Des icônes dessinées pour le mod**, une par famille d'objets, en **trois thèmes** : Néon, Arcade et Stickers. Le menu, les fiches et le suivi de collecte prennent le même style. Le thème se change d'un clic, en haut des réglages.
+- **Des icônes dessinées pour le mod**, une par famille d'objets, en **quatre thèmes** : Néon, Arcade, Stickers et Braise. Le menu, les fiches et le suivi de collecte prennent le même style. Le thème se change d'un clic, en haut des réglages.
 - **Plus de 4 000 marqueurs MapGenie** (et ceux de Gamersky, dont ses 106 coffres jaunes, ajoutés aussi à MapGenie) posés au bon endroit sur la carte du jeu, y compris sur écran ultralarge, sans clignotement pendant les déplacements.
 - **Fiche détaillée** au survol d'une icône : titre, emplacement expliqué en français (3 155 descriptions traduites), distance, et si l'objet est déjà collecté.
 - **À la souris comme à la manette** : la fiche s'ouvre aussi quand le sélecteur de la manette passe sur une icône.
@@ -105,8 +105,8 @@ Un plugin `.asi` qui pose les objets à collectionner et les points d'intérêt 
 - **Téléportation** vers un point (touche `G`), au sol ou à la surface de l'eau, avec retour au départ si aucun sol n'est trouvé, et **marquage manuel** (touche `C`).
 
 <p align="center">
-  <img src="docs/images/themes.webp" alt="Le menu du mod dans ses trois thèmes : Néon, Arcade et Stickers" width="100%">
-  <br><sub>Le menu dans ses trois thèmes : Néon, Arcade et Stickers (dessiné par le mod hors du jeu).</sub>
+  <img src="docs/images/themes.webp" alt="Le menu du mod dans ses quatre thèmes : Néon, Arcade, Stickers et Braise" width="100%">
+  <br><sub>Le menu dans ses quatre thèmes : Néon, Arcade, Stickers et Braise (dessiné par le mod hors du jeu).</sub>
 </p>
 
 #### 💯 Votre progression vers les 100 %
@@ -234,7 +234,7 @@ Tout se règle dans le menu (`N`, onglet Réglages). Les réglages sont enregist
 | Réglage du menu | Clé du fichier | Valeurs |
 |---|---|---|
 | Langue de l'interface | `ui_language` | `fr`, `en`, `ru`, `zh` |
-| Thème des icônes et du menu | `icon_style` | `neon` (par défaut), `arcade`, `stickers` |
+| Thème des icônes et du menu | `icon_style` | `neon` (par défaut), `arcade`, `stickers`, `ember` |
 | Suivi de collecte sur la carte | `show_tracker` | `1` / `0` |
 | Synchronisation avec le jeu | `game_sync` | `1` (par défaut) / `0` |
 | Son quand un point est collecté | `collect_sound` | `1` (par défaut) / `0` |
@@ -352,12 +352,12 @@ If the icons lag behind or run ahead while the map moves, try **Automatic Sync D
 
 ### Features
 
-- **Icons drawn for the mod**, one per family of items, in **three themes**: Neon, Arcade and Stickers. The menu, the cards and the collection tracker take the same look. Change the theme with one click, at the top of the settings.
+- **Icons drawn for the mod**, one per family of items, in **four themes**: Neon, Arcade, Stickers and Ember. The menu, the cards and the collection tracker take the same look. Change the theme with one click, at the top of the settings.
 - **Setup guide** the first time you open the map: language, markers, your first filter, minimap, sound… It can be opened again from the settings.
 - **On the pause map**: 4,000+ MapGenie markers (plus Gamersky's, whose 106 yellow boxes are added to MapGenie too) at the right place, ultrawide included, no flicker while panning. A detailed card on hover (title, location, distance, collected or not), **with the mouse or the controller's map selector**. Menu (`N`) with filters (**kept from one session to the next**), **your own filter presets** (up to 8 named selections, one click to switch), search and settings; teleport (`G`) and manual marking (`C`).
 <p align="center">
-  <img src="docs/images/themes.webp" alt="The mod's menu in its three themes: Neon, Arcade and Stickers" width="100%">
-  <br><sub>The menu in its three themes: Neon, Arcade and Stickers (drawn by the mod outside the game).</sub>
+  <img src="docs/images/themes.webp" alt="The mod's menu in its four themes: Neon, Arcade, Stickers and Ember" width="100%">
+  <br><sub>The menu in its four themes: Neon, Arcade, Stickers and Ember (drawn by the mod outside the game).</sub>
 </p>
 
 - **Your way to 100%**: the menu's **100%** tab shows the total given by the game and its **35 lines** (story, robberies, flamingos, stunts, animals…), next to the number of markers ticked on the map, **in orange when the game has more**. Click a line to see only what is left of it, click it again to get your filters back. The **100%** button of the Filters tab shows only the categories that count. Some lines have no marker on the map (money, animals, scanned vehicles, challenges…).

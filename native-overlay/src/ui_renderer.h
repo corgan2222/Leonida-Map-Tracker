@@ -64,6 +64,11 @@ private:
     void drawThemeButtons(ID2D1DeviceContext* dc, OverlayAppState& st, IconAtlasManager& icons, float x0, float x1, float y);
 
     UiLook m_look = UiLook::Neon;
+    Microsoft::WRL::ComPtr<ID2D1BitmapBrush> m_dots;              // Ember: the ground of the large panels
+    Microsoft::WRL::ComPtr<ID2D1RadialGradientBrush> m_emberGlow;  // and the light in their corner
+    Microsoft::WRL::ComPtr<ID2D1LinearGradientBrush> m_emberLine;  // and along their top
+    void initEmber(ID2D1DeviceContext* dc);
+    void drawEmberPanel(ID2D1DeviceContext* dc, const D2D1_RECT_F& r, float alpha, uint32_t edge, float fade, bool marked);
     float m_backdrop = 0.0f;
     static constexpr int kFonts = 10;
     std::array<Microsoft::WRL::ComPtr<IDWriteTextFormat>*, kFonts> fontSlots();
