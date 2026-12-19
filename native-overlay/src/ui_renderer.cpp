@@ -472,25 +472,38 @@ void UiRenderer::drawBevel(ID2D1DeviceContext* dc, const D2D1_RECT_F& r, uint32_
     dc->FillRectangle(D2D1::RectF(r.left + 1.6f, r.top + 1.6f, r.left + 3.2f, r.bottom - 1.6f), m_brush.Get());
 }
 
+static constexpr int kDotStep = 22, kDotTile = kDotStep * 16;  // one dot every 22 px
+
 void UiRenderer::initEmber(ID2D1DeviceContext* dc) {
-    constexpr UINT32 kStep = 22;  // one dot every 22 px
-    uint32_t px[kStep * kStep] = {};
-    px[kStep / 2 * kStep + kStep / 2] = 0x24242424;  // white at 14 %, premultiplied
-    Microsoft::WRL::ComPtr<ID2D1Bitmap> dot;
-    const auto format = D2D1::BitmapProperties(D2D1::PixelFormat(DXGI_FORMAT_B8G8R8A8_UNORM, D2D1_ALPHA_MODE_PREMULTIPLIED));
-    if (SUCCEEDED(dc->CreateBitmap(D2D1::SizeU(kStep, kStep), px, kStep * 4, format, &dot))) {
-        dc->CreateBitmapBrush(dot.Get(), D2D1::BitmapBrushProperties(D2D1_EXTEND_MODE_WRAP, D2D1_EXTEND_MODE_WRAP), &m_dots);
-    }
-    Microsoft::WRL::ComPtr<ID2D1GradientStopCollection> stops;
-    const D2D1_GRADIENT_STOP corner[] = {{0.0f, raw(0xFF6A1A, 0.26f)}, {1.0f, raw(0xFF6A1A, 0.0f)}};
-    if (SUCCEEDED(dc->CreateGradientStopCollection(corner, 2, &stops))) {
-        dc->CreateRadialGradientBrush(D2D1::RadialGradientBrushProperties({}, {}, 1.0f, 1.0f), stops.Get(), &m_emberGlow);
-    }
-    const D2D1_GRADIENT_STOP line[] = {{0.0f, raw(0xFF6A1A, 0.0f)}, {0.35f, raw(0xFF6A1A)}, {0.5f, raw(0xFFD2A6)},
-                                       {0.65f, raw(0xFF6A1A)}, {1.0f, raw(0xFF6A1A, 0.0f)}};
-    if (SUCCEEDED(dc->CreateGradientStopCollection(line, 5, stops.ReleaseAndGetAddressOf()))) {
-        dc->CreateLinearGradientBrush(D2D1::LinearGradientBrushProperties({}, {}), stops.Get(), &m_emberLine);
-    }
+    const auto picture = [&](int w, int h, auto&& at, Microsoft::WRL::ComPtr<ID2D1Bitmap1>& out) {
+        std::vector<uint32_t> px(static_cast<size_t>(w) * h);
+        for (int y = 0; y < h; ++y) {
+            for (int x = 0; x < w; ++x) {
+                const auto [rgb, alpha] = at(x, y);  // premultiplied below
+                const auto part = [&, a = alpha](uint32_t v) { return static_cast<uint32_t>((v & 0xFF) * a + 0.5f); };
+                px[static_cast<size_t>(y) * w + x] = part(0xFF) << 24 | part(rgb >> 16) << 16 | part(rgb >> 8) << 8 | part(rgb);
+            }
+        }
+        const auto props = D2D1::BitmapProperties1(D2D1_BITMAP_OPTIONS_NONE,
+            D2D1::PixelFormat(DXGI_FORMAT_B8G8R8A8_UNORM, D2D1_ALPHA_MODE_PREMULTIPLIED), 96.0f, 96.0f);
+        if (FAILED(dc->CreateBitmap(D2D1::SizeU(w, h), px.data(), w * 4, props, &out))) out.Reset();
+    };
+    using Dot = std::pair<uint32_t, float>;
+    picture(kDotTile, kDotTile, [](int x, int y) {
+        return Dot{0xFFFFFF, x % kDotStep == kDotStep / 2 && y % kDotStep == kDotStep / 2 ? 0.14f : 0.0f};
+    }, m_dots);
+    constexpr int kGlow = 96, kLine = 256;
+    picture(kGlow, kGlow, [](int x, int y) {  // brightest at the bottom left, gone at one side's length
+        const float dx = (x + 0.5f) / kGlow, dy = 1.0f - (y + 0.5f) / kGlow;
+        return Dot{0xFF6A1A, std::max(0.0f, 1.0f - std::sqrt(dx * dx + dy * dy))};
+    }, m_emberGlow);
+    picture(kLine, 1, [](int x, int) {  // nothing, orange at 35 %, pale in the middle, and back
+        const float t = 1.0f - std::fabs((x + 0.5f) / kLine * 2.0f - 1.0f);  // 0 at the ends, 1 in the middle
+        if (t < 0.7f) return Dot{0xFF6A1A, t / 0.7f};
+        const float k = (t - 0.7f) / 0.3f;
+        const auto mix = [k](int from, int to) { return static_cast<uint32_t>(from + (to - from) * k + 0.5f); };
+        return Dot{0xFF0000u | mix(0x6A, 0xD2) << 8 | mix(0x1A, 0xA6), 1.0f};
+    }, m_emberLine);
 }
 
 // Black, square, a thin line around; the large panels get the dots, a light in the corner and along the top
@@ -500,25 +513,24 @@ void UiRenderer::drawEmberPanel(ID2D1DeviceContext* dc, const D2D1_RECT_F& r, fl
     const float w = r.right - r.left, h = r.bottom - r.top;
     if (h > 160.0f) {
         if (m_dots) {
-            m_dots->SetTransform(D2D1::Matrix3x2F::Translation(r.left, r.top));
-            m_dots->SetOpacity(fade);
-            dc->FillRectangle(r, m_dots.Get());
+            constexpr float kTile = static_cast<float>(kDotTile);
+            for (float y = 0.0f; y < h; y += kTile) {
+                for (float x = 0.0f; x < w; x += kTile) {
+                    const float tw = std::min(kTile, w - x), th = std::min(kTile, h - y);
+                    dc->DrawBitmap(m_dots.Get(), D2D1::RectF(r.left + x, r.top + y, r.left + x + tw, r.top + y + th), fade,
+                                   D2D1_BITMAP_INTERPOLATION_MODE_LINEAR, D2D1::RectF(0.0f, 0.0f, tw, th));
+                }
+            }
         }
         if (m_emberGlow) {
-            m_emberGlow->SetCenter(D2D1::Point2F(r.left, r.bottom));
-            m_emberGlow->SetRadiusX(w * 0.9f);
-            m_emberGlow->SetRadiusY(std::min(h * 0.4f, 320.0f));
-            m_emberGlow->SetOpacity(fade);
-            dc->FillRectangle(r, m_emberGlow.Get());
+            dc->DrawBitmap(m_emberGlow.Get(), D2D1::RectF(r.left, r.bottom - std::min(h * 0.4f, 320.0f), r.left + w * 0.9f, r.bottom),
+                           0.26f * fade, D2D1_BITMAP_INTERPOLATION_MODE_LINEAR);
         }
     }
     m_brush->SetColor(marked ? raw(edge, fade) : raw(0xFFFFFF, 0.16f * fade));
     dc->DrawRectangle(D2D1::RectF(r.left + 0.5f, r.top + 0.5f, r.right - 0.5f, r.bottom - 0.5f), m_brush.Get(), marked ? 1.5f : 1.0f);
     if (m_emberLine && h > 60.0f) {
-        m_emberLine->SetStartPoint(D2D1::Point2F(r.left, r.top));
-        m_emberLine->SetEndPoint(D2D1::Point2F(r.right, r.top));
-        m_emberLine->SetOpacity(fade);
-        dc->FillRectangle(D2D1::RectF(r.left, r.top, r.right, r.top + 2.0f), m_emberLine.Get());
+        dc->DrawBitmap(m_emberLine.Get(), D2D1::RectF(r.left, r.top, r.right, r.top + 2.0f), fade, D2D1_BITMAP_INTERPOLATION_MODE_LINEAR);
     }
 }
 
