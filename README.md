@@ -96,6 +96,7 @@ Un plugin `.asi` qui pose les objets à collectionner et les points d'intérêt 
 
 #### 🗺️ Sur la grande carte
 - **Des icônes dessinées pour le mod**, une par famille d'objets, en **quatre thèmes** : Néon, Arcade, Stickers et Braise. Le menu, les fiches et le suivi de collecte prennent le même style. Le thème se change d'un clic, en haut des réglages.
+- **Icônes au choix**, séparément du thème : réglage « Icônes » : celles du thème, « Style jeu » (comme les lieux du jeu), « Pastilles » (rondes, en couleur) ou « Sombres ».
 - **Plus de 4 000 marqueurs MapGenie** (et ceux de Gamersky, dont ses 106 coffres jaunes, ajoutés aussi à MapGenie) posés au bon endroit sur la carte du jeu, y compris sur écran ultralarge, sans clignotement pendant les déplacements.
 - **Fiche détaillée** au survol d'une icône : titre, emplacement expliqué en français (3 155 descriptions traduites), distance, et si l'objet est déjà collecté.
 - **À la souris comme à la manette** : la fiche s'ouvre aussi quand le sélecteur de la manette passe sur une icône.
@@ -236,6 +237,7 @@ Tout se règle dans le menu (`N`, onglet Réglages). Les réglages sont enregist
 |---|---|---|
 | Langue de l'interface | `ui_language` | `fr`, `en`, `ru`, `zh` |
 | Thème des icônes et du menu | `icon_style` | `neon` (par défaut), `arcade`, `stickers`, `ember` |
+| Icônes | `icon_set` | `theme` (par défaut), `game`, `dots`, `dark` |
 | Suivi de collecte sur la carte | `show_tracker` | `1` / `0` |
 | Synchronisation avec le jeu | `game_sync` | `1` (par défaut) / `0` |
 | Son quand un point est collecté | `collect_sound` | `1` (par défaut) / `0` |
@@ -354,6 +356,7 @@ If the icons lag behind or run ahead while the map moves, try **Automatic Sync D
 ### Features
 
 - **Icons drawn for the mod**, one per family of items, in **four themes**: Neon, Arcade, Stickers and Ember. The menu, the cards and the collection tracker take the same look. Change the theme with one click, at the top of the settings.
+- **Pick the icons apart from the theme**: the "Icons" setting has the theme's own, "As the game" (like the places of the game), "Dots" (round, in full colour) or "Dark".
 - **Setup guide** the first time you open the map: language, markers, your first filter, minimap, sound… It can be opened again from the settings.
 - **On the pause map**: 4,000+ MapGenie markers (plus Gamersky's, whose 106 yellow boxes are added to MapGenie too) at the right place, ultrawide included, no flicker while panning. A detailed card on hover (title, location, distance, collected or not), **with the mouse or the controller's map selector**. Menu (`N`) with filters (**kept from one session to the next**), **your own filter presets** (up to 8 named selections, one click to switch), search and settings; teleport (`G`) and manual marking (`C`).
 <p align="center">
@@ -457,7 +460,7 @@ Leonida-Map-Tracker is an **unofficial derivative** of **LeonidaInteractiveMap 1
 - **Game categories, minimap icons and the controller's selector**: own research of Leonida-Map-Tracker, read from the game while it runs.
 - **List of the 100% checklist** (lines, goals, weights and codes): [SumoNoir Achievements](https://github.com/Sumo1433/SumoNoir-Achievements), © 2026 SumoNoir, MIT, see [licenses/SumoNoir-Achievements-MIT.txt](licenses/SumoNoir-Achievements-MIT.txt). The mod asks the game itself for the figures.
 - **Positions of doubloons and basketball hoops**: map data from [jeanropke's interactive map](https://jeanropke.github.io/GTAVIMap/).
-- **Map icons and the four themes**: drawn for Leonida-Map-Tracker, MIT like the code.
+- **Map icons and the four themes**: drawn for Leonida-Map-Tracker, MIT like the code. The flat packs ("As the game", "Dots", "Dark") use glyphs from [Material Design Icons](https://pictogrammers.com/library/mdi/), © Pictogrammers, Apache-2.0, see [licenses/Material-Design-Icons-Apache-2.0.txt](licenses/Material-Design-Icons-Apache-2.0.txt).
 - **Map data and the original icons**: [MapGenie](https://mapgenie.io/grand-theft-auto-6/maps/leonida) and [Gamersky](https://www.gamersky.com/tools/map/gta6/), as shipped by the original project. French texts are translations of MapGenie's descriptions.
 - **Idea of syncing with the game's own collectible ids, and the list of still-unnamed collectible ids**: [LootGoblinTracker](https://github.com/Matotoru/LootGoblinTracker) by Matotoru. None of its code is included.
 - **Runtime**: [ViceHook](https://github.com/0x000NULL/vicehook), [VODKA](https://github.com/skuza-oss/vodka).
