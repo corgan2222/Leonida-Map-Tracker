@@ -456,9 +456,9 @@ Leonida-Map-Tracker is an **unofficial derivative** of **LeonidaInteractiveMap 1
 - **Game categories, minimap icons and the controller's selector**: own research of Leonida-Map-Tracker, read from the game while it runs.
 - **List of the 100% checklist** (lines, goals, weights and codes): [SumoNoir Achievements](https://github.com/Sumo1433/SumoNoir-Achievements), © 2026 SumoNoir, MIT, see [licenses/SumoNoir-Achievements-MIT.txt](licenses/SumoNoir-Achievements-MIT.txt). The mod asks the game itself for the figures.
 - **Positions of doubloons and basketball hoops**: map data from [jeanropke's interactive map](https://jeanropke.github.io/GTAVIMap/).
-- **Map icons and the three themes**: drawn for Leonida-Map-Tracker, MIT like the code.
+- **Map icons and the four themes**: drawn for Leonida-Map-Tracker, MIT like the code.
 - **Map data and the original icons**: [MapGenie](https://mapgenie.io/grand-theft-auto-6/maps/leonida) and [Gamersky](https://www.gamersky.com/tools/map/gta6/), as shipped by the original project. French texts are translations of MapGenie's descriptions.
 - **Idea of syncing with the game's own collectible ids, and the list of still-unnamed collectible ids**: [LootGoblinTracker](https://github.com/Matotoru/LootGoblinTracker) by Matotoru. None of its code is included.
 - **Runtime**: [ViceHook](https://github.com/0x000NULL/vicehook), [VODKA](https://github.com/skuza-oss/vodka).
 
-All map data, icons and artwork belong to their respective owners (MapGenie, Gamersky, Rockstar Games). Screenshots are from the author's own game, except the 100% tab and the three themes, drawn by the mod outside the game. This project contains no game files. It is not affiliated with or endorsed by Rockstar Games, Take-Two Interactive, MapGenie or Gamersky. Use at your own risk.
+All map data, icons and artwork belong to their respective owners (MapGenie, Gamersky, Rockstar Games). Screenshots are from the author's own game, except the 100% tab and the four themes, drawn by the mod outside the game. This project contains no game files. It is not affiliated with or endorsed by Rockstar Games, Take-Two Interactive, MapGenie or Gamersky. Use at your own risk.
