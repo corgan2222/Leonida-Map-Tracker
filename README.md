@@ -4,7 +4,8 @@
 
 <p align="center">
   <b>Les objets à collectionner et votre progression, sur la carte du jeu elle-même.</b><br>
-  <i>Collectibles and your progress, on the game's own map.</i>
+  <i>Collectibles and your progress, on the game's own map.</i><br>
+  <i>Sammelobjekte und dein Fortschritt, direkt auf der Karte des Spiels.</i>
 </p>
 
 <p align="center">
