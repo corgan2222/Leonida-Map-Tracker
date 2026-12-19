@@ -7,19 +7,27 @@
   "Big Bank": "Große Bank",
   "Bus Stop": "Bushaltestelle",
   "Car Wash": "Autowaschanlage",
+  "Casual & Street": "Casual & Street",
   "Club": "Club",
   "Contact": "Kontakt",
   "Convenience Store": "Minimarkt",
   "Electric Charger": "Ladestation",
+  "Electronics": "Elektronik",
   "Fast Food": "Fastfood",
   "Ferry Terminal": "Fährterminal",
+  "Footwear": "Schuhe",
+  "Formal": "Elegant",
   "Garage": "Garage",
   "Gas Station": "Tankstelle",
   "Gym": "Fitnessstudio",
+  "Hair & Beauty": "Haar & Kosmetik",
   "High-End Jewelry Store": "Edeljuwelier",
+  "Jason's Magazine Style": "Jasons Magazinstyles",
   "Kitty Litter Lab": "Katzenstreulabor",
   "Liquor Store": "Spirituosenladen",
   "Low-End Jewelry Store": "Einfacher Juwelier",
+  "Lucia's Magazine Style": "Lucias Magazinstyles",
+  "Magazine Tattoo": "Tattoos aus Magazinen",
   "Mod Shop": "Tuningwerkstatt",
   "Moses Vehicle": "Fahrzeug für Moses",
   "Pawn Shop": "Pfandleihhaus",
@@ -30,12 +38,19 @@
   "Rare Vehicle": "Seltenes Fahrzeug",
   "Rental Vehicle": "Mietfahrzeug",
   "Safe": "Tresor",
+  "Souvenir & Swimwear": "Souvenirs & Badebekleidung",
+  "Sportswear": "Sportkleidung",
+  "Tattoos": "Tattoos",
+  "Thrift": "Secondhandladen",
   "Train Station": "Bahnhof",
+  "Unique Clothing": "Einzigartige Kleidung",
+  "Watch": "Uhr",
   "Wyman's Untowables": "Wymans Autoteile"
  },
  "groups": {
   "Points of Interest": "Interessante Orte",
   "Robberies": "Überfälle",
+  "Style": "Style",
   "Vehicles": "Fahrzeuge"
  },
  "language": "de",
@@ -3602,6 +3617,363 @@
    "desc": "**Ort:** Fährt auf den unbefestigten Straßen in der Nähe der Cottonmouth Rd im Nordosten von Buckskin Swamp herum\n**Zugang:** Verschlossen\n**Alarmanlage:** Keine\n**Ortung:** Keine\n**Verkaufswert:** $3,460\n**Art:** Offroad\n**Baujahr:** 1970er, restauriert\n**Sitze:** 1\n**Zustand:** Gut\n**Spezialist:** Offroad",
    "title": "BF Bandito (1977)"
   },
+  "1091200": {
+   "desc": "**Stil:** Casual",
+   "title": "Slinger, Southside"
+  },
+  "1091201": {
+   "desc": "**Stil:** Casual",
+   "title": "Slinger, Ocean Beach"
+  },
+  "1091202": {
+   "desc": "**Stil:** Casual",
+   "title": "THIS/THAT, Ocean Beach"
+  },
+  "1091203": {
+   "desc": "**Stil:** Casual",
+   "title": "MID, Ocean Beach"
+  },
+  "1091204": {
+   "desc": "**Stil:** Casual",
+   "title": "MID, Ocean Beach"
+  },
+  "1091205": {
+   "desc": "**Stil:** Casual",
+   "title": "THIS/THAT, Ocean Beach"
+  },
+  "1091206": {
+   "desc": "**Stil:** Streetwear"
+  },
+  "1091207": {
+   "desc": "**Stil:** Streetwear"
+  },
+  "1091208": {
+   "desc": "**Stil:** Casual",
+   "title": "Slinger, Decor District"
+  },
+  "1091209": {
+   "desc": "**Stil:** Streetwear"
+  },
+  "1091210": {
+   "desc": "**Stil:** Casual",
+   "title": "THIS/THAT, Decor District"
+  },
+  "1091211": {
+   "desc": "**Stil:** Streetwear"
+  },
+  "1091212": {
+   "desc": "**Stil:** Casual",
+   "title": "Slinger, Downtown"
+  },
+  "1091213": {
+   "desc": "**Stil:** Casual",
+   "title": "Slinger, Tequesta"
+  },
+  "1091214": {
+   "desc": "**Stil:** Casual",
+   "title": "THIS/THAT, Waning Sands"
+  },
+  "1091215": {
+   "desc": "**Stil:** Casual",
+   "title": "MID, Waning Sands"
+  },
+  "1091216": {
+   "desc": "**Stil:** Casual",
+   "title": "Slinger, Peacock Bay"
+  },
+  "1091217": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Alpha Sports, Ocean Beach"
+  },
+  "1091218": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Alpha Sports, Ocean Beach"
+  },
+  "1091219": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Endzone, Ocean Beach"
+  },
+  "1091220": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Endzone, Ocean Beach"
+  },
+  "1091221": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Alpha Sports, Ocean Beach"
+  },
+  "1091222": {
+   "desc": "**Stil:** Sportkleidung"
+  },
+  "1091223": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Endzone, Washington Beach"
+  },
+  "1091224": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Endzone, Downtown"
+  },
+  "1091225": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Alpha Sports, Ocean Beach"
+  },
+  "1091226": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Alpha Sports, Downtown"
+  },
+  "1091227": {
+   "desc": "**Stil:** Sportkleidung",
+   "title": "Alpha Sports, Waning Sands"
+  },
+  "1091228": {
+   "desc": "**Stil:** Elegant",
+   "title": "Ferruccio Tucci, Ocean Beach"
+  },
+  "1091229": {
+   "desc": "**Stil:** Elegant",
+   "title": "Nola, Ocean Beach"
+  },
+  "1091230": {
+   "desc": "**Stil:** Elegant",
+   "title": "Ferruccio Tucci, Ocean Beach"
+  },
+  "1091231": {
+   "desc": "**Stil:** Elegant",
+   "title": "Nola, Ocean Beach"
+  },
+  "1091232": {
+   "desc": "**Stil:** Elegant",
+   "title": "Nola, Decor District"
+  },
+  "1091233": {
+   "desc": "**Stil:** Elegant",
+   "title": "Ferruccio Tucci, Decor District"
+  },
+  "1091234": {
+   "desc": "**Stil:** Elegant",
+   "title": "Ferruccio Tucci, Waning Sands"
+  },
+  "1091235": {
+   "desc": "**Stil:** Elegant",
+   "title": "Nola, Peacock Bay"
+  },
+  "1091236": {
+   "desc": "**Stil:** Elegant",
+   "title": "Nola, Capri"
+  },
+  "1091237": {
+   "desc": "**Stil:** Elegant",
+   "title": "Ferruccio Tucci, Capri"
+  },
+  "1091238": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091239": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091240": {
+   "desc": "**Stil:** Bademode"
+  },
+  "1091241": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091242": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091243": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091244": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091245": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091252": {
+   "title": "Schillkalk-Kästchen"
+  },
+  "1091254": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091255": {
+   "title": "Souvenirladen"
+  },
+  "1091257": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091258": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091259": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091260": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091261": {
+   "desc": "**Stil:** Souvenir"
+  },
+  "1091262": {
+   "desc": "**Stil:** Secondhand\n**Ausstattung:**\n- Spielautomat"
+  },
+  "1091263": {
+   "desc": "**Stil:** Secondhand"
+  },
+  "1091264": {
+   "desc": "**Stil:** Secondhand"
+  },
+  "1091265": {
+   "desc": "**Stil:** Secondhand"
+  },
+  "1091266": {
+   "desc": "**Stil:** Secondhand"
+  },
+  "1091267": {
+   "title": "Callus, Decor District"
+  },
+  "1091268": {
+   "title": "WHS, Downtown"
+  },
+  "1091269": {
+   "title": "Podium Sports, Downtown"
+  },
+  "1091270": {
+   "title": "WHS, Downtown"
+  },
+  "1091271": {
+   "title": "Callus, Ocean Beach"
+  },
+  "1091272": {
+   "title": "Podium Sports, Ocean Beach"
+  },
+  "1091273": {
+   "title": "WHS, Little Cuba"
+  },
+  "1091274": {
+   "title": "WHS, Ocean Beach"
+  },
+  "1091275": {
+   "title": "Podium Sports, Waning Sands"
+  },
+  "1091276": {
+   "title": "Callus, Waning Sands"
+  },
+  "1091277": {
+   "title": "Callus, Ocean Beach"
+  },
+  "1091278": {
+   "title": "Podium Sports, Ocean Beach"
+  },
+  "1091279": {
+   "title": "Podium Sports, Tequesta"
+  },
+  "1091280": {
+   "title": "Podium Sports, Southside"
+  },
+  "1091281": {
+   "title": "WHS, Port Gellhorn"
+  },
+  "1091282": {
+   "title": "Callus, Capri"
+  },
+  "1091284": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091285": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091286": {
+   "desc": "**Stil:** Barbier\n**Ausstattung:**\n- Make-up\n- Bar"
+  },
+  "1091287": {
+   "desc": "**Stil:** Barbier"
+  },
+  "1091288": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091289": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091290": {
+   "desc": "**Stil:** Barbier"
+  },
+  "1091291": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091292": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091293": {
+   "desc": "**Stil:** Unisex\n**Ausstattung:**\n- Make-up"
+  },
+  "1091294": {
+   "desc": "**Stil:** Unisex"
+  },
+  "1091295": {
+   "desc": "**Stil:** Unisex"
+  },
+  "1091296": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091297": {
+   "desc": "**Stil:** Barbier"
+  },
+  "1091298": {
+   "desc": "**Stil:** Unisex\n**Ausstattung:**\n- Make-up"
+  },
+  "1091299": {
+   "desc": "**Stil:** Unisex\n**Ausstattung:**\n- Make-up"
+  },
+  "1091300": {
+   "desc": "**Stil:** Schönheitssalon\n**Ausstattung:**\n- Nageldesignerin\n- Make-up"
+  },
+  "1091301": {
+   "desc": "**Stil:** Unisex\n**Ausstattung:**\n- Make-up"
+  },
+  "1091302": {
+   "desc": "**Stil:** Geometric & Blackwork"
+  },
+  "1091303": {
+   "desc": "**Stil:** New School"
+  },
+  "1091304": {
+   "desc": "**Stil:** New School"
+  },
+  "1091305": {
+   "desc": "**Stil:** Neotraditional"
+  },
+  "1091306": {
+   "desc": "**Stil:** Old School"
+  },
+  "1091307": {
+   "desc": "**Stil:** Anime"
+  },
+  "1091308": {
+   "desc": "**Stil:** Illustrative"
+  },
+  "1091309": {
+   "desc": "**Stil:** Lettering"
+  },
+  "1091310": {
+   "desc": "**Stil:** Black & Gray"
+  },
+  "1091311": {
+   "desc": "**Stil:** American Traditional\n**Ausstattung:**\n- Geldautomat"
+  },
+  "1091312": {
+   "desc": "**Stil:** Stick and Poke"
+  },
+  "1091313": {
+   "title": "Tech Point, Ocean Beach"
+  },
+  "1091323": {
+   "title": "Super Friki Inc"
+  },
+  "1091324": {
+   "title": "Tech Point, Tequesta"
+  },
+  "1091327": {
+   "desc": "**Ausstattung:**\n- Spielautomat"
+  },
   "1096599": {
    "title": "Geldautomat (abschleppbar)"
   },
@@ -4051,6 +4423,341 @@
   },
   "1097658": {
    "title": "Labor im Lager North Crosstown"
+  },
+  "1099392": {
+   "desc": "**Ort:** Auf einem kleinen runden Tisch am Fenster im Schlafzimmer im 1. Stock einer modernen Villa an der Ravella Dr im Süden von Capri."
+  },
+  "1099393": {
+   "desc": "**Ort:** In einem Bodentresor in der gekenterten Yacht an der Küste der hakenförmigen Halbinsel an der Südseite von Belpoint."
+  },
+  "1099394": {
+   "desc": "**Ort:** An der Ecke auf den Tischen in der Mitte des Raums hinter dem Fundbüro an den Terminals von VCIA."
+  },
+  "1099395": {
+   "desc": "**Ort:** Auf einem Schrank in der Ecke der Garage an der Seite eines Herrenhauses an der Delamore Dr im Osten der Leaf Links."
+  },
+  "1099396": {
+   "desc": "**Ort:** Auf einer Kommode gegenüber einem Bett im Schlafzimmer einer weißen Villa an der Mamey Cir im Süden von Waning Sands."
+  },
+  "1099397": {
+   "desc": "**Ort:** Auf dem Nachttisch im Schlafzimmer im 1. Stock einer weiß-grünen, modernen Villa am Wasser an der Coconut Cove Ct im Westen von Capri."
+  },
+  "1099398": {
+   "desc": "**Ort:** Auf einem Tisch im Schlafzimmer im 1. Stock einer weiß-grünen, modernen Villa am Wasser an der Neptune Cir im Südosten von Vespucci Island."
+  },
+  "1099399": {
+   "desc": "**Ort:** In einem kleinen Buschlager am Strand nahe dem Gebäude Catterline Residence im Südosten von Dalton Island."
+  },
+  "1099400": {
+   "desc": "**Ort:** In einem Tresor auf einem Tisch im Flur eines weiß-grünen Hauses an der Reservoir St im Osten von Ambrosia."
+  },
+  "1099401": {
+   "desc": "**Ort:** Auf der Küchenarbeitsplatte des Southside-Drogenhauses an der SW 3rd Ave in Southside, neben der Xero Car Wash. Die Küche liegt direkt hinter der Fliegengittertür an der Rückseite. Die Luxusuhr B&G Ark Royal Ashore ist der wertvolle Gegenstand der illegalen Operation von PTT Youngin$ im Southside-Drogenhaus."
+  },
+  "1099402": {
+   "desc": "**Ort:** Auf dem Sideboard im Büro im Obergeschoss der Saber Shipping Facility an der Westbrook Drive in Balsero. Die Tür oben auf dem Dach führt dich direkt in diesen Bereich. Die B&G Ark Royal Ashore ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers in der Saber Shipping Facility."
+  },
+  "1099403": {
+   "desc": "**Ort:** Im 1. Stock des Watson Bay Safehouse in Watson Bay, auf dem Schreibtisch mit den Überwachungsmonitoren im Hauptwohnbereich. Die Uhr B&G Ark Royal Quantum ist ein wertvoller Gegenstand der illegalen Operation von La Polilla Negra im Watson Bay Safehouse."
+  },
+  "1099404": {
+   "desc": "**Ort:** Von Domestibot bewacht, in einem Lagerhaus. Zeig ihm den Mittelfinger, um die Uhr zu bekommen."
+  },
+  "1099405": {
+   "desc": "**Ort:** Auf dem Nachttisch im 1. Stock einer Hütte nahe dem Lake Tallaloko im Süden von Tallaloko."
+  },
+  "1099406": {
+   "desc": "**Ort:** Neben einem Haufen Einkaufstüten und einem Sofa auf der Dachterrasse des Gebäudes Luxx Artemis Heights an der Koko Blvd im Südwesten von Ocean Beach."
+  },
+  "1099407": {
+   "desc": "**Ort:** Auf dem runden Tisch neben dem Balkon im Schlafzimmer im 1. Stock einer weiß-grünen Villa an der Rialto Cswy am nördlichen Ufer von Casanova Island."
+  },
+  "1099408": {
+   "desc": "**Ort:** Auf einem Tisch auf dem Innenbalkon im 2. Stock, ganz hinten (Nordseite) in der Casa Guardia, einem scheinbar verlassenen Gebäude an der NW 3rd Ave in Little Cuba. Du erreichst ihn, indem du vom hinteren Dachzugang hinunterspringst, oder du nimmst im Inneren die Wendeltreppe vom Balkon im 1. Stock nach oben. Die Crowex Ambassador ist ein wertvoller Gegenstand der illegalen Operation der Guardia Brothers in der Casa Guardia.",
+   "title": "Crowex Ambassador – Gold"
+  },
+  "1099409": {
+   "desc": "**Ort:** In einem Tresor im Erdgeschoss des Treppenhauses hinten im verlassenen Marbelle Hotel an der NW 8th St im Süden von Crosstown."
+  },
+  "1099410": {
+   "desc": "**Ort:** Oben auf einem Tisch in der Mitte des Gepäckraums im Terminal E des Port Vice City am nordwestlichen Ende der Insel"
+  },
+  "1099411": {
+   "desc": "**Ort:** An der Ecke des Fernsehtisches gegenüber dem Bett im Schlafzimmer im 1. Stock der weiß-türkisen Villa am Wasser, am nordwestlichen Rand der Neptune Cir auf Vespucci Island."
+  },
+  "1099412": {
+   "desc": "**Ort:** Auf dem Couchtisch im Büro im 1. Stock des Gebäudes Palmer Fisheries am Südende von Bobcat Key. Die Luxusuhr Crowex Octane „Elite“ ist ein wertvoller Gegenstand der illegalen Operation von La Polilla Negra im Palmer Fishing Warehouse.",
+   "title": "Crowex Octane 'Elite' 'Bobby Ambrose' – Gold"
+  },
+  "1099413": {
+   "desc": "**Ort:** Auf einem Schminktisch im Schlafzimmer der vorletzten Wohnung auf der rechten Seite im obersten Stock des Gebäudes Park Apartments im Osten von VCIA."
+  },
+  "1099414": {
+   "desc": "**Ort:** Auf dem Schreibtisch im Garagenbüro des Leonida Carrier Warehouse in Balsero. Erreiche den Raum über den westlichen Garageneingang oder klettere die Außenleiter an der Südostseite des Gebäudes hinauf, um aufs Dach zu gelangen. Die Crowex Octane „Midas“ ist ein wertvoller Gegenstand der illegalen Operation im Leonida Carrier Warehouse."
+  },
+  "1099415": {
+   "desc": "**Ort:** Auf dem Fernsehtisch gegenüber dem Bett im Schlafzimmer im 1. Stock eines weiß-türkisen Hauses am Wasser, am Ende der Sackgasse der Coconut Cove Ct im Westen von Capri."
+  },
+  "1099416": {
+   "desc": "**Ort:** Auf einem kleinen runden Beistelltisch neben der Tür auf der Ostseite eines Büros an der Südseite der verlassenen Kingpin Bowling, an der US-9 in Port Gellhorn. Die Crowex Octane „Orca“ ist ein wertvoller Gegenstand der illegalen Operation von Kolt & Associates in der Kingpin Bowling."
+  },
+  "1099417": {
+   "desc": "**Ort:** Auf der Bettecke im Elternschlafzimmer eines gelben Hauses mit Rundauffahrt an der Clovis Way im Nordwesten von Capri."
+  },
+  "1099418": {
+   "desc": "**Ort:** Auf der Kommode im Schlafzimmer im Partyhaus an der Dolphin Dr im Norden von Key Lento."
+  },
+  "1099419": {
+   "desc": "**Ort:** Auf der Ecke eines Außensofas auf dem oberen Balkon an der Rückseite eines großen Herrenhauses am Ende der Sackgasse an der Ocean Sound Rd im Süden von Catalan Key."
+  },
+  "1099420": {
+   "desc": "**Ort:** In einem Tresor auf einem Schrank im Hauptbüro hinter dem Empfangstresen von Augie's Accounging Solutions an der NW 8th St im Osten von Rockridge."
+  },
+  "1099421": {
+   "desc": "**Ort:** Auf dem Tisch mit Fernseher und Spielkonsole direkt hinter dem Haupteingang des Kamar-Devon-Community-Center an der EL Joven Blvd in Southside. Die Novak Laurent Argonaut ist ein wertvoller Gegenstand der illegalen Operation von PTTYoungin$ im Kamar-Devon-Community-Center."
+  },
+  "1099422": {
+   "desc": "**Ort:** Auf einem kleinen L-förmigen Sofa auf der Dachterrasse des Gebäudes Condatis an der Koko Blvd im Süden von Ocean Beach."
+  },
+  "1099423": {
+   "desc": "**Ort:** In einem Tresor auf dem Nachttisch im Schlafzimmer der linken Wohnung an der Seite des Gebäudes Farmacia Tu Salud, an der Ecke von NW 3rd St und NW 4th Ave in Little Cuba."
+  },
+  "1099424": {
+   "desc": "**Ort:** Hinten in einem geschlossenen Seecontainer, oben auf einem Stapel mehrerer anderer Seecontainer im Hafen nahe der US-28 im Nordosten von Millport."
+  },
+  "1099425": {
+   "desc": "**Ort:** Du erhältst sie nach einem interaktiven Ereignis mit Naked John."
+  },
+  "1099426": {
+   "desc": "**Ort:** Auf einem Kissen in einer kleinen Nische mit Fenster im 2. Stock einer Villa an der Coconut Cove Ct im Westen von Capri",
+   "title": "Lucias Frisur – Dutt, hoch, MyMy-Clip"
+  },
+  "1099427": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Holztisch an der Wand auf dem Dach des Annabelle Hotel & Suites an der Thompson Ave im Süden von Ocean Beach",
+   "title": "Lucias Frisur – Spiky Bun, Framing"
+  },
+  "1099428": {
+   "desc": "**Ort:** Auf dem Boden unter einer Studiolampe im Lagerraum des Studios In House an der NE 17th St im Süden des Decor District",
+   "title": "Lucias Frisur – Dutt, Framing (Wellen), Blumenschmuck"
+  },
+  "1099429": {
+   "desc": "**Ort:** Auf dem Boden neben einem kleinen Whirlpool auf dem untersten Dach des Albany Hotel an der Shorebeach Rd in Washington Beach",
+   "title": "Lucias Frisur – Pixie"
+  },
+  "1099430": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Bett im Schlafzimmer von Apartment 05 im gelben Apartmentkomplex an der Mirimar Dr in La Perle",
+   "title": "Lucias Frisur – Twin Buns, hoch, altrosa"
+  },
+  "1099431": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Glastisch im Wohnzimmer eines cremefarbenen Backsteinhauses an der Grisette Ave in der Mitte von Hamlet",
+   "title": "Lucias Frisur – Buzz Cut, Netz, Ohrhöhe"
+  },
+  "1099432": {
+   "desc": "**Ort:** Auf dem Boden unter einem Stuhl am ekligen Pool vor dem Starlet Motel am US-183 im Nordosten von Gellhorn",
+   "title": "Lucias Frisur – Lilac-Brown 90s Beachy Waves"
+  },
+  "1099433": {
+   "desc": "**Ort:** Scanne das Magazin unter dem Gartenstuhl am Ende des Balkons im Obergeschoss des beigen, quadratischen Hauses an der Ecke Ignatius Rd und Gellhorn Ave im Westen von Port Gellhorn",
+   "title": "Jasons Frisur – Vokuhila mit Undercut, platinblond"
+  },
+  "1099434": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Boden zwischen einem Beistelltisch und einem Gartenstuhl auf dem Dach des achteckigen Hotels am Ufer abseits der Dolphin Dr im Nordwesten von Key Lento",
+   "title": "Jasons Frisur – Cornrows, Top Knot, rot"
+  },
+  "1099435": {
+   "desc": "**Ort:** Auf dem Boden vor der Tür zum Wartungsraum am Ende der Gasse zwischen Mrs B's und Phil's Ammunation abseits des El Joven Blvd im Süden von Southside",
+   "title": "Jasons Frisur – Green-Red Triangle Buzz Cut"
+  },
+  "1099436": {
+   "desc": "**Ort:** Scanne das Magazin unter dem Gartenstuhl am westlichen Ende des Dachs von The Emerald an der Thompson Ave im Norden von Ocean Beach",
+   "title": "Jasons Frisur – Bob, Seitenscheitel, blond-braun"
+  },
+  "1099437": {
+   "desc": "**Ort:** Scanne das Magazin auf der Liege am Pool hinten in der großen Villa am Wasser abseits der Ocean Sound Rd im Süden von Catalan Key",
+   "title": "Jasons Frisur – Spikes, Volumen, hellblond"
+  },
+  "1099438": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Schachtisch unter den grünen Markisen im Park am Wasser abseits des Delphino Cir in Bayside",
+   "title": "Jasons Frisur – Buzz Cut, Leopardenmuster, bunt"
+  },
+  "1099439": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Tisch im Wohnzimmer des blauen Hauses an der Ecke NW 25th Pl und NW 26th St im Südwesten von Balsero",
+   "title": "Jasons Frisur – Buzz Cut, Rose"
+  },
+  "1099440": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Bett im Schlafzimmer des verdreckten Wohnwagens an der Ecke Peach Palm Dr und Egret Ln im Norden von Key Lento",
+   "title": "Bart – Goatee, kantig"
+  },
+  "1099441": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Stuhl in der Ecke des Schlafzimmers im Obergeschoss eines Hauses am Wasser an der Kingston Rd in der nördlichen Hälfte von Watson Bay",
+   "title": "Bart – Cowboy-Hufeisenbart"
+  },
+  "1099442": {
+   "desc": "**Ort:** Auf einer Bank an der zentralen Terrasse auf dem untersten Dach des Eternity Apartments Gebäudes an der SW 5th Ave im Süden von Tequesta",
+   "title": "Bart – Walrus Mustache"
+  },
+  "1099443": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Tisch im Flur direkt hinter der Rezeption im Rezeptionsbüro der Plaza Island an der Sweetbay Rd im Westen von Watson Bay",
+   "title": "Bart – Koteletten"
+  },
+  "1099444": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Marmorsims oben an der Wendeltreppe in der Mall an der NE 18th St in der Mitte des Decor District",
+   "title": "Bart – Van Dyke"
+  },
+  "1099445": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Sofa im weißen Wohnwagen mit dem müllübersäten Garten an der NW 22nd Pl im Südwesten von Balsero",
+   "title": "Bart – Holzfäller"
+  },
+  "1099446": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Schreibtisch im hinteren Büro im Gebäude Worn Out Warehouse an der NW 17th St im Südosten von Balsero",
+   "title": "Make-up – 80s Pop Shimmer"
+  },
+  "1099447": {
+   "desc": "**Ort:** Scanne das Magazin unter dem Gartenstuhl neben dem Pool vor dem Easy Inn am I-404 im Nordosten von Port Gellhorn",
+   "title": "Make-up – Blue Smoky"
+  },
+  "1099448": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Esstisch im gelben Haus voller Schaufensterpuppen an der Ecke Prosperity St und Grace Ave im Westen von Belville",
+   "title": "Make-up – Pinke Cateyes mit Diamanten"
+  },
+  "1099449": {
+   "desc": "**Ort:** Scanne das Magazin an der Ecke eines Holztischs auf dem unteren Dach des Luxx Artemis Heights an der Koko Blvd im Südwesten von Ocean Beach",
+   "title": "Make-up – Orange Purple Neon Cat Eye"
+  },
+  "1099450": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Bett im Schlafzimmer des blauen Hauses am Wasser an der Sunset Dr an der Westküste von Key Lento",
+   "title": "Make-up – Abendröte"
+  },
+  "1099451": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Boden im Flur zum Lagerraum hinten im Sequoia Theater an der Ecke Palmetto Ave und Cicada Ave in Hamlet",
+   "title": "Make-up – Gothic, Granat"
+  },
+  "1099452": {
+   "desc": "**Ort:** Scanne das Magazin auf einem Aktenschrank mitten in einem Büroraum neben der Dachzugangstür im 1. Stock des Lot 6 Gebäudes an der NE 15th St im Westen von Stockyard",
+   "title": "Make-up – Tigeraugen"
+  },
+  "1099453": {
+   "desc": "**Ort:** Scanne das Magazin unter dem Stuhl neben dem Hintereingang des Abisomo Key State Park Lifeguard Office an der Cascade Dr im Westen von Abismo Key",
+   "title": "Make-up – Popstar"
+  },
+  "1099454": {
+   "desc": "**Ort:** Scanne das Magazin an der Ecke des roten Sims neben dem Seiteneingang des Hauses Welcome to the Hellhole an der Gellhorn Ave im Norden von Port Gellhorn",
+   "title": "Tattoo – Circles-of-Hell-Schädel"
+  },
+  "1099455": {
+   "desc": "**Ort:** Scanne das Magazin auf der Matratze im Erdgeschoss des verlassenen Wintergartens in der Nähe des Moonstone Hwy im Westen von North Kelly County",
+   "title": "Tattoo – Tarotkarte „Turm“ & Tarotkarte „Hohepriesterin“"
+  },
+  "1099456": {
+   "desc": "**Ort:** Scanne das Magazin neben dem kaputten Stuhl unter der Brücke des Flamingo Pkwy in der Nähe der Skulptur „Neptun erhebt sich“ an der Dominoe St im Norden von Washington Beach",
+   "title": "Tattoo – Vice-City-Monsterskulptur"
+  },
+  "1099457": {
+   "desc": "**Ort:** Scanne das Magazin unter dem Schreibtisch im verwüsteten Büro von Benson Rentals, das mit satanischen Schriftzügen bedeckt ist, am SR-45 im Westen von Grayson",
+   "title": "Tattoo – Zombiereh"
+  },
+  "1099458": {
+   "desc": "**Ort:** Scanne das Magazin zwischen zwei Zelten in einem Lager unter der Brücke am Fluss zwischen Frogswater und Gellhorn",
+   "title": "Tattoo – The Bridge to Enlightenment"
+  },
+  "1099459": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Werktisch in der Ecke oben auf dem Feuerwachturm in den Bergen des Mount Kalaga National Park",
+   "title": "Tattoo – Graffiti Point"
+  },
+  "1099460": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Boden im hinteren Teil des Lagerraums, erreichbar durch eine Seitentür an der Vorderseite des Lagerhauses am Wasser in der Nähe des Oceanarium in Catalan Key",
+   "title": "Tattoo – Humanatee & Verführerische Meerjungfrau"
+  },
+  "1099461": {
+   "desc": "**Ort:** Scanne das Magazin vor dem Eingang eines alten Wohnmobils in einem Obdachlosenlager im Wald abseits der Butternut Rd in Gellhorn",
+   "title": "Tattoo – Home Street Home"
+  },
+  "1099462": {
+   "desc": "**Ort:** Scanne das Magazin am Ufer zwischen zwei Gartenstühlen in der Nähe des Ortes „Luftkissenboot-Unfall“ auf der südlichsten Insel der Sandbars",
+   "title": "Tattoo – „Glide or Die“-Luftkissenboot"
+  },
+  "1099463": {
+   "desc": "**Ort:** Scanne das Magazin auf dem Sofa mit Blick auf den Wrestling-Ring im Garten eines weiß-grünen Hauses an der Grisette Ave in Hamlet",
+   "title": "Tattoo – Backyard-Wrestling-Gürtel & Luchadora"
+  },
+  "1099464": {
+   "desc": "**Ort:** Scanne das Magazin neben dem Gartenstuhl im Vorgarten des Raumschiffhauses an der Cedar St im Westen von Ambrosia",
+   "title": "Tattoo – Männer vom Mars & Frauen von der Venus"
+  },
+  "1099465": {
+   "desc": "**Ort:** Scanne das Magazin auf einer Holzplattform am nördlichen Strand der mittleren Insel der Permit Keys",
+   "title": "Tattoo – The Freedom Raft"
+  },
+  "1099466": {
+   "desc": "**Ort:** Scanne das Magazin auf einem verlassenen Wohnmobil neben den Bahngleisen in der Nähe des SR-37 im Südwesten von Lummox County",
+   "title": "Tattoo – Feenwaldgnom"
+  },
+  "1099467": {
+   "desc": "**Ort:** Scanne das Magazin auf einer Decke neben einer Matratze in einem kleinen Lager im Wald in der Nähe der Forest Mill Rd im Osten des Mount Kalaga National Park",
+   "title": "Tattoo – Selbst der Tod scheidet uns nicht & Ein Leben, eine Liebe"
+  },
+  "1099468": {
+   "desc": "**Ort:** Scanne das Magazin auf dem mittleren Tisch auf der hinteren Terrasse am Eingang der verlassenen Minigolfanlage Dino Golf am SR-32 im Süden von Frogswater",
+   "title": "Tattoo – „Tee'd Off“-Dino"
+  },
+  "1099469": {
+   "desc": "**Ort:** Scanne das Magazin hinten in einem offenen Schiffscontainer am Strand in der Nähe des gekenterten Frachtschiffs auf den kleinen Inseln in der Mitte der Featherstone Islands",
+   "title": "Tattoo – Gestrandete Fracht"
+  },
+  "1099470": {
+   "desc": "**Ort:** Scanne das Magazin auf der Kirchenbank an der Wand der verlassenen Kirche in der Mitte von Bonanza",
+   "title": "Tattoo – Umherziehender Cowboy & Umherziehendes Cowgirl"
+  },
+  "1099471": {
+   "desc": "**Ort:** Hängt an einem Sonnenschirm vor dem Cone Castle.",
+   "title": "Kappe, Cone Castle"
+  },
+  "1099472": {
+   "desc": "**Ort:** An der Ecke einer Skaterampe auf einer Metallplattform, die mit dem Dach des Hauses verbunden ist.",
+   "title": "Baseballkappe, Tuff"
+  },
+  "1099473": {
+   "desc": "**Ort:** Hängt an einem Ast in der Nähe einer Leiche und eines verunglückten Fahrzeugs im Wald.",
+   "title": "Kappe, Big Bucks"
+  },
+  "1099474": {
+   "desc": "**Ort:** Auf einem Globus in der Ausstellung Hollow Earth im Erdgeschoss des Hotels.",
+   "title": "Kappe, Hohlerde"
+  },
+  "1099475": {
+   "desc": "**Ort:** Auf dem mittleren Horn einer verfallenen Triceratops-Statue auf dem Minigolfplatz.",
+   "title": "Kappe, Dino Golf"
+  },
+  "1099476": {
+   "desc": "**Ort:** Auf einem Käfig neben ein paar Fässern auf der abgelegenen Insel.",
+   "title": "Fischerhut"
+  },
+  "1099477": {
+   "desc": "**Ort:** Backyard-Wrestling-Ring – Wird aus einem Tisch im Wohnwagen geplündert. Du musst zweimal an die Tür klopfen und den Wrestler besiegen, bevor du es nehmen kannst.",
+   "title": "Maske, Luchador"
+  },
+  "1099478": {
+   "desc": "**Ort:** Auf einer Werkbank hinter dem bunten Haus an der Vela Rota Drive",
+   "title": "Atemschutz-Halbmaske"
+  },
+  "1099479": {
+   "desc": "**Ort:** Auf einem Tisch in einer abgelegenen Bar, die im Meer treibt.",
+   "title": "Pilotenbrille, US-Flagge"
+  },
+  "1099480": {
+   "desc": "**Ort:** Auf dem oberen Querträger der Brücke, erreichbar über mehrere Leitern auf der Nordseite. Sobald du die Ebene mit dem Fallschirm erreichst, geh vorsichtig – mit gezückter Waffe und gesenktem Blick ist empfehlenswert – zur Mitte der Brücke, dort liegt die Sonnenbrille neben ein paar Bungee-Seilen.",
+   "title": "Sonnenbrille, Verdant"
+  },
+  "1099481": {
+   "desc": "**Ort:** Auf einem Kühlschrank im Feuerwachturm.",
+   "title": "Wrap-around-Brille, sportlich"
+  },
+  "1099482": {
+   "desc": "**Ort:** ||In einer alternativen Welt || besucht als letzte Etappe des ||Umspannwerk-Easter-Eggs. ||",
+   "title": "Hawaii-Hemd"
+  },
+  "1099483": {
+   "desc": "**Ort:** Belohnung für das Abschließen einer Herausforderung an einem Lagerplatz abseits einer Nebenstraße in den Bergen im Westen von North Kelly County. Die Herausforderung wird ausgelöst, wenn du hier auf dem geschnitzten Holzthron etwas isst. Überlebe und schließe die Herausforderung ab, um das Circles-of-Hell-Shirt zu erhalten, und schnapp dir unbedingt die Comshot 12 „Höllenbrut“, die am Thron lehnt."
   }
  }
 }
