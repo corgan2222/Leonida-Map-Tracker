@@ -10,6 +10,7 @@
   "B.A.M. Backyard Wrestling": "B.A.M. Backyard Wrestling",
   "Bank": "Bank",
   "Bar": "Bar",
+  "Basketball Hoop": "Basketballkorb",
   "Big Bank": "Große Bank",
   "Blinged Up": "Aufgebrezelt",
   "Book Swap": "Buchtausch",
@@ -45,6 +46,7 @@
   "Gas Station": "Tankstelle",
   "Girly Pop": "Girly Pop",
   "Gold Doubloon": "Golddublone",
+  "Golf Course": "Golfplatz",
   "Gym": "Fitnessstudio",
   "Hair & Beauty": "Haar & Kosmetik",
   "High-End Jewelry Store": "Edeljuwelier",
@@ -70,7 +72,9 @@
   "Magazine Tattoo": "Tattoos aus Magazinen",
   "Magazine, Book, or Comic": "Magazin, Buch oder Comic",
   "Mattress": "Matratze",
+  "Meditation Spot": "Meditationsort",
   "Meteorite": "Meteorit",
+  "Mini-Golf Course": "Minigolfplatz",
   "Mod Shop": "Tuningwerkstatt",
   "Moses Vehicle": "Fahrzeug für Moses",
   "Mudder": "Dreckschleuder",
@@ -83,6 +87,7 @@
   "Payday Loans": "Payday Loans",
   "Pedal Power": "Pedal-Power",
   "Peewee Billboard": "Peewee-Werbetafel",
+  "Pool Table": "Billardtisch",
   "Purchasable Garage": "Kaufbare Garage",
   "Race Bikes": "Rennmotorräder",
   "Randy Vehicle": "Fahrzeug für Randy",
@@ -129,6 +134,7 @@
   "Kenton's Treasures": "Kentons Schätze",
   "Points of Interest": "Interessante Orte",
   "Robberies": "Überfälle",
+  "Sports": "Sport",
   "Standout Vehicles": "Außergewöhnliche Fahrzeuge",
   "Style": "Style",
   "Vehicles": "Fahrzeuge",
@@ -136,6 +142,491 @@
  },
  "language": "de",
  "markers": {
+  "1089456": {
+   "desc": "**Ort:** Auf dem Gelände von Slator Towing Inc, das als illegale Schrottwerkstatt genutzt wird. Der Korb hängt an einem Metallträger dort, wo die Autos zerlegt werden, vor dem Imponte Bloodbath Phoenix. Der Basketball liegt am östlichen Tor auf dem Boden.",
+   "title": "Korb 100 – Vice-Dale County"
+  },
+  "1089457": {
+   "desc": "**Ort:** Auf dem nordwestlichen Parkplatz des Jackal’s Track and Football Field. Der Korb steht neben dem Rasen an der Laufbahn und hängt an einem eigenen Pfosten. Der Basketball liegt am Ende der Laufbahn neben zwei Klappstühlen und einem Rucksack.",
+   "title": "Korb 1 – Mariana County"
+  },
+  "1089458": {
+   "desc": "**Ort:** Im Garten eines grünen Hauses an der Chestnut Dr in der Nähe der I-297. Der Korb steht in der Ecke der Einfahrt gegenüber der Garage. Der Basketball liegt unter dem Korb auf dem Boden.",
+   "title": "Korb 2 – Lummox County"
+  },
+  "1089459": {
+   "desc": "**Ort:** Im Innenhof eines U-förmigen Apartmentkomplexes. Der Korb steht genau in der Mitte neben einem Picknicktisch. Der Basketball liegt am Eingang auf dem Boden, neben einer Treppe vor einem Holzstuhl.",
+   "title": "Korb 3 – Vice-Dale County"
+  },
+  "1089460": {
+   "desc": "**Ort:** Vor einem grünen zweistöckigen Doppelhaus an der Magnolia Rd. Der Korb steht in der Ecke eines Parkplatzes davor. Der Basketball liegt am Rand des Rasens zwischen den beiden Wegen zum Doppelhaus.",
+   "title": "Korb 4 – Kelly County"
+  },
+  "1089461": {
+   "desc": "**Ort:** Vor einem gelben Haus an der Clovis Way in Capri. Der Korb steht seitlich der Einfahrt neben einem Invetero Coquette D10. Der Basketball liegt an der Seite des Hauses auf einem Gitter unter einem Regenrohr.",
+   "title": "Korb 5 – Mariana County"
+  },
+  "1089462": {
+   "desc": "**Ort:** Im hinteren Hof des Ladens The Red Lotus an der Südseite von Key Lento. Der Korb steht in der Ecke neben der Öffnung im Zaun nach hinten. Der Basketball liegt in der Nähe auf dem Pflaster zwischen einem grünen Container und einem Gabelstapler.",
+   "title": "Korb 6 – Mariana County"
+  },
+  "1089463": {
+   "desc": "**Ort:** Vor dem Haus eines eifrigen Henshaw-Anhängers an der Reservoir St am östlichen Stadtrand von Ambrosia. Der Korb steht vor dem Garagentor des Hauses. Der Basketball liegt im Garten hinter dem Haus am Zaun neben dem Tor.",
+   "title": "Korb 7 – Kelly County"
+  },
+  "1089464": {
+   "desc": "**Ort:** Vor einer großen Villa an der Westseite von Catalan Island. Der Korb steht in der Ecke der Einfahrt über einem Obey 8F Drafter. Der Basketball liegt in der Ecke der Hecken auf der rechten Seite der Einfahrt, neben einem Declasse ’20 Impaler.",
+   "title": "Korb 8 – Vice-Dale County"
+  },
+  "1089465": {
+   "desc": "**Ort:** Vor einer großen Villa auf der nordwestlichen Halbinsel von Capri. Der Korb steht in der Ecke der Einfahrt vor der Garage, vom Haus abgewandt. Der Basketball liegt in der Ecke des Gehwegs an der Seite des Hauses an der Wand.",
+   "title": "Korb 9 – Mariana County"
+  },
+  "1089466": {
+   "desc": "**Ort:** Vor einem kleinen blauen Haus an der Ecke NW 24th Pl im Südwesten von Balsero. Der Korb steht in der Ecke der Einfahrt direkt an der Straße. Der Basketball liegt unter dem Garagenvordach an der Wand zwischen einer Mülltonne und ein paar Gasflaschen.",
+   "title": "Korb 10 – Vice-Dale County"
+  },
+  "1089467": {
+   "desc": "**Ort:** Auf einem Basketballplatz in Strandnähe im Osten von Key Lento. Der Korb steht am Ende des Platzes. Der Basketball liegt auf dem Platz am südöstlichen Rand.",
+   "title": "Korb 11 – Mariana County"
+  },
+  "1089468": {
+   "desc": "**Ort:** Am Ende der Sackgasse an der Fairview Dr in Waning Sands. Der Korb steht zwischen zwei gepflasterten Einfahrten neben einer Topfpflanze. Der Basketball liegt im Gras hinter dem Korb zwischen den beiden Häusern.",
+   "title": "Korb 12 – Leonard County"
+  },
+  "1089469": {
+   "desc": "**Ort:** An einem Strandhaus an der Coconut Cove Ct an der Westseite von Capri direkt am Wasser. Der Korb steht am Rand der Einfahrt neben der Garage. Der Basketball liegt zwischen dem Korb und der Garage neben einer Gruppe von Topfpflanzen.",
+   "title": "Korb 13 – Mariana County"
+  },
+  "1089470": {
+   "desc": "**Ort:** In einer kleinen Grünanlage am Ende einer Seitenstraße, die von der Shorebeach Rd im Osten von Washington Beach abzweigt. Der Korb steht am Ende des Gehwegs gegenüber den Toiletten. Der Basketball liegt unter einem Baum links vom Korb, dort, wo sich der Weg zwischen den Büschen verengt.",
+   "title": "Korb 14 – Vice-Dale County"
+  },
+  "1089471": {
+   "desc": "**Ort:** Vor einer Villa an der Delamore Dr gegenüber den Leaf Links. Der Korb steht seitlich der Einfahrt neben einer Heckenwand. Der Basketball liegt auf dem Boden vor dem Pfosten am Eingang zum Vordereingang.",
+   "title": "Korb 15 – Vice-Dale County"
+  },
+  "1089472": {
+   "desc": "**Ort:** An der Feuerwache Nr. 35 des Vice-Dale County Fire Rescue im Zentrum von Port Vice City. Der Korb hängt an der Seite des Gebäudes zwischen den beiden großen Garagentoren. Der Basketball liegt im Gras neben dem linken Tor, zwischen einem Stromkasten und zwei Stühlen unter einem Schild „DO NOT PARK HERE“.",
+   "title": "Korb 16 – Vice-Dale County"
+  },
+  "1089473": {
+   "desc": "**Ort:** Zwischen der Northbrook Dr und der NW 4th Ave unter der I-404-Brücke hinter den PeeWees. Der Korb steht am südlichen Ende des nahen östlichen Platzes. Der Basketball liegt am Rand des westlichen Platzes neben einer Bank.",
+   "title": "Korb 17 – Vice-Dale County"
+  },
+  "1089474": {
+   "desc": "**Ort:** Im Garten einer großen Villa im Nordosten von Vespucci Island. Der Korb steht an der Nordseite des Hauses an der Garage. Der Basketball liegt in der Ecke der kleinen Stützmauer, die vor dem Korb zum Teich führt.",
+   "title": "Korb 18 – Vice-Dale County"
+  },
+  "1089475": {
+   "desc": "**Ort:** An einem kleinen blauen Haus an der Ecke SW 17th St und SW 7th Ave im Westen von Vice City, direkt außerhalb des VCIA. Der Korb steht am Ende der Einfahrt vor dem Haus. Der Basketball liegt in der linken Ecke der Veranda neben zwei Topfpflanzen.",
+   "title": "Korb 19 – Vice-Dale County"
+  },
+  "1089476": {
+   "desc": "**Ort:** Zwischen der Northbrook Dr und der NW 4th Ave unter der I-404-Brücke hinter den PeeWees. Der Korb steht am nördlichen Ende des nahen östlichen Platzes. Der Basketball liegt am Rand des westlichen Platzes neben einer Bank.",
+   "title": "Korb 20 – Vice-Dale County"
+  },
+  "1089477": {
+   "desc": "**Ort:** In einem Innenhof an der Ostseite des großen Einkaufszentrums unter freiem Himmel im Süden von Waning Sands. Der Korb steht vor dem Laden Baller World, rechts vom Eingang. Der Basketball liegt direkt unter dem Korb neben der rechten Tür.",
+   "title": "Korb 21 – Leonard County"
+  },
+  "1089478": {
+   "desc": "**Ort:** An einem kleinen Haus am Fluss im Nordosten von Ambrosia an der Reservoir St. Der Korb hängt über dem Garagentor neben einer Fahne. Der Basketball liegt in der Garage auf dem Boden zwischen einem Fahrrad und einem Bravado Copperheads Gauntlet.",
+   "title": "Korb 22 – Kelly County"
+  },
+  "1089479": {
+   "desc": "**Ort:** An der Südseite von Gloriana Key an der Gloriana Key Rd, vor dem Gebäude des Vice Rowing Club. Der Korb hängt links am Gebäude zwischen der Treppe und den Garagentoren. Der Basketball liegt unter einem Baum gegenüber dem Korb, nahe dem Müllcontainerbereich.",
+   "title": "Korb 23 – Vice-Dale County"
+  },
+  "1089480": {
+   "desc": "**Ort:** Im offenen Hof vor dem Overkeel Boatyard & Marina im Osten von East Lummox County. Der Korb hängt im vorderen Ladebereich des Nebengebäudes neben einem Garagentor hinter einem Lieferwagen. Der Basketball liegt unter dem linken Picknicktisch an der Seite desselben Gebäudes.",
+   "title": "Korb 24 – Lummox County"
+  },
+  "1089481": {
+   "desc": "**Ort:** Im Garten einer großen Villa in der Mitte von Vespucci Island, abseits der Neptune Cir. Der Korb hängt an der Seite des Hauses über dem Garagentor am Ende der Einfahrt. Der Basketball liegt an der Seite des Hauses neben dem Korb auf dem kleinen Backsteinweg am Gartenschlauch.",
+   "title": "Korb 25 – Vice-Dale County"
+  },
+  "1089482": {
+   "desc": "**Ort:** An der großen Villa im Nordwesten von Peacock Estates an der Tubbs Pl. Der Korb hängt an einem freistehenden Ständer ganz rechts am Ende der Einfahrt. Der Basketball liegt an der Wand unter einer Lampe direkt neben dem Korb.",
+   "title": "Korb 26 – Vice-Dale County"
+  },
+  "1089483": {
+   "desc": "**Ort:** An der südlichsten Villa in Peacock Estates am Ende der Palladia Ln. Der Korb hängt an einem freistehenden Pfosten zwischen den beiden Garagentoren an der Seite der Villa. Der Basketball liegt an der Wand in der Nähe der Terrasse mit den Trainingsgeräten, unter einem Fenster.",
+   "title": "Korb 27 – Vice-Dale County"
+  },
+  "1089484": {
+   "desc": "**Ort:** An einem grünen Haus abseits der Northbrook Dr am Fluss im Südwesten von Little Cuba. Der Korb hängt an einem freistehenden Pfosten zwischen zwei Fenstern im Garten. Der Basketball liegt unter dem Kran im Garten, der über den Fluss ragt.",
+   "title": "Korb 28 – Vice-Dale County"
+  },
+  "1089485": {
+   "desc": "**Ort:** Auf dem Parkplatz eines Apartmentgebäudes neben der SR-25-Brücke über den Fluss in der Mitte von Little Cuba. Der Korb hängt an einem freistehenden Pfosten auf einem kleinen Grasstreifen an der Außenecke des Apartmentgebäudes. Der Basketball liegt auf dem südöstlichen Gehweg des Gebäudes vor einer Wohnungstür.",
+   "title": "Korb 29 – Vice-Dale County"
+  },
+  "1089486": {
+   "desc": "**Ort:** In der Einfahrt des weißen Hauses in Waning Sands, mitten an der Fairview Dr auf der Ostseite. Der Korb steht mitten auf der gepflasterten Einfahrt nahe dem Haus. Der Basketball liegt direkt unter dem Korb zwischen dem Korb und der Tür.",
+   "title": "Korb 30 – Leonard County"
+  },
+  "1089487": {
+   "desc": "**Ort:** An der Nordwestseite eines Freizeitzentrums unter freiem Himmel im Norden von Ambrosia. Der Korb hängt an einem Mast am nordöstlichen Ende des Basketballplatzes neben dem Ten",
+   "title": "Korb 31 – Kelly County"
+  },
+  "1089488": {
+   "desc": "**Ort:** Hinten im verlassenen Kamar-Devon-Community-Center im Norden von Southside in Vice City. Der Korb steht an der steinernen Mauer mit Stacheldraht im hinteren Hof. Der Basketball liegt am Fuß dieser Mauer auf der rechten Seite des Platzes auf der Dreipunktelinie.",
+   "title": "Korb 32 – Vice-Dale County"
+  },
+  "1089489": {
+   "desc": "**Ort:** An der Seite des großen blauen Hauses mit einem Boot auf einem Anhänger in der Einfahrt im Norden von Watson Bay. Der Korb hängt an der Seite des Hauses über dem Garagentor. Der Basketball liegt unter der Veranda an der Wand zwischen dem Haus und dem Karin Allander.",
+   "title": "Korb 33 – Mariana County"
+  },
+  "1089490": {
+   "desc": "**Ort:** Im Hof zwischen dem Eris-Laden und der Sahara Arena in Downtown Vice City am Wasser. Der Korb hängt mitten im Hof in einem weißen Ring, umgeben von roten Lichtern. Der Basketball liegt auf einem Ständer neben dem Eingang zum Korbbereich.",
+   "title": "Korb 34 – Vice-Dale County"
+  },
+  "1089491": {
+   "desc": "**Ort:** In Key Lento an dem grünen Haus an der Ecke der Peach Palm Dr gegenüber der Gambit Bay. Der Korb hängt über der freistehenden Garage. Der Basketball liegt auf dem Kiesweg rechts neben der Garage.",
+   "title": "Korb 35 – Mariana County"
+  },
+  "1089492": {
+   "desc": "**Ort:** An der Ecke der Westbrook Dr am gelben Haus mit Steinfassade mitten in Salton in Vice City, neben dem VCIA. Der Korb steht am Ende der Einfahrt neben dem Haus. Der Basketball liegt im Garten hinter dem Haus auf dem Boden neben einer Reihe Büsche.",
+   "title": "Korb 36 – Vice-Dale County"
+  },
+  "1089493": {
+   "desc": "**Ort:** Mitten in Watson Bay an der Seabell Ave an dem langen beigen Haus gegenüber dem Baustelleneingang von STD Contractor. Der Korb hängt über dem Tor der freistehenden Garage. Der Basketball liegt auf dem seltsam gefärbten Betonfleck in der Einfahrt.",
+   "title": "Korb 37 – Mariana County"
+  },
+  "1089494": {
+   "desc": "**Ort:** Im Norden von Belville in einem Park mit einem kleinen See. Der Basketballkorb hängt am nördlichen Pfosten auf der Westseite der beiden Basketballplätze. Der Basketball liegt vor einer der Tribünen neben dem Platz.",
+   "title": "Korb 38 – Leonard County"
+  },
+  "1089495": {
+   "desc": "**Ort:** Im Stone-Hills-Sägewerk im Norden des Mount Kalaga National Park. Der Korb hängt an der Seite des Sägewerksgebäudes. Der Basketball liegt vor der Tür oben an der Treppe, die hineinführt.",
+   "title": "Korb 39 – Lummox County"
+  },
+  "1089496": {
+   "desc": "**Ort:** In der Einfahrt eines flachen grauen Hauses im Norden von Key Lento, abseits der Dolphin Dr. Der Korb hängt über dem Garagentor an der Wand. Der Basketball liegt unter dem Anhänger des Azure Seashark in der Einfahrt.",
+   "title": "Korb 40 – Mariana County"
+  },
+  "1089497": {
+   "desc": "**Ort:** An der Westküste von Key Lento an der Bucht, an der Ecke der Sunset Dr. Der Korb hängt oben an einem Pfosten zwischen einer Terrassenmarkise und einer Treppe. Der Basketball liegt direkt unter dem Korb an der Wand.",
+   "title": "Korb 41 – Mariana County"
+  },
+  "1089498": {
+   "desc": "**Ort:** Auf dem unteren Dach eines großen Gebäudes an der Ostseite von Washington Beach. Der Korb hängt an einem Pfosten am östlichen Ende des Basketballplatzes im Innenhof. Der Basketball liegt am Rand des Platzes nahe den Tribünen.",
+   "title": "Korb 42 – Vice-Dale County"
+  },
+  "1089499": {
+   "desc": "**Ort:** An einem kleinen blauen Strandhaus am Ende der Cangrejo St in Southwind, nahe der Mile Zero Air Station. Der Basketballkorb hängt an einem Pfosten am Rand der Einfahrt vor dem Haus. Der Basketball liegt am Fuß des Hauses zwischen dem Esstisch im Freien und der Veranda.",
+   "title": "Korb 43 – Mariana County"
+  },
+  "1089500": {
+   "desc": "**Ort:** An einem kleinen gelben Strandhaus mitten an der Langosta St in Southwind, gegenüber der Werft Shoreman Ships Co. Der Basketballkorb hängt an einem Pfosten am Rand der Kiesauffahrt an der Seite des Hauses. Der Basketball liegt am Fuß des Hauses neben dem abgesperrten Pfad.",
+   "title": "Korb 44 – Mariana County"
+  },
+  "1089501": {
+   "desc": "**Ort:** Im Freizeithof des Leonida-Staatsgefängnisses im Süden von Kelly County. Der Korb hängt an einem Pfosten am Stacheldrahtzaun auf einem kleinen Platz. Der Basketball liegt auf dem Platz nahe der Dreipunktelinie.",
+   "title": "Korb 45 – Kelly County"
+  },
+  "1089502": {
+   "desc": "**Ort:** Mitten an der Mamey Cir auf der Ostseite, vor einem weißen Haus mit Bogen und einer gepflasterten Einfahrt. Der Korb hängt an einem Pfosten am Rand der Einfahrt. Der Basketball liegt unter einem Bogen der Veranda gegenüber einer Bank.",
+   "title": "Korb 46 – Leonard County"
+  },
+  "1089503": {
+   "desc": "**Ort:** An einem braunen Haus mit einem großen Fisch über der Tür im Nordosten von Key Lento an der Dolphin Dr. Der Korb hängt an einem Pfosten in der Ecke der Einfahrt. Der Basketball liegt in der Garage neben einem Bierkasten und einer Mülltonne.",
+   "title": "Korb 47 – Mariana County"
+  },
+  "1089504": {
+   "desc": "**Ort:** An einem Apartmenthaus an der Küste an der Ecke Ocean Sound Rd und Dolphin Dr. Der Korb hängt an einem Pfosten am Rand der Zufahrt von der Ocean Sound Rd. Der Basketball liegt nahe dem Eckeingang im Erdgeschoss an der Wand.",
+   "title": "Korb 48 – Mariana County"
+  },
+  "1089505": {
+   "desc": "**Ort:** Im Norden von Belville in einem Park mit einem kleinen See. Der Basketballkorb hängt am südlichen Pfosten auf der Ostseite der beiden Basketballplätze. Der Basketball liegt vor einer der Tribünen neben dem Platz.",
+   "title": "Korb 49 – Leonard County"
+  },
+  "1089506": {
+   "desc": "**Ort:** An einem blau-gelben Haus im Süden von Port Gellhorn nahe der Kurve an der Orchard Ave. Der Korb hängt an einem Pfosten zwischen dem Gehweg zur Haustür und der Einfahrt, in der Nähe des ’83 Willard Moocher. Der Basketball liegt am Rand der Einfahrt vor dem Haus neben einer Reihe Büsche mit roten Blüten.",
+   "title": "Korb 50 – Kelly County"
+  },
+  "1089507": {
+   "desc": "**Ort:** Auf einem rosa Basketballplatz vor einer rosa Villa mit Tor neben der Einfahrt, auf der Südseite der Insel im Osten von Waning Sands. Der Korb hängt an einem Pfosten am Rand des Platzes. Der Basketball liegt in der Ecke des Platzes auf dem Boden neben zwei Gartenstühlen und einer Sporttasche.",
+   "title": "Korb 51 – Leonard County"
+  },
+  "1089508": {
+   "desc": "**Ort:** Vor der großen beigen Villa im Süden von Starfish Island in Vice Beach. Der Korb hängt an einem Pfosten am linken Rand der Einfahrt über dem Buckingham Windsor Drop. Der Basketball liegt auf einem kleinen Grasstück unter einem Busch mit roten Blüten links der Einfahrt.",
+   "title": "Korb 52 – Vice-Dale County"
+  },
+  "1089509": {
+   "desc": "**Ort:** Vor einem Wohnwagen abseits der Tanglewood Ln mitten in Port Gellhorn. Der Korb hängt an einem Pfosten mitten in der steinigen Einfahrt. Der Basketball liegt hinter dem Korb am Ende der Einfahrt, nahe einem kleinen Essbereich im Freien.",
+   "title": "Korb 53 – Kelly County"
+  },
+  "1089510": {
+   "desc": "**Ort:** An der City-of-Vice-Feuerwache Nr. 8 an der Nordseite von Peacock Bay im Süden von Vice City. Der Korb hängt an der nordwestlichen Außenwand der Wache auf dem Parkplatz. Der Basketball liegt unter dem Korb am Fuß der Wand neben zwei Sporttaschen.",
+   "title": "Korb 54 – Vice-Dale County"
+  },
+  "1089511": {
+   "desc": "**Ort:** Unter einer I-97-Brücke im Zentrum von Vice City, östlich des VCIA. Der Korb hängt an einem Pfosten am nordwestlichen Ende des nördlichen Platzes unter der Brücke. Der Basketball liegt neben dem Platz zwischen einer grünen Bank und einem Mülleimer.",
+   "title": "Korb 55 – Vice-Dale County"
+  },
+  "1089512": {
+   "desc": "**Ort:** Vor einem weißen Haus am nördlichen Abschnitt der Mamey Cir im Süden von Waning Sands. Der Korb hängt an einem Pfosten am Rand der Einfahrt. Der Basketball liegt am Nachbarhaus am Fuß von dessen Außenwand.",
+   "title": "Korb 56 – Leonard County"
+  },
+  "1089513": {
+   "desc": "**Ort:** Unter einer I-97-Brücke im Zentrum von Vice City, östlich des VCIA. Der Korb hängt an einem Pfosten am südöstlichen Ende des nördlichen Platzes unter der Brücke. Der Basketball liegt neben dem Platz zwischen einer grünen Bank und einem Mülleimer.",
+   "title": "Korb 57 – Vice-Dale County"
+  },
+  "1089514": {
+   "desc": "**Ort:** An der Seite eines Wartungsgebäudes im Bereich Vice City Oceanarium auf Catalan Key. Der Korb hängt an einem Pfosten im betonierten Hof an der Seite des Gebäudes. Der Basketball liegt am Fuß des Gebäudes unter einer Klimaanlage neben dem abgesperrten Bereich.",
+   "title": "Korb 58 – Vice-Dale County"
+  },
+  "1089515": {
+   "desc": "**Ort:** Auf dem unteren Dach eines großen Gebäudes an der Ostseite von Washington Beach. Der Korb hängt an einem Pfosten am westlichen Ende des Basketballplatzes im Innenhof. Der Basketball liegt am Rand des Platzes nahe den Tribünen.",
+   "title": "Korb 59 – Vice-Dale County"
+  },
+  "1089516": {
+   "desc": "**Ort:** Vor einer kleinen Hütte am Pelican River an der Ostseite von Watson Bay. Der Korb hängt an einem Holzbalken, der den überdachten Stellplatz in der Einfahrt trägt. Der Basketball liegt neben einer Holzkiste und den drei Mülltonnen an der Seite des überdachten Stellplatzes in der Einfahrt.",
+   "title": "Korb 60 – Mariana County"
+  },
+  "1089517": {
+   "desc": "**Ort:** Vor einem blau-weißen Haus an der Südseite von Downtown Belville an der Harmony Dr. Der Korb hängt an einem Pfosten seitlich der Einfahrt über einem Dinka Chavos XS. Der Basketball liegt in der Ecke der vorderen Veranda auf dem Boden.",
+   "title": "Korb 61 – Leonard County"
+  },
+  "1089518": {
+   "desc": "**Ort:** Im Freizeithof vor dem B-Flügel des Hochsicherheitsgefängnisses Hamlet Correctional Institution im Norden von Hamlet. Der Korb hängt an einem Pfosten am Rand des Hofs. Der Basketball liegt direkt unter dem Korb auf dem Boden.",
+   "title": "Korb 62 – Vice-Dale County"
+  },
+  "1089519": {
+   "desc": "**Ort:** Im Freizeithof vor dem A-Flügel des Hochsicherheitsgefängnisses Hamlet Correctional Institution im Norden von Hamlet. Der Korb hängt an einem Pfosten am Rand des Hofs. Der Basketball liegt neben dem Platz zwischen zwei Tribünen.",
+   "title": "Korb 63 – Vice-Dale County"
+  },
+  "1089520": {
+   "desc": "**Ort:** Zwischen der Northbrook Dr und der NW 4th Ave unter der I-404-Brücke hinter den PeeWees. Der Korb steht am südlichen Ende des nahen westlichen Platzes. Der Basketball liegt am Rand des westlichen Platzes neben einer Bank.",
+   "title": "Korb 64 – Vice-Dale County"
+  },
+  "1089521": {
+   "desc": "**Ort:** Vor einem Haus voller Hunde und Müll an der Ostseite des Lake Tallaloko in East Lummox County. Der Korb hängt an einem Pfosten im Vorgarten des Hauses, umgeben von Müll. Der Basketball liegt in der Ecke zwischen zwei Müllsäcken, die am überdachten Pool lehnen.",
+   "title": "Korb 65 – Lummox County"
+  },
+  "1089522": {
+   "desc": "**Ort:** An einem hellblauen Haus an der Grace Ave in der kleinen Vorstadt im Norden von Belville. Der Korb hängt an der Seite des Hauses über dem Garagentor. Der Basketball liegt auf den Steinen am Rand des Gehwegs zur Rückseite des Hauses, unter einem blühenden Busch.",
+   "title": "Korb 66 – Leonard County"
+  },
+  "1089523": {
+   "desc": "**Ort:** Auf einem Basketballplatz mitten in Port Vice City an der Straßenecke. Der Korb hängt an einem Pfosten an der nordöstlichen Seite des Platzes. Der Basketball liegt am Rand des Platzes neben dem Gras auf dem Boden.",
+   "title": "Korb 67 – Vice-Dale County"
+  },
+  "1089524": {
+   "desc": "**Ort:** An einem Haus in einem kleinen Wohnviertel im Westen von Ambrosia an der Maple Ln. Der Korb hängt an einem Pfosten am Ende der Einfahrt an der Seite des Hauses. Der Basketball liegt auf einem schmalen Erdstreifen zwischen dem Haus und der Einfahrt unter einem Fenster.",
+   "title": "Korb 68 – Kelly County"
+  },
+  "1089525": {
+   "desc": "**Ort:** Auf dem Dach des Bare With Me Gentleman’s Club in Balsero im Westen von Vice City. Der Korb hängt an einem Pfosten in der Ecke des Dachs. Der Basketball liegt mitten auf dem Dach auf dem Boden neben zwei Klapptischen, die an einer Klimaanlage lehnen.",
+   "title": "Korb 69 – Vice-Dale County"
+  },
+  "1089526": {
+   "desc": "**Ort:** Im Norden von Belville in einem Park mit einem kleinen See. Der Basketballkorb hängt am südlichen Pfosten auf der Westseite der beiden Basketballplätze. Der Basketball liegt vor einer der Tribünen neben dem Platz.",
+   "title": "Korb 70 – Leonard County"
+  },
+  "1089527": {
+   "desc": "**Ort:** Auf einem Basketballplatz mitten in Port Vice City an der Straßenecke. Der Korb hängt an einem Pfosten an der südwestlichen Seite des Platzes. Der Basketball liegt am Rand des Platzes neben dem Gras auf dem Boden.",
+   "title": "Korb 71 – Vice-Dale County"
+  },
+  "1089528": {
+   "desc": "**Ort:** Unter einer I-97-Brücke im Zentrum von Vice City, östlich des VCIA. Der Korb hängt an einem Pfosten am südöstlichen Ende des südlichen Platzes unter der Brücke. Der Basketball liegt neben dem Platz zwischen einer grünen Bank und einem Mülleimer.",
+   "title": "Korb 72 – Vice-Dale County"
+  },
+  "1089529": {
+   "desc": "**Ort:** Unter einer I-97-Brücke im Zentrum von Vice City, östlich des VCIA. Der Korb hängt an einem Pfosten am nordwestlichen Ende des südlichen Platzes unter der Brücke. Der Basketball liegt neben dem Platz zwischen einer grünen Bank und einem Mülleimer.",
+   "title": "Korb 73 – Vice-Dale County"
+  },
+  "1089530": {
+   "desc": "**Ort:** Im Garten einer Villa auf der südlichen Insel von Peacock Estates in Peacock Bay. Der Korb hängt an einem Pfosten auf dem kleinen Basketballplatz im Garten hinter dem Haus, nahe dem Wasser. Der Basketball liegt auf dem Platz neben einem Stuhl.",
+   "title": "Korb 74 – Vice-Dale County"
+  },
+  "1089531": {
+   "desc": "**Ort:** An der Nordwestseite eines Freizeitzentrums unter freiem Himmel im Norden von Ambrosia. Der Korb hängt an einem Pfosten am südwestlichen Ende des Basketballplatzes neben dem Tennisplatz. Der Basketball liegt mitten auf dem Platz nahe der Dreipunktelinie.",
+   "title": "Korb 75 – Kelly County"
+  },
+  "1089532": {
+   "desc": "**Ort:** Im Norden von Belville in einem Park mit einem kleinen See. Der Basketballkorb hängt am nördlichen Pfosten auf der Ostseite der beiden Basketballplätze. Der Basketball liegt vor einer der Tribünen neben dem Platz.",
+   "title": "Korb 76 – Leonard County"
+  },
+  "1089533": {
+   "desc": "**Ort:** Vor dem Flughafen Avery Allen & Co. Aviation Services in North Kelly County. Der Korb hängt an einem Pfosten an der Seite des Hauptgebäudes neben einem großen Tor. Der Basketball liegt neben der Eingangstür in der Nähe des Korbs auf dem Boden.",
+   "title": "Korb 77 – Kelly County"
+  },
+  "1089534": {
+   "desc": "**Ort:** Im Vorhof einer gelben Villa an der Westseite des Leith River in Waning Sands. Der Korb hängt an einem Pfosten am Rand der Einfahrt gegenüber der Garage. Der Basketball liegt unter dem Korb auf der gepflasterten Einfahrt.",
+   "title": "Korb 78 – Leonard County"
+  },
+  "1089535": {
+   "desc": "**Ort:** Im Vorhof einer Villa an der Nordseite von Starfish Island in Vice Beach. Der Korb hängt an einem Pfosten am Rand der Einfahrt nahe der Garage. Der Basketball liegt unter dem Pfeiler neben der Garage, umgeben von Topfpflanzen.",
+   "title": "Korb 79 – Vice-Dale County"
+  },
+  "1089536": {
+   "desc": "**Ort:** Zwischen der Northbrook Dr und der NW 4th Ave unter der I-404-Brücke hinter den PeeWees. Der Korb steht am nördlichen Ende des nahen westlichen Platzes. Der Basketball liegt am Rand des westlichen Platzes neben einer Bank.",
+   "title": "Korb 80 – Vice-Dale County"
+  },
+  "1089537": {
+   "desc": "**Ort:** In einem Innenhof zwischen zwei Gebäuden an der Ecke Samba Pl und NW 8th Pl im Zentrum von Vice City. Der Korb hängt an einem Pfosten neben der Einfahrt zwischen den Gebäuden. Der Basketball liegt vor der Tür des Gebäudes gegenüber dem Korb auf dem Boden.",
+   "title": "Korb 81 – Vice-Dale County"
+  },
+  "1089538": {
+   "desc": "**Ort:** Auf einem Platz im Vorgarten einer Villa im südöstlichen Abschnitt der Delamore Dr gegenüber den Leaf Links. Der Korb hängt an einem Pfosten auf der Ostseite des Platzes. Der Basketball liegt unter dem Korb auf dem Platz nahe der Dreipunktelinie.",
+   "title": "Korb 82 – Vice-Dale County"
+  },
+  "1089539": {
+   "desc": "**Ort:** Auf einem Platz im Vorgarten einer Villa im südöstlichen Abschnitt der Delamore Dr gegenüber den Leaf Links. Der Korb hängt an einem Pfosten auf der Westseite des Platzes. Der Basketball liegt unter dem gegenüberliegenden Korb auf dem Platz nahe der Dreipunktelinie.",
+   "title": "Korb 83 – Vice-Dale County"
+  },
+  "1089540": {
+   "desc": "**Ort:** Knapp südlich der Mitte des Hummingbird Park auf einem großen Betonweg. Der Korb hängt an einem Pfosten neben dem Gehweg auf dem Beton. Der Basketball liegt mitten auf dem Gelände auf dem Boden",
+   "title": "Korb 84 – Vice-Dale County"
+  },
+  "1089541": {
+   "desc": "**Ort:** Vor einer Villa an der Nordseite von Starfish Island in Vice Beach am Wasser. Der Korb hängt an einem Pfosten auf dem vorderen Platz, verdeckt von großen Hecken neben der Einfahrt. Der Basketball liegt hinten auf dem Platz gegenüber dem Korb auf dem Boden.",
+   "title": "Korb 85 – Vice-Dale County"
+  },
+  "1089542": {
+   "desc": "**Ort:** Im südöstlichen Freizeithof vor den Küchen des Hochsicherheitsgefängnisses Hamlet Correctional Institution im Norden von Hamlet. Der Korb hängt am westlichen Pfosten am Rand des Platzes. Der Basketball liegt auf dem Platz nahe der Dreipunktelinie.",
+   "title": "Korb 86 – Vice-Dale County"
+  },
+  "1089543": {
+   "desc": "**Ort:** Auf dem Dach des Parkhauses, das an den großen Apartmentkomplex an der Westseite von Vice Beach angebaut ist. Der Korb hängt an einem Pfosten in der Mitte des großen Platzes. Der Basketball liegt direkt unter dem Korb auf dem Boden.",
+   "title": "Korb 87 – Vice-Dale County"
+  },
+  "1089544": {
+   "desc": "**Ort:** Auf dem Dach des Parkhauses, das an den großen Apartmentkomplex an der Westseite von Vice Beach angebaut ist. Der Korb hängt am östlichen Pfosten des großen Platzes. Der Basketball liegt direkt unter dem Korb auf dem Boden.",
+   "title": "Korb 88 – Vice-Dale County"
+  },
+  "1089545": {
+   "desc": "**Ort:** Auf dem Dach des Parkhauses, das an den großen Apartmentkomplex an der Westseite von Vice Beach angebaut ist. Der Korb hängt am westlichen Pfosten des großen Platzes. Der Basketball liegt direkt unter dem Korb auf dem Boden.",
+   "title": "Korb 89 – Vice-Dale County"
+  },
+  "1089546": {
+   "desc": "**Ort:** An der Ecke Gellhorn Ave und Washburn Ave im Zentrum von Port Gellhorn. Der Korb hängt am nordwestlichen Pfosten des nördlichen Platzes. Der Basketball liegt auf dem Platz nahe der Dreipunktelinie auf dem Boden.",
+   "title": "Korb 90 – Kelly County"
+  },
+  "1089547": {
+   "desc": "**Ort:** An der Ecke Gellhorn Ave und Washburn Ave im Zentrum von Port Gellhorn. Der Korb hängt am südöstlichen Pfosten des nördlichen Platzes. Der Basketball liegt auf dem Platz nahe der gegenüberliegenden Dreipunktelinie auf dem Boden.",
+   "title": "Korb 91 – Kelly County"
+  },
+  "1089548": {
+   "desc": "**Ort:** An der Ecke Gellhorn Ave und Washburn Ave im Zentrum von Port Gellhorn. Der Korb hängt am nordwestlichen Pfosten des südlichen Platzes. Der Basketball liegt auf dem nördlichen Platz nahe der Dreipunktelinie auf dem Boden.",
+   "title": "Korb 92 – Kelly County"
+  },
+  "1089549": {
+   "desc": "**Ort:** An der Ecke Gellhorn Ave und Washburn Ave im Zentrum von Port Gellhorn. Der Korb hängt am südöstlichen Pfosten des südlichen Platzes. Der Basketball liegt auf dem nördlichen Platz nahe der Dreipunktelinie auf dem Boden.",
+   "title": "Korb 93 – Kelly County"
+  },
+  "1089550": {
+   "desc": "**Ort:** Im Freizeithof hinter dem Bantam Boxing Gym an der Pusley Ln im Süden von Hamlet. Der Korb hängt an einem Pfosten am Rand des Hofs. Der Basketball liegt unter dem Korb an einem Zaun.",
+   "title": "Korb 94 – Vice-Dale County"
+  },
+  "1089551": {
+   "desc": "**Ort:** An der Ecke Surfside Dr und Nautilus Ln hinter dem Crastenburg Key Lento Resort im Süden von Key Lento an der Küste. Der Korb hängt an einem Pfosten auf einem Halbfeld hinter dem Resort. Der Basketball liegt direkt außerhalb der Dreipunktelinie auf dem Boden.",
+   "title": "Korb 95 – Mariana County"
+  },
+  "1089552": {
+   "desc": "**Ort:** An Jasons Haus am Wasser im Norden von Key Lento. Der Korb hängt an der Seite des Hauses über dem Vordach zum Schuppen. Der Basketball liegt unter dem Pfeiler neben dem Eingang zum Schuppen auf dem Boden.",
+   "title": "Korb 96 – Mariana County"
+  },
+  "1089553": {
+   "desc": "**Ort:** An einem roten Schuppen am Straßenrand in den nördlichen Hügeln des Mount Kalaga National Park. Der Korb hängt an der Innenwand des Schuppens links vom Eingang. Der Basketball liegt in der Ecke des Schuppens zwischen zwei Ventilatoren auf dem Boden.",
+   "title": "Korb 97 – Lummox County"
+  },
+  "1089554": {
+   "desc": "**Ort:** Im südöstlichen Freizeithof vor den Küchen des Hochsicherheitsgefängnisses Hamlet Correctional Institution im Norden von Hamlet. Der Korb hängt am östlichen Pfosten am Rand des Platzes. Der Basketball liegt auf dem Platz nahe der Dreipunktelinie.",
+   "title": "Korb 98 – Vice-Dale County"
+  },
+  "1089555": {
+   "desc": "**Ort:** Vor einer Villa in den nördlichen Vororten von Belville. Der Korb hängt an einem Pfosten seitlich der Einfahrt neben einem Golfwagen. Der Basketball liegt unter zwei Bäumen am Rand der Einfahrt nahe der freistehenden Garage auf dem Boden.",
+   "title": "Korb 99 – Leonard County"
+  },
+  "1089558": {
+   "desc": "- 1. Loch: Big Boned\n- 2. Loch: Carnivore Corner\n- 3. Loch: Triceratops Turn\n- 4. Loch: Scaly Slalom\n- 5. Loch: Bronto Buster\n- 6. Loch: Stego-Slide\n- 7. Loch: Magma Madness\n- 8. Loch: Savage Slope\n- 9. Loch: Lizard Loop\n- 10. Loch: Volcano Valley\n- 11. Loch: Prehistoric Pass\n- 12. Loch: Raptor Ridge\n- 13. Loch: Primal Peaks\n- 14. Loch: Shell Shocked\n- 15. Loch: Marine Monster\n- 16. Loch: Cretaceous Crag\n- 17. Loch: Diplodocus Drive\n- 18. Loch: Great Glacier",
+   "title": "Golfherausforderung „Dino Golf“"
+  },
+  "1089559": {
+   "desc": "- 1. Loch: High Noon\n- 2. Loch: Gallows Hill\n- 3. Loch: Mine Shaft\n- 4. Loch: Runaway Train\n- 5. Loch: Blasting Zone\n- 6. Loch: Rocky Mountain\n- 7. Loch: Rotten Springs\n- 8. Loch: Shifty Bill’s Fort\n- 9. Loch: Lighthouse Bay\n- 10. Loch: Riverboat Cruise\n- 11. Loch: Two Post Pass\n- 12. Loch: Flown the Coop\n- 13. Loch: Horseshoe Hill\n- 14. Loch: Frontier Saloon\n- 15. Loch: The Old Well\n- 16. Loch: Graveyard Shift\n- 17. Loch: Main Street\n- 18. Loch: The Gambler"
+  },
+  "1089560": {
+   "desc": "- 1. Loch: Pink Flamingos\n- 2. Loch: Airboat Ride\n- 3. Loch: Frog Chorus\n- 4. Loch: Swamp Shelter\n- 5. Loch: Loop de Loop\n- 6. Loch: Palm Spiral\n- 7. Loch: Gator’s Lair\n- 8. Loch: Boat Wreck\n- 9. Loch: Target Practice\n- 10. Loch: Rocky Road\n- 11. Loch: Rock and a Hard Place\n- 12. Loch: Winding Ravine\n- 13. Loch: The Slick Pelican\n- 14. Loch: The Cage\n- 15. Loch: Feeding Time\n- 16. Loch: Fork in the Road\n- 17. Loch: Snake Pit\n- 18. Loch: King Gator"
+  },
+  "1089561": {
+   "desc": "- 1. Loch:\n- Par 4\n- 279 Yards\n- 2. Loch:\n- Par 4\n- 309 Yards\n- 3. Loch:\n- Par 4\n- 319 Yards\n- 4. Loch:\n- Par 4\n- 280 Yards\n- 5. Loch:\n- Par 4\n- 382 Yards\n- 6. Loch:\n- Par 4\n- 288 Yards\n- 7. Loch:\n- Par 3\n- 217 Yards\n- 8. Loch:\n- Par 4\n- 419 Yards\n- 9. Loch:\n- Par 4\n- 411 Yards",
+   "title": "Leaf Links Golfschläger"
+  },
+  "1089562": {
+   "desc": "- 1. Loch:\n- Par 4\n- Entfernung:\n- Rot: 312 Yards\n- Gelb: 332 Yards\n- Schwarz: 370 Yards\n- 2. Loch:\n- Par 4\n- Entfernung:\n- Rot: 220 Yards\n- Gelb: 265 Yards\n- Schwarz: 318 Yards\n- 3. Loch:\n- Par 5\n- Entfernung:\n- Rot: 425 Yards\n- Gelb: 527 Yards\n- Schwarz: 595 Yards\n- 4. Loch:\n- Par 4\n- Entfernung:\n- Rot: 330 Yards\n- Gelb: 401 Yards\n- Schwarz: 455 Yards\n- 5. Loch:\n- Par 4\n- Entfernung:\n- Rot: 391 Yards\n- Gelb: 438 Yards\n- Schwarz: 533 Yards\n- 6. Loch:\n- Par 3\n- Entfernung:\n- Rot: 120 Yards\n- Gelb: 167 Yards\n- Schwarz: 177 Yards\n- 7. Loch:\n- Par 4\n- Entfernung:\n- Rot: 304 Yards\n- Gelb: 344 Yards\n- Schwarz: 391 Yards\n- 8. Loch:\n- Par 3\n- Entfernung:\n- Rot: 101 Yards\n- Gelb: 139 Yards\n- Schwarz: 183 Yards\n- 9. Loch:\n- Par 4\n- Entfernung:\n- Rot: 276 Yards\n- Gelb: 341 Yards\n- Schwarz: 414 Yards\n- 10. Loch:\n- Par 4\n- Entfernung:\n- Rot: 317 Yards\n- Gelb: 370 Yards\n- Schwarz: 481 Yards\n- 11. Loch:\n- Par 3\n- Entfernung:\n- Rot: 1"
+  },
+  "1089563": {
+   "desc": "**Ort:** Im Delights Cabaret Club im Hauptbarbereich",
+   "title": "Billardgegner – Delights"
+  },
+  "1089564": {
+   "desc": "**Ort:** In der Jacob's Tavern Bar in der Nähe des Seiteneingangs",
+   "title": "Billardgegner – Jacob's Tavern"
+  },
+  "1089565": {
+   "desc": "**Ort:** Im Kowaachobee Cafe & Bar in der Mitte des Gebäudes in der Nähe der Bar",
+   "title": "Billardgegner – Kowaachobee"
+  },
+  "1089566": {
+   "desc": "**Ort:** Im The Rusty Anchor in der Ecke des Gebäudes in der Nähe des Eingangs",
+   "title": "Billardgegner – Rusty Anchor"
+  },
+  "1089567": {
+   "desc": "**Ort:** In Skeeter's Bar an der Seite der hinteren Terrasse",
+   "title": "Billardgegner – Skeeter's Bar"
+  },
+  "1089568": {
+   "desc": "**Ort:** In der Bar The Thirsty Wolf in der Mitte eines Nebenraums",
+   "title": "Billardgegner – The Thirsty Wolf"
+  },
+  "1089569": {
+   "desc": "**Ort:** In Zotico's Bar im Gebäude in der Nähe des Eingangs",
+   "title": "Billardgegner – Zotico's"
+  },
+  "1089570": {
+   "desc": "**Ort:** Im Penthouse der Pegassi Residences in der Mitte eines hinteren Raums auf dem untersten Stockwerk",
+   "title": "Billard – Pegassi Residences"
+  },
+  "1089571": {
+   "desc": "**Ort:** In den Carnegie Ivory Towers im Erdgeschoss auf einem Balkon",
+   "title": "Poolbillard – Dalton Island"
+  },
+  "1089572": {
+   "desc": "**Ort:** Mitten auf dem Flohmarkt neben einem Geldautomaten",
+   "title": "Billard – Tisha-Wocka Flea Market"
+  },
+  "1089573": {
+   "desc": "**Ort:** An der Unterseite eines weißen Hauses an der Ecke Cangrejo St und Queen Palm Ave in Southwind",
+   "title": "Poolbillard – Riquezas Keys"
+  },
+  "1089574": {
+   "desc": "**Ort:** Im Apartmenthotel Grand Majestic auf dem Lobby-Stockwerk gegenüber vom Grand Majestic Gym",
+   "title": "Poolbillard – Grand Majestic"
+  },
+  "1089575": {
+   "desc": "**Ort:** Vor dem Isla Tropical Private Club unter einer Markise in der Nähe des Stegs",
+   "title": "Poolbillard – Isla Tropical"
+  },
+  "1089576": {
+   "desc": "**Ort:** In der Einrichtung Sands of Time Assisted Living & Memory Care im Erdgeschoss in einem Raum mit Blick auf den Haupthof",
+   "title": "Poolbillard – Sands of Time"
+  },
+  "1089577": {
+   "desc": "**Ort:** Am Rand des mittleren Dachs des Sumerian Hotel oben an einer Treppe",
+   "title": "Billard – Sumerian Hotel"
+  },
+  "1089578": {
+   "desc": "**Ort:** Im Restaurant White Clam auf der hinteren Terrasse neben den Sitzplätzen im Freien",
+   "title": "Poolbillard – The White Clam"
+  },
+  "1089579": {
+   "desc": "**Ort:** In der Tiki Touchdown Bar am Ende des Vordachs",
+   "title": "Poolbillard – Tiki Touchdown"
+  },
   "1089595": {
    "desc": "**Mitgliedschaft:** $750\n**Ausstattung:**\n- Essen\n- Umkleide"
   },
@@ -6155,6 +6646,45 @@
    "desc": "**Ort:** Am westlichen Rand der Karte liegt Capri. Fahr die Straße zum nordwestlichen Ausläufer entlang. Kurz bevor du die Baustelle zu deiner Rechten passierst, steht auf der anderen Straßenseite eine Villa mit zwei umgestoßenen Verkehrskegeln und zwei Mülltonnen vor der Tür. Geh die Einfahrt hinunter. Der Raum mit der Holzverkleidung vor dir ist die Garage. Brich entweder durch die Tür oder das Garagentor ein, und drinnen findest du den letzten Reynolds Kit Car.",
    "title": "Reynolds Kit Car, Teil 5"
   },
+  "1097629": {
+   "desc": "_Dient als Einführung in die Meditationsorte, falls du sie in Kapitel 1 verpasst hast, am_ [Learn to Meditate Together Spot](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1097659)\n**Art:** Partner erforderlich"
+  },
+  "1097630": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort im Sumpf"
+  },
+  "1097631": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort: Wasserrad"
+  },
+  "1097632": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort am Wasserfall"
+  },
+  "1097633": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort: Am Meer"
+  },
+  "1097634": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort: Rote Felsen"
+  },
+  "1097635": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort: Überhängende Klippe"
+  },
+  "1097636": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort an den verwitterten Steinen"
+  },
+  "1097637": {
+   "desc": "**Art:** Individual",
+   "title": "Meditationsort: Glatter Sand"
+  },
+  "1097638": {
+   "desc": "_Verfügbar, nachdem du alle anderen Meditationsorte abgeschlossen hast_\n**Art:** Partner erforderlich",
+   "title": "Aufstiegssmeditation"
+  },
   "1097640": {
    "title": "Labor in Wohnung Crosstown"
   },
@@ -6211,6 +6741,9 @@
   },
   "1097658": {
    "title": "Labor im Lager North Crosstown"
+  },
+  "1097659": {
+   "desc": "_Dieser Meditationsort wird in Kapitel 1 automatisch angeboten. Falls du ihn verpasst hast, kannst du ihn später am [Learn to Meditate Together Spot](https://mapgenie.io/grand-theft-auto-6/maps/leonida?locationIds=1097629) nachholen_"
   },
   "1097799": {
    "desc": "**Ort:** Oben auf dem Vorsprung vor dem Kiosk der Austernbar von Blue Shell Oyster Farms auf der nördlichsten Insel der Sandbars",
