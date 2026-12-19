@@ -11,6 +11,7 @@
   <a href="https://github.com/dimouch-design/Leonida-Map-Tracker/releases/latest"><b>⬇️ Télécharger / Download</b></a> ·
   <a href="#français">Français</a> ·
   <a href="#english">English</a> ·
+  <a href="README-DE.md">Deutsch</a> ·
   <a href="CHANGELOG.md">Journal des versions</a>
 </p>
 
