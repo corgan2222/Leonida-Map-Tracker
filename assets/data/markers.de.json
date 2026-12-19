@@ -11,6 +11,7 @@
   "B.A.M. Backyard Wrestling": "B.A.M. Backyard Wrestling",
   "Bank": "Bank",
   "Bar": "Bar",
+  "Base Jump": "Basejump",
   "Basketball Hoop": "Basketballkorb",
   "Big Bank": "Große Bank",
   "Blinged Up": "Aufgebrezelt",
@@ -57,6 +58,7 @@
   "Jason's Magazine Style": "Jasons Magazinstyles",
   "Kenton's Treasure": "Kentons Schatz",
   "Kitty Litter Lab": "Katzenstreulabor",
+  "Knife Flight": "Messerflug",
   "Landmark": "Sehenswürdigkeit",
   "Law & Order": "Recht & Ordnung",
   "Legends of Ratface": "Legends of Ratface",
@@ -107,6 +109,7 @@
   "Stock Car": "Stockcar",
   "Street Food": "Streetfood",
   "Street Racer": "Street-Racer",
+  "Stunt Jump": "Stuntsprung",
   "Swamp Style": "Sumpf-Style",
   "TV": "Fernseher",
   "Tattoos": "Tattoos",
@@ -116,6 +119,7 @@
   "Topper": "Topper",
   "Train Station": "Bahnhof",
   "Ultra-Luxe": "Ultra-Luxe",
+  "Under the Bridge": "Unter der Brücke",
   "Underwater Discoveries": "Unterwasserentdeckungen",
   "Unique Clothing": "Einzigartige Kleidung",
   "Unique Playlist": "Einzigartige Playlist",
@@ -140,6 +144,7 @@
   "Robberies": "Überfälle",
   "Sports": "Sport",
   "Standout Vehicles": "Außergewöhnliche Fahrzeuge",
+  "Stunts": "Stunts",
   "Style": "Style",
   "Vehicles": "Fahrzeuge",
   "WAiNK Locations": "WAiNK-Locations"
@@ -882,6 +887,526 @@
   },
   "1089674": {
    "title": "Street Trash 3: DeZombifier"
+  },
+  "1089675": {
+   "desc": "**Ort:** Auf einem Steinhaufen auf der Baustelle vor dem Starlet Motel neben der Straße\n**Herausforderung:** Lande den Sprung mit einem Fahndungslevel von 2 Sternen auf einer Maibatsu Sanchez",
+   "title": "Stuntsprung: Starlet Motel Construction"
+  },
+  "1089676": {
+   "desc": "**Ort:** Auf einem Erdhügel am Fuß eines Feldes über der SR-32 in Frogswater\n**Herausforderung:** Lande den Sprung mit über 50 mph bei einem Fahndungslevel von 3 Sternen",
+   "title": "Stuntsprung: Saputka River"
+  },
+  "1089677": {
+   "desc": "**Ort:** Auf einem Gebäude mit Rampe am Rand des Kanals im westlichen Bereich des Lake Leonida\n**Herausforderung:** Lande den Sprung mit einem JoBuilt Rubble",
+   "title": "Stuntsprung: Lake Leonida Lock, West"
+  },
+  "1089678": {
+   "desc": "**Ort:** Zwischen zwei ausgewiesenen Strecken im Thrillbilly Mud Club über einen kleinen Teich in North Kelly County\n**Herausforderung:** Lande den Sprung mit einem Vapid Marshall",
+   "title": "Stuntsprung: Mud Club Pond"
+  },
+  "1089679": {
+   "desc": "**Ort:** Am Ende einer Quad-Strecke über ein Müllloch östlich von Port Gellhorn\n**Herausforderung:** Lande den Sprung mit einem Mer-Can Outlaw",
+   "title": "Stuntsprung: Gellhorn Hilltop"
+  },
+  "1089680": {
+   "desc": "**Ort:** Am Rand eines Baugebiets neben dem Lager, VCIA, über dem El Joven Blvd an der Ostseite des VCIA\n**Herausforderung:** Lande den Sprung mit einem Fahrzeug aus der Kategorie Vans",
+   "title": "Stuntsprung: VCIA Storage Facility"
+  },
+  "1089681": {
+   "desc": "**Ort:** Zwischen einem Gebäude und einem Wasserbecken im Apollo Aggregates Quarry über der Calderone Ave in South Vice-Dale County\n**Herausforderung:** Lande einen Rückwärtssalto über die Calderone Avenue",
+   "title": "Stuntsprung: Apollo Aggregates Quarry"
+  },
+  "1089682": {
+   "desc": "**Ort:** Auf einer Baustelle von Blackwell Sandrock Construction in einem halbfertigen Gebäude durch das Erdgeschoss über der NE 3rd Ave in Bayside\n**Herausforderung:** Lande den Sprung mit deinem Partner",
+   "title": "Stuntsprung: Blackwell Sandrock"
+  },
+  "1089683": {
+   "desc": "**Ort:** Auf einem Schotterhügel neben der Interstate 404 knapp nordöstlich des VCIA in West Vice-Dale County\n**Herausforderung:** Lande einen Rückwärtssalto über die Interstate 404",
+   "title": "Stuntsprung: Interstate 404"
+  },
+  "1089684": {
+   "desc": "**Ort:** Auf einer gesperrten, kaputten Brücke über den Fluss an der Grenze zwischen West Vice-Dale County und South Kelly County\n**Herausforderung:** Lande den Sprung mit einem gestohlenen Fahrzeug.",
+   "title": "Stuntsprung: West Vice-Dale County Broken Bridge"
+  },
+  "1089685": {
+   "desc": "**Ort:** Auf der Howe Dairy Farm, auf einem großen Erdhaufen über der Kuhscheune im Nordosten von Emerald Springs.\n**Herausforderung:** Lande den Sprung über die Scheune der Howe Dairy, während du Gloriana Blues Radio hörst.",
+   "title": "Stuntsprung: Howe Dairy"
+  },
+  "1089686": {
+   "desc": "**Ort:** Am Rand der I-97, gegen den Verkehr, auf einem Erdhaufen in einem kleinen Bereich der Brücke im Bau im Richard Barebone State Park.\n**Herausforderung:** Lande den Sprung mit über 70mph und lande dabei einen Rückwärtssalto.",
+   "title": "Stuntsprung: Richard Barebone Overpass, Nord"
+  },
+  "1089687": {
+   "desc": "**Ort:** Auf einem großen Erdhügel über dem Fluss am Rand der Baustelle von Schlott Construction, zwischen West Vice-Dale County und Buckskin Swamp.\n**Herausforderung:** Lande den Sprung mit einer Weite von über 250ft.",
+   "title": "Stuntsprung: Schlott Construction West Vice-Dale County"
+  },
+  "1089688": {
+   "desc": "**Ort:** Auf einem großen Erdhügel über dem Fluss an der County Route 62 im Norden von Emerald Springs.\n**Herausforderung:** Lande den Sprung mit über 75mph in einem Fahrzeug aus der Kategorie „Pickups“.",
+   "title": "Stuntsprung: County Route 62 Roadworks"
+  },
+  "1089689": {
+   "desc": "**Ort:** An der Ecke der obersten Ebene des Parkhauses des City Picnic Market, an der Kreuzung von Thompson Ave und D St in Vice Beach.\n**Herausforderung:** Lande den Sprung mit einem gestohlenen Fahrzeug.",
+   "title": "Stuntsprung: Vice Beach Park In"
+  },
+  "1089690": {
+   "desc": "**Ort:** Auf dem östlichen Abschnitt der verlassenen Saltrock Bridge, die Abismo Key und Mile Zero Air Station verbindet.\n**Herausforderung:** Beide Sprünge auf der Saltrock Bridge hintereinander",
+   "title": "Stuntsprung: Saltrock Bridge, Ost"
+  },
+  "1089691": {
+   "desc": "**Ort:** Auf dem Baugelände über dem kleinen Fluss neben der Cargo Rd im Südosten von VCIA.\n**Herausforderung:** Lande den Sprung mit einem Cabrio bei geöffnetem Verdeck.",
+   "title": "Stuntsprung: Cargo Road Construction"
+  },
+  "1089692": {
+   "desc": "**Ort:** In der Zementmischfabrik von Mastodon U.S.A, in der Ecke an der NE 14th St, durch eine Black-Holes-Werbetafel hindurch und auf die I-97 im Norden von Vice City.\n**Herausforderung:** Lande einen Rückwärtssalto durch das Black-Holes-Schild.",
+   "title": "Stuntsprung: Mastodon U.S.A"
+  },
+  "1089693": {
+   "desc": "**Ort:** Auf einer kleinen Steigung über dem Wasser zwischen dem Park von Ocean Beach und dem Yachthafen im Süden von Vice Beach.\n**Herausforderung:** Lande den Sprung mit deinem Partner",
+   "title": "Stuntsprung: Ocean Beach Marina"
+  },
+  "1089694": {
+   "desc": "**Ort:** Am Ende der SW 4th Ave auf einem Erdhügel auf einer Baustelle, über den Fluss und unter der Eisenbahnbrücke im Süden von Vice City.\n**Herausforderung:** Lande den Sprung auf dem Parkplatz von LPL.",
+   "title": "Stuntsprung: SW 4th Avenue Construction"
+  },
+  "1089695": {
+   "desc": "**Ort:** Auf dem westlichen Abschnitt der verlassenen Saltrock Bridge, die Abismo Key und Mile Zero Air Station verbindet.\n**Herausforderung:** Beide Sprünge auf der Saltrock Bridge hintereinander",
+   "title": "Stuntsprung: Saltrock Bridge, West"
+  },
+  "1089696": {
+   "desc": "**Ort:** Über die kaputte Brücke am Fluss, der in den Cottonmouth Lake mündet, in den Grassrivers.\n**Herausforderung:** Lande den Sprung mit einem Quad.",
+   "title": "Stuntsprung: Longneck Trail"
+  },
+  "1089697": {
+   "desc": "**Ort:** Am Ende des Dachparkplatzes des DTH-Lagerhauses, über das Dach des Sahara-Lagerhauses und darauf, im Südosten von VCIA.\n**Herausforderung:** Lande den Sprung auf dem tieferen Dach mit einem Fahndungslevel von 4 Sternen.",
+   "title": "Stuntsprung: DTH Depot Parking"
+  },
+  "1089698": {
+   "desc": "**Ort:** Auf dem östlichen Abschnitt der verlassenen Key Lento Bridge, die Abismo Key und Key Lento verbindet.\n**Herausforderung:** Beide Sprünge auf der Key Lento Bridge hintereinander",
+   "title": "Stuntsprung: Key Lento Bridge, Ost"
+  },
+  "1089699": {
+   "desc": "**Ort:** Auf dem westlichen Abschnitt der verlassenen Key Lento Bridge, die Abismo Key und Key Lento verbindet.\n**Herausforderung:** Beide Sprünge auf der Key Lento Bridge hintereinander",
+   "title": "Stuntsprung: Key Lento Bridge, West"
+  },
+  "1089700": {
+   "desc": "**Ort:** Auf dem großen Erdhügel neben der US-183, über der Baustelle im Osten von Port Gellhorn.\n**Herausforderung:** Lande einen doppelten Rückwärtssalto mit einem Maibatsu Sanchez.",
+   "title": "Stuntsprung: Gellhorn Roadworks, Ost"
+  },
+  "1089701": {
+   "desc": "**Ort:** An der US-183 mitten auf einer Baustelle, auf einem großen Erdhügel, über das Port Gellhorn Center of Praise & Purpose hinweg und auf die I-404 im Osten von Port Gellhorn.\n**Herausforderung:** Lande einen Rückwärtssalto über das Center Of Praise & Purpose.",
+   "title": "Stuntsprung: Port Gellhorn Center of Praise & Purpose"
+  },
+  "1089702": {
+   "desc": "**Ort:** Auf dem Dach des Gator Parking Garage, am Rand neben einer Baustelle, über eine kleine Lücke auf das Dach des Manatee Parking Garage im Zentrum von VCIA.\n**Herausforderung:** Lande den Sprung mit über 40mph in einem gelben Taxi.",
+   "title": "Stuntsprung: VCIA Gator Parking"
+  },
+  "1089703": {
+   "desc": "**Ort:** Am Rand der südlichen Straße, die am Rand der Mile Zero Air Station entlangführt, über den Stacheldrahtzaun und auf einen Hubschrauberlandeplatz.\n**Herausforderung:** Lande den Sprung mit einem Fahndungslevel von 4 Sternen in einem Mammoth Patriot.",
+   "title": "Stuntsprung: Mile Zero Air Station, Süd"
+  },
+  "1089704": {
+   "desc": "**Ort:** Am Rand der südöstlichen Straße, die am Rand der Mile Zero Air Station entlangführt, über den Stacheldrahtzaun und auf ein Flugfeld.\n**Herausforderung:** Lande den Sprung, während du The Chamber 106.6 hörst.",
+   "title": "Stuntsprung: Mile Zero Air Station Southeast"
+  },
+  "1089705": {
+   "desc": "**Ort:** Am Wasserrand im Steinbruch, über einen kleinen Teil des Nehrling River in North Mariana County.\n**Herausforderung:** Lande den Sprung mit einer Weite von über 150ft.",
+   "title": "Stuntsprung: Nehrling River"
+  },
+  "1089706": {
+   "desc": "**Ort:** Am Rand der Forest Mill Rd, die von Osten den Mount Kalaga hinunterführt, über eine Schlucht und zurück auf die Straße.\n**Herausforderung:** Lande einen Vorwärtssalto.",
+   "title": "Stuntsprung: West Kalaga Logging"
+  },
+  "1089707": {
+   "desc": "**Ort:** Über das eingestürzte Dach am Ende der Prairie Ct in Port Gellhorn in den Garten hinter den Häusern.\n**Herausforderung:** Lande den Sprung mit einem Fahndungslevel von 2 Sternen auf einer Maibatsu Sanchez",
+   "title": "Stuntsprung: Prairie Court"
+  },
+  "1089708": {
+   "desc": "**Ort:** Am Ende eines Pfads durch den Wald, neben dem Hauptweg, auf einem schrägen Felsen neben einem Aussichtspunkt an der Klippe im Osten des Mount Kalaga National Park.\n**Herausforderung:** Beide Sprünge auf dem National Park Trail hintereinander",
+   "title": "Stuntsprung: Mount Kalaga Lookout Point"
+  },
+  "1089709": {
+   "desc": "**Ort:** Auf der kaputten Brücke über den Fluss an der US-35, an der Grenze zwischen Ambrosia und Emerald Springs.\n**Herausforderung:** Lande den Sprung mit einem Fahndungslevel von 3 Sternen in einem Fahrzeug aus der Kategorie „Muscle“.",
+   "title": "Stuntsprung: South Ambrosia Broken Bridge"
+  },
+  "1089710": {
+   "desc": "**Ort:** Mitten im Breakwater Quarry, auf einem großen Steinhaufen neben einer Straße in North Mariana County.\n**Herausforderung:** Lande einen Rückwärtssalto mit deinem Partner.",
+   "title": "Stuntsprung: Goliath Global Quarry Storage"
+  },
+  "1089711": {
+   "desc": "**Ort:** Am Ende der Skulptur Big Entrance gegenüber den Ivory Towers Apartments mitten auf Dalton Island.\n**Herausforderung:** Lande den Sprung mit einer Weite von über 350ft, während du Dirty South Classics hörst.",
+   "title": "Stuntsprung: Dalton Island Sculpture Park"
+  },
+  "1089712": {
+   "desc": "**Ort:** Mitten auf einem Feldweg zwischen zwei Strommasten, über einen anderen Feldweg, im Norden von South Kelly County.\n**Herausforderung:** Lande den Sprung mit einem Fahrzeug aus der Kategorie „Pickups“.",
+   "title": "Stuntsprung: Gellhorn Pylons"
+  },
+  "1089713": {
+   "desc": "**Ort:** Mitten auf der neuen Straßenbaustelle nördlich der US-183 Richtung Port Gellhorn, auf einem großen Erdhügel in der Mitte, über die Baustelle und auf die US-183.\n**Herausforderung:** Lande den Sprung mit einem Fahndungslevel von 2 Sternen auf einer Maibatsu Sanchez",
+   "title": "Stuntsprung: Gellhorn Roadworks, West"
+  },
+  "1089714": {
+   "desc": "**Ort:** An der Seite des Kioskgebäudes des verlassenen Gellhorn Drive-In Theatre im Zentrum von Port Gellhorn.\n**Herausforderung:** Lande den Sprung mit einem Quad.",
+   "title": "Stuntsprung: Gellhorn Drive-In Theatre"
+  },
+  "1089715": {
+   "desc": "**Ort:** Am Rand der Leone St, über den Fluss und auf die SR-120 im Norden von Balsero.\n**Herausforderung:** Lande den Sprung mit einem Privatfahrzeug.",
+   "title": "Stuntsprung: Leone Street"
+  },
+  "1089716": {
+   "desc": "**Ort:** Auf der unteren Brücke im Bau unter dem Mariner’s Highway, auf der Hochbrücke, die vom Downtown nach Port Vice City führt.\n**Herausforderung:** Lande den Sprung auf dem Mariner’s Highway.",
+   "title": "Stuntsprung: Mariner's Highway"
+  },
+  "1089717": {
+   "desc": "**Ort:** Am Ende des Hügels neben dem Parkplatz hinter dem Shoreline Park Amphitheater, durch die Black-Hole-Werbetafel und auf die Catalan Way in Downtown Vice City.\n**Herausforderung:** Lande den Sprung mit einem Declasse Burrito.",
+   "title": "Stuntsprung: Shoreline Park Amphitheater"
+  },
+  "1089718": {
+   "desc": "**Ort:** Am Rand des Dachs des Parkhauses, das an das Glasshouse angeschlossen ist, über die Straße und auf den Oleander Blvd in Vice Beach.\n**Herausforderung:** Lande den Sprung mit einem gestohlenen Fahrzeug.",
+   "title": "Stuntsprung: Ocean Beach MVP Park, Nord"
+  },
+  "1089719": {
+   "desc": "**Ort:** Auf einem Gebäude mit Rampe am Rand des Kanals im Südwesten von Lake Leonida.\n**Herausforderung:** Beide Sprünge südlich vom Lake Leonida hintereinander",
+   "title": "Stuntsprung: Lake Leonida Lock Southwest"
+  },
+  "1089720": {
+   "desc": "**Ort:** Mitten auf einem Erdhügel in der Mitte einer T-Kreuzung hinter den Häusern an der Mamey Cir in Waning Sands.\n**Herausforderung:** Lande einen Rückwärtssalto.",
+   "title": "Stuntsprung: Lake Bonner Construction, West"
+  },
+  "1089721": {
+   "desc": "**Ort:** Auf einem Gebäude mit Rampe am Rand des Kanals im Süden von Lake Leonida.\n**Herausforderung:** Beide Sprünge südlich vom Lake Leonida hintereinander",
+   "title": "Stuntsprung: Lake Leonida Lock, Süd"
+  },
+  "1089722": {
+   "desc": "**Ort:** Auf einem großen Erdhügel im Baubereich neben dem neuen Thundergolf-Gebäude im Zentrum von Waning Sands.\n**Herausforderung:** Lande einen Rückwärtssalto über Thundergolf.",
+   "title": "Stuntsprung: Thundergolf"
+  },
+  "1089723": {
+   "desc": "**Ort:** Auf einem Gebäude mit Rampe am Rand des Kanals im Osten von Lake Leonida.\n**Herausforderung:** Lande den Sprung mit einem Interstate Yankee.",
+   "title": "Stuntsprung: Lake Leonida Lock, Ost"
+  },
+  "1089724": {
+   "desc": "**Ort:** An der Ecke des Dachs des Parkhauses des Vice-Dale Police Department, über die Bahngleise und auf die NW 8th St in Crosstown.\n**Herausforderung:** Lande den Sprung über einen Zug mit einem Polizeifahrzeug.",
+   "title": "Stuntsprung: Vice-Dale Police Parking"
+  },
+  "1089725": {
+   "desc": "**Ort:** Im Süden des Breakwater Quarry auf einem kleinen Hügel neben den Bahngleisen, neben einem Feldweg.\n**Herausforderung:** Lande den Sprung mit einem gestohlenen Bravado Bison.",
+   "title": "Stuntsprung: Goliath Global Quarry Railroad"
+  },
+  "1089726": {
+   "desc": "**Ort:** Am Rand der US-82 auf der Baustelle am Ende eines Feldwegs, an der Grenze von North Mariana County und Grassrivers.\n**Herausforderung:** Lande den Sprung über die Brücke.",
+   "title": "Stuntsprung: US Route 82 Construction"
+  },
+  "1089727": {
+   "desc": "**Ort:** Auf einem großen Erdhügel unter der I-97-Brücke über dem Wasser.\n**Herausforderung:** Lande den Sprung auf der Interstate 97.",
+   "title": "Stuntsprung: Lake Bonner Construction, Ost"
+  },
+  "1089728": {
+   "desc": "**Ort:** Auf einem Erdhügel neben einem Weg hinunter durch den Mount Kalaga National Park.\n**Herausforderung:** Lande den Sprung mit einem Fahrzeug aus der Kategorie „Pickups“.",
+   "title": "Stuntsprung: Kalaga Pond"
+  },
+  "1089729": {
+   "desc": "**Ort:** Auf einem riesigen Erdhügel an der Südseite der Mülldeponie in South Leonard County, neben einem Haufen brennenden Mülls.\n**Herausforderung:** Lande den Sprung mit einer Weite von über 350ft.",
+   "title": "Stuntsprung: Waste Transfer Services, Süd"
+  },
+  "1089730": {
+   "desc": "**Ort:** Auf einem riesigen Erdhügel an der Nordseite der Mülldeponie in South Leonard County, neben einem Haufen brennenden Mülls.\n**Herausforderung:** Beide Sprünge bei Waste Transfer Services hintereinander",
+   "title": "Stuntsprung: Waste Transfer Services, Nord"
+  },
+  "1089731": {
+   "desc": "**Ort:** In der Ecke einer Wirtschaftsstraße neben dem See, auf einem Erdhügel über dem Fluss in South Leonard County.\n**Herausforderung:** Lande den Sprung mit einem Privatfahrzeug.",
+   "title": "Stuntsprung: Waste Transfer Services Lake"
+  },
+  "1089732": {
+   "desc": "**Ort:** Auf einem Erdhügel am Rand des Kanals, nahe einer Bootsrampe im Nordwesten von Lake Leonida.\n**Herausforderung:** Lande den Sprung auf der Interstate 27.",
+   "title": "Stuntsprung: Lake Leonida Lock Northwest"
+  },
+  "1089733": {
+   "desc": "**Ort:** Mitten auf der I-97 zwischen dem Verkehr, auf einem Erdhaufen, wo die neue Brücke im Bau ist, im Richard Barebone State Park.\n**Herausforderung:** Lande den Sprung mit über 70mph in einem Fahrzeug aus der Kategorie „Muscle“.",
+   "title": "Stuntsprung: Richard Barebone Overpass, Süd"
+  },
+  "1089734": {
+   "desc": "**Ort:** Am Ende eines Feldwegs nahe einigen Ruinen, über eine Bergstraße und von einer Klippe im Westen des Mount Kalaga National Park.\n**Herausforderung:** Lande den Sprung mit deinem Partner",
+   "title": "Stuntsprung: Kalaga Ridge"
+  },
+  "1089735": {
+   "desc": "**Ort:** In einem grünen Müllcontainer auf dem Vorplatz des Apartmenthauses im Bau, über das Key Lento Community Center und auf das Dach des Key Lento Police Department im Zentrum von Key Lento.\n**Herausforderung:** Lande einen Rückwärtssalto.",
+   "title": "Stuntsprung: Schlott Construction Key Lento"
+  },
+  "1089736": {
+   "desc": "**Ort:** In einem grünen Müllcontainer am Ende einer Baustelle an der Küste, auf die Ocean Sound Rd im Süden von Corsair Key.\n**Herausforderung:** Lande den Sprung mit über 70mph auf einem Motorrad.",
+   "title": "Stuntsprung: Ocean Sound Road"
+  },
+  "1089737": {
+   "desc": "**Ort:** Am Wasserrand neben einer Baustelle an einem Feldweg, über den Fluss an der Grenze von South Vice-Dale County und Hamlet.\n**Herausforderung:** Lande den Sprung über ein Boot.",
+   "title": "Stuntsprung: Anderson Murphy Construction"
+  },
+  "1089738": {
+   "desc": "**Ort:** Mitten auf einem Feldweg in einer Baustelle an der Südseite des T.H. Power Station, über einen Bauwagen.\n**Herausforderung:** Lande den Sprung über einen HVY Bulldozer.",
+   "title": "Stuntsprung: Peregrine Bay Coastal"
+  },
+  "1089739": {
+   "desc": "**Ort:** Auf einem Sandhaufen an einem kleinen Kanal, in der Ecke hinter dem Opulence Condominium im Bau, über das Wasser und auf die NE 19th St Ext.\n**Herausforderung:** Lande den Sprung mit deinem Partner in einem Privatfahrzeug.",
+   "title": "Stuntsprung: Opulence Construction"
+  },
+  "1089740": {
+   "desc": "**Ort:** Auf einem kleinen Hügel neben dem verlassenen Radiosender und einem toten Baum, auf das Wild Hog Airfield darunter auf Wild Hog Point.\n**Herausforderung:** Lande einen Vorwärtssalto.",
+   "title": "Stuntsprung: Abandoned Radio Station"
+  },
+  "1089741": {
+   "desc": "**Ort:** Auf der Westseite des Breakwater Quarry, auf einem großen Sandhaufen in der Ecke einer Backsteinmauer neben einigen Bauwänden in North Mariana County.\n**Herausforderung:** Lande den Sprung mit einem beliebigen gestohlenen Bravado Bison.",
+   "title": "Stuntsprung: Goliath Global Quarry Lakeside"
+  },
+  "1089742": {
+   "desc": "**Ort:** Auf einer Seitenfläche quer zur Landebahn, auf einer rot-weiß karierten Rampe nahe dem Lagerhaus von Go Postal Airmail & Freight im Südwesten von VCIA.\n**Herausforderung:** Lande den Sprung mit über 100mph.",
+   "title": "Stuntsprung: Go Postal"
+  },
+  "1089743": {
+   "desc": "**Ort:** Auf einem kleinen Hügel am Straßenrand zwischen der SW 3rd Ave und dem Wasser- und Abwasserwerk von Vice-Dale County, über den Fluss.\n**Herausforderung:** Lande deinen Sprung über ein Boot.",
+   "title": "Stuntsprung: Skorpen Brothers Recycling"
+  },
+  "1089744": {
+   "desc": "**Ort:** Auf einem Erdhaufen am Ende eines Feldwegs, über eine Schlucht voller Müll im Südwesten von North Kelly County.\n**Herausforderung:** Lande den Sprung mit einem Fahrzeug aus der Kategorie „Pickups“.",
+   "title": "Stuntsprung: North Kelly County Ledge"
+  },
+  "1089745": {
+   "desc": "**Ort:** Oben auf dem eingestürzten Gehweg auf dem Gelände der Dock Coal Company nahe der US-628 im Süden von Moreau.\n**Herausforderung:** Lande einen Rückwärtssalto.",
+   "title": "Stuntsprung: Dock Coal Company Freeway"
+  },
+  "1089746": {
+   "desc": "**Ort:** In der Ecke des obersten Stocks eines Parkhauses, an einen blauen Seecontainer gelehnt, auf die Saltbank Rd im Westen von La Perle.\n**Herausforderung:** Lande den Sprung mit deinem Partner in einem gestohlenen Fahrzeug.",
+   "title": "Stuntsprung: La Perle Parking Lot"
+  },
+  "1089747": {
+   "desc": "**Ort:** An der Ecke am Rand des Dachs eines Parkhauses auf mehreren Läden, über die Grape St in die Gasse in Ocean Beach.\n**Herausforderung:** Lande den Sprung mit einem gestohlenen Fahrzeug.",
+   "title": "Stuntsprung: Vice City Parking Department Ocean Beach"
+  },
+  "1089748": {
+   "desc": "**Ort:** Auf einem großen Erdhügel vor dem Hauptlagerhaus von Goliath Global im Breakwater Quarry, über das Förderband.\n**Herausforderung:** Lande den Sprung auf dem Dach von Goliath Global.",
+   "title": "Stuntsprung: Goliath Global Quarry Conveyor"
+  },
+  "1089749": {
+   "desc": "**Ort:** Oben auf einem Stapel Blechplatten neben einem Feldweg an einer Klippe im Zentrum des Breakwater Quarry.\n**Herausforderung:** Lande den Sprung mit einer Weite von über 80ft.",
+   "title": "Stuntsprung: Goliath Global Quarry Heap"
+  },
+  "1089750": {
+   "desc": "**Ort:** Neben dem Frachterkai neben dem Feldweg unter der Fabrik von Apollo Aggregates, an einem Stacheldrahtzaun, über die NW15th St und auf die Westbrook Dr in Balsero.\n**Herausforderung:** Lande den Sprung mit einem Privatfahrzeug.",
+   "title": "Stuntsprung: Apollo Aggregates, Süd"
+  },
+  "1089751": {
+   "desc": "**Ort:** Am Ende eines Feldwegs an der Nordseite der Forest Mill Rd, über die Straße im Westen von Millport.\n**Herausforderung:** Lande den Sprung über ein Wohnmobil.",
+   "title": "Stuntsprung: Kalaga Roadside"
+  },
+  "1089752": {
+   "desc": "**Ort:** Neben der Hauptstraße am Bonanza Harbor, über das Wasser auf das Dach der Fischerhütte in Bonanza.\n**Herausforderung:** Lande den Sprung über die Fischerhütte.",
+   "title": "Stuntsprung: Bonanza Harbor"
+  },
+  "1089753": {
+   "desc": "**Ort:** Auf der kaputten Brücke, die die beiden Hälften der Küstenstraße trennt, über das Wasser im Norden von Moreau.\n**Herausforderung:** Lande den Sprung mit deinem Partner, während du Back Country Radio hörst.",
+   "title": "Stuntsprung: North Moreau Broken Bridge"
+  },
+  "1089754": {
+   "desc": "**Ort:** Am Südende des Southpoint Airfield auf einem kleinen Erdhügel über dem Wasser in Mariana County.\n**Herausforderung:** Lande den Sprung mit über 65mph in einem Privatfahrzeug.",
+   "title": "Stuntsprung: Southpoint Airfield"
+  },
+  "1089755": {
+   "desc": "**Ort:** Auf einem großen Erdhügel mitten in der West Vice-Dale County Landfill, über den Zaun und auf die Cargo Rd nahe VCIA.\n**Herausforderung:** Lande den Sprung über die Cargo Road.",
+   "title": "Stuntsprung: West Vice-Dale County Landfill"
+  },
+  "1089756": {
+   "desc": "**Ort:** Auf einem großen Erdhügel neben einer Straße, die durch einige Felder zum Gebäude von Aggro Feed & Farm Supply nahe der Birch St im Westen von Ambrosia führt.\n**Herausforderung:** Lande den Sprung auf dem Dach von Aggro Feed & Farm Supply.",
+   "title": "Stuntsprung: South Ambrosia Water Treatment"
+  },
+  "1089757": {
+   "desc": "**Ort:** Auf einem kleinen Erdhügel neben einem Teich hinter einem Bagger auf dem Feld gegenüber dem Fabrikgebäude von Waste Transfer Services in South Leonard County.\n**Herausforderung:** Beide Sprünge bei Waste Transfer Services hintereinander",
+   "title": "Stuntsprung: Waste Transfer Services Pond"
+  },
+  "1089758": {
+   "desc": "**Ort:** Auf einem kleinen Erdhügel am Wasserrand in der Ecke der Baustelle am Ende einer Sackgasse in den Peacock Estates.\n**Herausforderung:** Lande deinen Sprung über ein Boot.",
+   "title": "Stuntsprung: Peacock Estates"
+  },
+  "1089759": {
+   "desc": "**Ort:** Auf einem Erdhügel neben der Rennstrecke an der Südseite nahe der I-404 in Gellhorn.\n**Herausforderung:** Lande einen Rückwärtssalto über den Gellhorn International Raceway.",
+   "title": "Stuntsprung: Gellhorn International Raceway"
+  },
+  "1089760": {
+   "desc": "**Ort:** Am Rand des Dachs des Parkhauses am Saint Malo II Resort auf Tequesta Retreat.\n**Herausforderung:** Lande den Sprung mit deinem Partner in einem gestohlenen Fahrzeug.",
+   "title": "Stuntsprung: Tequesta Park In"
+  },
+  "1089761": {
+   "desc": "**Ort:** In der Ecke auf dem Dach des Parkhauses neben dem Bohemia Hotel, auf die Atlantic Ave in Ocean Beach.\n**Herausforderung:** Lande einen Vorwärtssalto.",
+   "title": "Stuntsprung: Ocean Beach MVP Park, Süd"
+  },
+  "1089762": {
+   "desc": "**Ort:** Am Rand von Ebene 3 des Parkhauses von Port Vice City, auf die Basin Dr.\n**Herausforderung:** Lande den Sprung mit einem Fahndungslevel von 3 Sternen in einem gestohlenen Fahrzeug.",
+   "title": "Stuntsprung: Port Vice City Plus Parking"
+  },
+  "1089763": {
+   "desc": "**Ort:** Durch die Glasscheibe auf der obersten Ebene des Parkhauses an der Indigo St, hinunter auf die Thompson Ave in Ocean Beach.\n**Herausforderung:** Beide Sprünge von Sixth & Harper zu Ocean Beach Plus hintereinander",
+   "title": "Stuntsprung: Ocean Beach Plus Parking"
+  },
+  "1089764": {
+   "desc": "**Ort:** Am Rand des Parkplatzes über Cruda y Asi an der Spirea Ln, hinunter auf die Huevo St in Ocean Beach.\n**Herausforderung:** Lande den Sprung mit einem Grotti Cheetah, während du Vice City FM hörst.",
+   "title": "Stuntsprung: Cruda Y Asi"
+  },
+  "1089765": {
+   "desc": "**Ort:** Am Rand der obersten Ebene des Parkhauses Sixth & Harper, über die Indigo St auf das Dach des Parkhauses Ocean Beach Plus in Ocean Beach.\n**Herausforderung:** Beide Sprünge von Sixth & Harper zu Ocean Beach Plus hintereinander",
+   "title": "Stuntsprung: Sixth & Harper Parking"
+  },
+  "1089766": {
+   "desc": "**Ort:** An der Ecke der fünften Ebene des Parkhauses über dem Gebäude des Vice City Parking Department Downtown, unter der I-97-Brücke im Süden von Downtown Vice City.\n**Herausforderung:** Lande den Sprung mit einem Privatfahrzeug.",
+   "title": "Stuntsprung: Vice City Parking Department Downtown"
+  },
+  "1089767": {
+   "desc": "**Ort:** Auf einem Erdhügel in der Ecke des Parkhauses Dolly and Darrel Zimmermann, gegenüber dem St. Vitus Medical Center auf Penmarch Isle.\n**Herausforderung:** Lande den Sprung mit einem gelben Taxi.",
+   "title": "Stuntsprung: Dolly and Darrel Zimmermann Parking"
+  },
+  "1089768": {
+   "desc": "**Ort:** Am kaputten Teil der Mauer, der mit Bauschildern verdeckt ist, auf der obersten Ebene des Parkhauses gegenüber dem Bürogebäude von Sahara, auf die SE 2nd Ave in Tequesta.\n**Herausforderung:** Lande den Sprung mit über 50mph.",
+   "title": "Stuntsprung: Tequesta MVP Park"
+  },
+  "1089769": {
+   "desc": "**Ort:** In einem Metallloch am Rand der obersten Ebene des Parkhauses am Ende der SE 2nd St im unteren Downtown Vice City.\n**Herausforderung:** Lande den Sprung mit deinem Partner in einem Privatfahrzeug.",
+   "title": "Stuntsprung: Downtown MVP Park"
+  },
+  "1089770": {
+   "desc": "**Ort:** Neben der nördlichen Landebahn in VCIA, auf einer rot-weiß karierten Rampe nahe dem VCAR-Hangar.\n**Herausforderung:** Lande den Sprung mit einem Fahndungslevel von 4 Sternen.",
+   "title": "Stuntsprung: VCIA North Central Gate"
+  },
+  "1089771": {
+   "desc": "**Ort:** Auf einem kleinen Erdhügel neben der Rockledge Rd und einer Wirtschaftsstraße, über die Bahngleise an der Grenze zwischen Grayson und South West Lummox County.\n**Herausforderung:** Lande den Sprung über einen Zug.",
+   "title": "Stuntsprung: Grayson Rail Tunnel"
+  },
+  "1089772": {
+   "desc": "**Ort:** Auf einer Holzrampe an einem Feldweg im Norden des Mount Kalaga National Park.\n**Herausforderung:** Lande einen doppelten Rückwärtssalto mit einem Maibatsu Sanchez.",
+   "title": "Stuntsprung: Kalaga Ramp"
+  },
+  "1089773": {
+   "desc": "**Ort:** Auf einem kleinen Erdhügel in der Ecke der obersten Ebene des Parkhauses am Gebäude Harrison Harbor in Ocean Beach.\n**Herausforderung:** Lande den Sprung mit einem Polizeifahrzeug mit eingeschalteter Sirene.",
+   "title": "Stuntsprung: Harrison Harbor Parking"
+  },
+  "1089774": {
+   "desc": "**Ort:** Auf einem Erdhügel am Rand des Feldwegs, der den unteren Teil von North Kelly County durchquert, auf die Bahngleise.\n**Herausforderung:** Lande einen Vorwärtssalto über einen Zug.",
+   "title": "Stuntsprung: North Kelly County Railroad"
+  },
+  "1089775": {
+   "desc": "**Ort:** An der Seite des Hügels neben der Forest Mill Rd hinauf zum Mount Kalaga Visitor Center, von der Seite über das gesamte Besucherzentrum.\n**Herausforderung:** Lande einen Vorwärtssalto über das Besucherzentrum.",
+   "title": "Stuntsprung: Mount Kalaga Visitor Center"
+  },
+  "1089776": {
+   "desc": "**Ort:** Auf einem Holzbrett an der Ecke der obersten Ebene des Parkhauses des Nolan Center, auf die Cabega St in Vice Beach.\n**Herausforderung:** Beide Sprünge von 7777 Ocean Beach zum Nolan Center hintereinander, während Honey FM läuft",
+   "title": "Stuntsprung: Nolan Center Parking"
+  },
+  "1089777": {
+   "desc": "**Ort:** An der offenen Ostkante der obersten Ebene des Parkhauses des Gebäudes Valdemar on the River, auf die West Royale St in Little Cuba.\n**Herausforderung:** Lande den Sprung mit einem Privatfahrzeug.",
+   "title": "Stuntsprung: Valdemar on the River Parking, Süd"
+  },
+  "1089778": {
+   "desc": "**Ort:** Auf einem Holzbrett am Rand der obersten Ebene des Parkhauses des Banner Hotel & Spa, auf die Bayside Dr im Osten von VCIA.\n**Herausforderung:** Lande den Sprung mit einem Privatfahrzeug.",
+   "title": "Stuntsprung: Banner Hotel & Spa Parking"
+  },
+  "1089779": {
+   "desc": "**Ort:** Auf einem Holzbrett an der Ecke der obersten Ebene des Parkhauses des Vice City Parking Department in Salton.\n**Herausforderung:** Lande den Sprung auf der Interstate 35.",
+   "title": "Stuntsprung: Vice City Parking Department Salton"
+  },
+  "1089780": {
+   "desc": "**Ort:** Auf einem Holzbrett auf der zweithöchsten Ebene des Parkhauses am Urban Edge Tower im Norden von Ocean Beach, auf das Dach des Parkhauses des Nolan Center.\n**Herausforderung:** Beide Sprünge von 7777 Ocean Beach zum Nolan Center hintereinander, während Honey FM läuft",
+   "title": "Stuntsprung: 7777 Ocean Beach Parking"
+  },
+  "1089781": {
+   "desc": "**Ort:** An der Ecke der obersten Ebene des Parkhauses des Vice City Parking Department am Gebäude des Vice Beach Police Headquarters, auf die Harborside Ave im Zentrum von Ocean Beach.\n**Herausforderung:** Lande den Sprung mit einem Polizeifahrzeug mit eingeschalteter Sirene.",
+   "title": "Stuntsprung: Vice Beach Police Headquarters"
+  },
+  "1089782": {
+   "desc": "**Ort:** Am Rand des Dachs des Parkhauses in Gator Plaza, auf die SW 10th Ave in Southside Vice City.\n**Herausforderung:** Lande den Sprung mit einem gestohlenen Vapid Dominator GT.",
+   "title": "Stuntsprung: Gator Plaza Parking"
+  },
+  "1089783": {
+   "desc": "**Ort:** An der Ecke der obersten Ebene des Parkhauses des Vice City Parking Department gegenüber dem LomBank-Gebäude, auf die SW 7th St am Rand von Tequesta und Peacock Bay.\n**Herausforderung:** Lande deinen Sprung über eine U-Bahn.",
+   "title": "Stuntsprung: Vice City Parking Department Tequesta"
+  },
+  "1089784": {
+   "desc": "**Ort:** Am Rand der Rockledge Rd vor der US-628, auf einem großen Erdhaufen an der Grenze von Moreau und Mount Kalaga National Park.\n**Herausforderung:** Lande den Sprung auf den gegenüberliegenden Bahngleisen.",
+   "title": "Stuntsprung: US Route 628"
+  },
+  "1089785": {
+   "desc": "**Ort:** An der offenen Nordkante der obersten Ebene des Parkhauses des Gebäudes Valdemar on the River, auf die West Royale St in Little Cuba.\n**Herausforderung:** Lande den Sprung auf der West Royale Street.",
+   "title": "Stuntsprung: Valdemar on the River Parking, Nord"
+  },
+  "1089786": {
+   "desc": "**Ort:** Am Ende der Magnolia Rd durch ein Blumenfeld, auf einem kleinen Erdhügel über den Kelly River an der Grenze von Ambrosia und Frogswater.\n**Herausforderung:** Lande den Sprung mit über 80mph in einem Privatfahrzeug.",
+   "title": "Stuntsprung: Kelly River"
+  },
+  "1089787": {
+   "desc": "**Ort:** Auf einem Erdhügel am Ende eines Feldwegs zwischen dem Albany Hotel und dem Hochhaus im Bau, über die Promenade und auf den Strand in Washington Beach.\n**Herausforderung:** Lande den Sprung mit deinem Partner",
+   "title": "Stuntsprung: Hoopla Construction"
+  },
+  "1089788": {
+   "desc": "**Ort:** Auf der großen Holzrampe am Ende der Klippe über der CR 62 auf einem Campingplatz in Gellhorn.\n**Herausforderung:** Lande einen Vorwärtssalto, während du Symphony FM hörst.",
+   "title": "Stuntsprung: Gellhorn Campsite"
+  },
+  "1089789": {
+   "desc": "**Ort:** An der Seite der Rampe zwischen der I-97 und der US-10 in La Perle im Norden von Vice City.\n**Herausforderung:** Lande einen Vorwärtssalto.",
+   "title": "Stuntsprung: Interstate 97, West"
+  },
+  "1089790": {
+   "desc": "**Ort:** Am Ende der Bahnstrecke durch den Norden des Mount Kalaga National Park Richtung Moreau, über den kaputten Teil der Brücke über der US-628.\n**Herausforderung:** Lande den Sprung auf den gegenüberliegenden Bahngleisen.",
+   "title": "Stuntsprung: Moreau Broken Bridge"
+  },
+  "1089791": {
+   "desc": "**Ort:** An der Seite der Rampe zwischen der I-97 und der US-10, mitten in der Kurve in La Perle im Norden von Vice City.\n**Herausforderung:** Lande den Sprung auf der Interstate 97.",
+   "title": "Stuntsprung: Interstate 97, Ost"
+  },
+  "1089792": {
+   "desc": "**Ort:** Auf einem Erdhügel am Rand der Tallaloko Lake Rd nahe der I-297 in North Leonard County.\n**Herausforderung:** Lande einen Vorwärtssalto.",
+   "title": "Stuntsprung: Kalaga River"
+  },
+  "1089793": {
+   "desc": "**Ort:** Im Garten eines heruntergekommenen Hauses an der Vine St, gegenüber dem Gebäude LPL Substation Utilities in Hamlet.\n**Herausforderung:** Lande den Sprung auf dem Parkplatz von LPL.",
+   "title": "Stuntsprung: Hamlet Backyard"
+  },
+  "1089794": {
+   "desc": "**Ort:** Am Rand des Manifest-Canyon-Wanderwegs nahe der US-70, auf einem Erdhügel über einem Feldweg im Süden von Manifest Canyon.\n**Herausforderung:** Beide Sprünge auf dem Manifest Canyon Trail hintereinander",
+   "title": "Stuntsprung: Manifest Canyon Trail, Ost"
+  },
+  "1089795": {
+   "desc": "**Ort:** Am Rand des Manifest-Canyon-Wanderwegs nahe der Kurve der US-70, auf einem Erdhügel über der Interstate im Süden von Manifest Canyon.\n**Herausforderung:** Beide Sprünge auf dem Manifest Canyon Trail hintereinander",
+   "title": "Stuntsprung: Manifest Canyon Trail, West"
+  },
+  "1089796": {
+   "desc": "**Ort:** Neben einem Weg oberhalb eines Aussichtspunkts an der Klippe, über den Moonstone Hwy im Zentrum von Manifest Canyon.\n**Herausforderung:** Lande einen Vorwärtssalto.",
+   "title": "Stuntsprung: Manifest Canyon"
+  },
+  "1089797": {
+   "desc": "**Ort:** Neben den Bahngleisen auf einem großen Kohlehaufen nahe der US-628 im Osten von Moreau.\n**Herausforderung:** Lande einen Rückwärtssalto über die Bahngleise.",
+   "title": "Stuntsprung: Moreau Coal Mound"
+  },
+  "1089798": {
+   "desc": "**Ort:** Auf einem Müllhaufen in einem grünen Seecontainer neben dem Gebäude Rashwood Logging Port Operations, über das Wasser im Osten von Millport.\n**Herausforderung:** Lande den Sprung mit über 75mph.",
+   "title": "Stuntsprung: Millport Harbor"
+  },
+  "1089799": {
+   "desc": "**Ort:** Am Ende eines Parkplatzes auf einem Müllhaufen in einem grünen Seecontainer zwischen der östlichen und westlichen Fahrbahn der SR-45 im Zentrum von Draper Island.\n**Herausforderung:** Lande deinen Sprung auf der Interstate 45.",
+   "title": "Stuntsprung: Draper Island"
+  },
+  "1089800": {
+   "desc": "**Ort:** Am Straßenrand auf dem Weg zum Parkplatz des Axiom House auf Draper Island.\n**Herausforderung:** Lande den Sprung mit einem Mer-Can Blast.",
+   "title": "Stuntsprung: Axiom House"
+  },
+  "1089801": {
+   "desc": "**Ort:** Auf dem VCIA Circular neben der Concourse, auf einem Erdhügel hinter einigen Absperrkegeln auf der oberen Ebene von VCIA.\n**Herausforderung:** Lande den Sprung mit einem gelben Taxi.",
+   "title": "Stuntsprung: VCIA Concourse"
+  },
+  "1089802": {
+   "desc": "**Ort:** Auf der linken Seite des Wegs den großen Hügel hinauf, an der Ostseite der Macalister Gold Mine, von der Rockledge Rd in Moreau aus.\n**Herausforderung:** Lande einen doppelten Rückwärtssalto.",
+   "title": "Stuntsprung: Macalister Gold Mine"
+  },
+  "1089803": {
+   "desc": "**Ort:** Auf einer großen Erdkante über der Farm von Free State of Henry Perculay in North Leonard County.\n**Herausforderung:** Beide Sprünge auf dem National Park Trail hintereinander",
+   "title": "Stuntsprung: The Free State of Henry Perculay"
+  },
+  "1089804": {
+   "desc": "**Ort:** Oben auf dem Blech auf dem Feld neben der Bar Hog House an der US-183 im Norden von South Kelly County.\n**Herausforderung:** Lande den Sprung über die verlassene Scheune.",
+   "title": "Stuntsprung: The Hog House"
   },
   "1089807": {
    "title": "Geldautomat"
@@ -2580,6 +3105,1019 @@
   "1090333": {
    "desc": "**Ort:** Direkt links hinter dem südöstlichen Haupteingang des Carter Mining Boathouse. Dieser verschlossene Tresor ist der wertvolle Gegenstand der illegalen Operation im Carter Mining Boathouse.",
    "title": "Verschlossener Tresor – Carter Mining Boathouse"
+  },
+  "1090334": {
+   "desc": "**Ort:** Oben am Antennenmast von Bluegrass, Start auf einem offenen Absatz zwischen zwei gelben Pylonen\n**Zielzeit:** 1:10.000",
+   "title": "Basejump: Bluegrass Antenna Mast"
+  },
+  "1090335": {
+   "desc": "**Ort:** Oben auf dem Gebäude des Pike Financial Center auf der südlichen Antenne zwischen zwei gelben Pylonen\n**Zielzeit:** 0:56.000",
+   "title": "Basejump: Pike Financial Center"
+  },
+  "1090336": {
+   "desc": "**Ort:** Auf dem Dach des Heath-Bank-Gebäudes am Rand des Hubschrauberlandeplatzes zwischen den beiden gelben Pylonen\n**Zielzeit:** 0:42.000",
+   "title": "Basejump: Heath Bank"
+  },
+  "1090337": {
+   "desc": "**Ort:** Auf dem Dach des Vice Civic Center am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:42.000",
+   "title": "Basejump: Vice Civic Center"
+  },
+  "1090338": {
+   "desc": "**Ort:** Auf dem Dach des Crimson Palms Resort am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:46.000",
+   "title": "Basejump: Crimson Palms"
+  },
+  "1090339": {
+   "desc": "**Ort:** Auf dem Dach des La Villette Resort am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:35.000",
+   "title": "Basejump: La Villette"
+  },
+  "1090340": {
+   "desc": "**Ort:** Am Rand einer Klippe nahe einem Wachturm im Mount Kalaga National Park zwischen zwei gelben Pylonen\n**Zielzeit:** 0:33.000",
+   "title": "Basejump: Kalaga Outcrop"
+  },
+  "1090341": {
+   "desc": "**Ort:** Am Rand der Klippe auf dem Gipfel des Mount Kalaga im Mount Kalaga National Park zwischen zwei gelben Pylonen\n**Zielzeit:** 1:07.000",
+   "title": "Basejump: Mount Kalaga"
+  },
+  "1090342": {
+   "desc": "**Ort:** Oben am Antennenmast von Providence Canyon, Start auf einem offenen Absatz zwischen zwei gelben Pylonen\n**Zielzeit:** 0:59.000",
+   "title": "Basejump: Providence Canyon Antenna Mast"
+  },
+  "1090343": {
+   "desc": "**Ort:** Auf dem Dach des Eternity-Apartments-Gebäudes am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:40.000",
+   "title": "Basejump: Eternity Apartments"
+  },
+  "1090344": {
+   "desc": "**Ort:** Auf dem Dach des Maven-Residences-Gebäudes an der Ecke des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:41.000",
+   "title": "Basejump: Maven Residences"
+  },
+  "1090345": {
+   "desc": "**Ort:** Oben auf dem One Stracathro Tower an der Seite des Dachs zwischen zwei gelben Pylonen auf einem Überhang über einem Balkon im obersten Stockwerk\n**Zielzeit:** 0:36.000",
+   "title": "Basejump: One Stracathro Tower"
+  },
+  "1090346": {
+   "desc": "**Ort:** Auf dem Dach des Rico-Huxley-Hotels-Gebäudes am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:37.000",
+   "title": "Basejump: Rico Huxley Hotels"
+  },
+  "1090347": {
+   "desc": "**Ort:** Auf dem Dach des Borough-Condominiums-Gebäudes am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:30.000",
+   "title": "Basejump: The Borough Condominiums"
+  },
+  "1090348": {
+   "desc": "**Ort:** Auf dem unteren Dach des Sahara Tower am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:34.000",
+   "title": "Basejump: Sahara Tower"
+  },
+  "1090349": {
+   "desc": "**Ort:** Auf dem Dach des Gebäudes Valdemar on the River, auf einem kleinen Vorsprung des Geländers zwischen zwei gelben Pylonen\n**Zielzeit:** 0:32.000",
+   "title": "Basejump: Valdemar on the River"
+  },
+  "1090350": {
+   "desc": "**Ort:** Auf dem Dach des nördlichen Archipelago-Apartments-Gebäudes auf einem Überhang über einem Balkon auf der obersten Ebene zwischen zwei gelben Pylonen\n**Zielzeit:** 0:42.000",
+   "title": "Basejump: Archipelago Apartments, Nord"
+  },
+  "1090351": {
+   "desc": "**Ort:** Auf dem Dach des High Life Hotel am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:41.000",
+   "title": "Basejump: High Life Hotel"
+  },
+  "1090352": {
+   "desc": "**Ort:** Auf dem oberen Absatz des Dachs des Sumerian nahe einer Leiter zwischen zwei gelben Pylonen\n**Zielzeit:** 0:36.000",
+   "title": "Basejump: The Sumerian"
+  },
+  "1090353": {
+   "desc": "**Ort:** Auf dem Dach des südlichen Arcadia Tower auf einem Pfeiler an der Seite des Gebäudes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:34.000",
+   "title": "Basejump: Arcadia Towers, Süd"
+  },
+  "1090354": {
+   "desc": "**Ort:** Auf dem Dach des östlichen Arcadia Tower auf einem Pfeiler an der Seite des Gebäudes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:37.000",
+   "title": "Basejump: Arcadia Towers, Ost"
+  },
+  "1090355": {
+   "desc": "**Ort:** Auf dem Dach des südlichen Gebäudes des Tequesta Tides Hotel & Spa am Rand des oberen Laufstegs neben dem Hubschrauberlandeplatz zwischen zwei gelben Pylonen\n**Zielzeit:** 0:45.000",
+   "title": "Basejump: Tequesta Tides Hotel & Spa, Süd"
+  },
+  "1090356": {
+   "desc": "**Ort:** Auf dem Dach des nördlichen Gebäudes des Tequesta Tides Hotel & Spa am Rand des oberen Laufstegs zwischen zwei gelben Pylonen\n**Zielzeit:** 0:44.000",
+   "title": "Basejump: Tequesta Tides Hotel & Spa, Nord"
+  },
+  "1090357": {
+   "desc": "**Ort:** Auf dem Dach des westlichen Gebäudes des Tequesta Tides Hotel & Spa am Rand des Hubschrauberlandeplatzes zwischen zwei gelben Pylonen\n**Zielzeit:** 0:47.000",
+   "title": "Basejump: Tequesta Tides Hotel & Spa, West"
+  },
+  "1090358": {
+   "desc": "**Ort:** Auf dem Dach der Fenestra Plaza am Rand des oberen Laufstegs neben dem Hubschrauberlandeplatz zwischen zwei gelben Pylonen\n**Zielzeit:** 0:41.000",
+   "title": "Basejump: Fenestra Plaza"
+  },
+  "1090359": {
+   "desc": "**Ort:** Zwischen den beiden Gebäuden der Positano Towers im Süden von Vice Beach",
+   "title": "Messerflug: Positano Towers"
+  },
+  "1090360": {
+   "desc": "**Ort:** Zwischen den beiden Türmen des Harrison-Harbor-Gebäudes im Westen von Ocean Beach",
+   "title": "Messerflug: Harrison Harbor"
+  },
+  "1090361": {
+   "desc": "**Ort:** Zwischen dem Amalfi-Turm und dem Nachbargebäude über der schmalen Gasse im Nordosten von Ocean Beach",
+   "title": "Messerflug: The Amalfi"
+  },
+  "1090362": {
+   "desc": "**Ort:** Zwischen den beiden Gebäuden des Lampedusa Resort im Norden von Vice Beach",
+   "title": "Messerflug: Lampedusa"
+  },
+  "1090363": {
+   "desc": "**Ort:** Zwischen den beiden Türmen des Zaffre Resort im Norden von Vice Beach",
+   "title": "Messerflug: The Zaffre"
+  },
+  "1090364": {
+   "desc": "**Ort:** Zwischen dem Jia-Luxury-Condos-Gebäude und dem Zaffre-Turm über der Straße im Norden von Vice Beach",
+   "title": "Messerflug: Jia Luxury Condos"
+  },
+  "1090365": {
+   "desc": "**Ort:** Zwischen dem Maison Estaque und dem Wash House im Norden von Vice Beach",
+   "title": "Messerflug: The Wash Haus"
+  },
+  "1090366": {
+   "desc": "**Ort:** Zwischen dem Maison Estaque und den Crimson Palms Condominiums im Norden von Vice Beach",
+   "title": "Messerflug: Maison Estaque"
+  },
+  "1090367": {
+   "desc": "**Ort:** Zwischen den beiden nördlichen Türmen des Peacock-Bay-Luxury-Condominiums-Gebäudes in Peacock Bay",
+   "title": "Messerflug: Peacock Bay Luxury Condominiums North"
+  },
+  "1090368": {
+   "desc": "**Ort:** Zwischen den beiden südlichen Türmen des Peacock-Bay-Luxury-Condominiums-Gebäudes in Peacock Bay",
+   "title": "Messerflug: Peacock Bay Luxury Condominiums South"
+  },
+  "1090369": {
+   "desc": "**Ort:** Zwischen den beiden Türmen des Fitz-Gerald-Gebäudes in Peacock Bay",
+   "title": "Messerflug: The Fitz-Gerald"
+  },
+  "1090370": {
+   "desc": "**Ort:** Zwischen den beiden östlichen Türmen des Peacock-Bay-Luxury-Condominiums-Gebäudes in Peacock Bay",
+   "title": "Messerflug: Peacock Bay Luxury Condominiums East"
+  },
+  "1090371": {
+   "desc": "**Ort:** Zwischen den beiden Apartmenthäusern an der Wasserküste im Osten von Tequesta",
+   "title": "Messerflug: Dock of the Bay Condominiums"
+  },
+  "1090372": {
+   "desc": "**Ort:** Zwischen den Gebäuden Grand Majestic und International Online Unlimited im Süden von Tequesta",
+   "title": "Messerflug: Grand Majestic Aparthotel"
+  },
+  "1090373": {
+   "desc": "**Ort:** Zwischen dem mittleren und dem nördlichen Turm des Tequesta Tides Hotel & Spa im Nordosten von Tequesta",
+   "title": "Messerflug: Tequesta Tides Hotel & Spa North"
+  },
+  "1090374": {
+   "desc": "**Ort:** Zwischen dem mittleren und dem südlichen Turm des Tequesta Tides Hotel & Spa im Nordosten von Tequesta",
+   "title": "Messerflug: Tequesta Tides Hotel & Spa South"
+  },
+  "1090375": {
+   "desc": "**Ort:** Zwischen dem südlichen Turm des Clarrisa Hotel und dem ShoreFront-Gebäude im Süden von Downtown",
+   "title": "Messerflug: The Clarissa Hotel East"
+  },
+  "1090376": {
+   "desc": "**Ort:** Zwischen den beiden Türmen des Tequesta-on-the-Water-Apartments-Gebäudes über der Baustelle im Norden von Tequesta",
+   "title": "Messerflug: Tequesta on the Water Apartments"
+  },
+  "1090377": {
+   "desc": "**Ort:** Zwischen den Gebäuden Neo Paloma Apartments und Temple Parks Offices im Norden von Tequesta",
+   "title": "Messerflug: Neo Paloma Apartments"
+  },
+  "1090378": {
+   "desc": "**Ort:** Zwischen den beiden Hobbs Milford Towers über PJ Butlin Baron im Süden von Downtown",
+   "title": "Messerflug: PJ Butlin Baron"
+  },
+  "1090379": {
+   "desc": "**Ort:** Zwischen dem Pike-Financial-Center-Gebäude und dem Rico Huxley Hotel über der SE 2nd Ave im Süden von Downtown",
+   "title": "Messerflug: Rico Huxley Hotels"
+  },
+  "1090380": {
+   "desc": "**Ort:** Zwischen dem ShoreFront-Gebäude und dem Pike Financial Center über dem Catalan Blvd im Süden von Downtown",
+   "title": "Messerflug: Shorefront HQ"
+  },
+  "1090381": {
+   "desc": "**Ort:** Zwischen dem südöstlichen und dem südwestlichen Turm des Clarrisa Hotel im Süden von Downtown",
+   "title": "Messerflug: The Clarissa Hotel South"
+  },
+  "1090382": {
+   "desc": "**Ort:** Zwischen dem südöstlichen und dem nordöstlichen Turm des Clarrisa Hotel im Süden von Downtown",
+   "title": "Messerflug: The Clarissa Hotel North"
+  },
+  "1090383": {
+   "desc": "**Ort:** Zwischen dem LNB-Turm und dem Megamundo-Turm am Sterling-Tower-Gebäude im Süden von Downtown",
+   "title": "Messerflug: LNB HQ"
+  },
+  "1090384": {
+   "desc": "**Ort:** Zwischen dem buckme-Gebäude und den Leonida Point Apartments über der East Royale St im Zentrum von Downtown",
+   "title": "Messerflug: Leonida Point Apartments"
+  },
+  "1090385": {
+   "desc": "**Ort:** Zwischen den Gebäuden Derwent Towers und Nauticus Condominiums über der NE 6th St im Norden von Downtown",
+   "title": "Messerflug: Nauticus Condominiums"
+  },
+  "1090386": {
+   "desc": "**Ort:** Zwischen den Derwent Towers und dem Flora Hotel über der NE 7th St im Norden von Downtown, gegenüber der Sahara Arena",
+   "title": "Messerflug: Derwent Towers"
+  },
+  "1090387": {
+   "desc": "**Ort:** Durch das Loch in der Seite des Flora-Hotel-Gebäudes über deren Logo, gegenüber der Sahara Arena",
+   "title": "Messerflug: Flora Hotel"
+  },
+  "1090388": {
+   "desc": "**Ort:** Zwischen den beiden Türmen der Arcadia Towers Apartments im Zentrum von Downtown",
+   "title": "Messerflug: Arcadia Towers Apartments"
+  },
+  "1090389": {
+   "desc": "**Ort:** Zwischen den beiden Türmen des Aida-Towers-Gebäudes im Süden von Bayside",
+   "title": "Messerflug: Aida Towers"
+  },
+  "1090390": {
+   "desc": "**Ort:** Zwischen den beiden nördlichen Türmen der Archipelago Apartments im Süden von Bayside",
+   "title": "Messerflug: Archipelago Apartments"
+  },
+  "1090391": {
+   "desc": "**Ort:** Zwischen dem Tidemark-Gebäude und den Apartments daneben über einer Gasse im Zentrum von Bayside",
+   "title": "Messerflug: Tidemark"
+  },
+  "1090392": {
+   "desc": "**Ort:** Zwischen den beiden Türmen des Brandy-Carmine-Gebäudes im Norden von Washington Beach",
+   "title": "Messerflug: Brandy Carmine"
+  },
+  "1090393": {
+   "desc": "**Ort:** Zwischen dem Fitz-Gerald-Gebäude und dem nördlichen Turm der Peacock Bay Luxury Condominiums über der South Vice Ave in Peacock Bay",
+   "title": "Messerflug: The Fitz-Gerald North"
+  },
+  "1090394": {
+   "desc": "**Ort:** Zwischen dem südlichen Fitz-Gerald-Turm und dem mittleren Gebäude der Peacock Bay Luxury Condominiums in Peacock Bay",
+   "title": "Messerflug: The Fitz-Gerald South"
+  },
+  "1090395": {
+   "desc": "**Ort:** Zwischen dem Rico-Huxley-Hotels-Gebäude und den BAM1 Condominiums über der SE 3rd St im Süden von Downtown",
+   "title": "Messerflug: BAM1 Condominiums"
+  },
+  "1090396": {
+   "desc": "**Ort:** In der Öffnung in der Mitte des Aurum-Condominiums-Gebäudes im Nordosten von Tequesta",
+   "title": "Messerflug: Aurum Condominiums"
+  },
+  "1090397": {
+   "desc": "**Ort:** Unter der Brücke über den Leith River, die Vinewood Beach und Waning Sands verbindet.",
+   "title": "Leith River Süd"
+  },
+  "1090398": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Atlantic Island und Belville verbindet."
+  },
+  "1090399": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die Watson Bay und den Paradise-Wohnmobilpark verbindet."
+  },
+  "1090400": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Capri und South Kelly County verbindet."
+  },
+  "1090401": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Capri und South Kelly County verbindet.",
+   "title": "Bahnstrecke, Capri Bay"
+  },
+  "1090402": {
+   "desc": "**Ort:** Unter der Brücke über die Gambit Bay, die Key Lento und Hamlet verbindet."
+  },
+  "1090403": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Watson Bay und die Grasslands verbindet."
+  },
+  "1090404": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die Mile Zero Air Station und Abismo Key verbindet.",
+   "title": "Brücke, Saltrock"
+  },
+  "1090405": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die Mile Zero Air Station und Abismo Key verbindet."
+  },
+  "1090406": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die Abismo Key und Key Lento verbindet."
+  },
+  "1090407": {
+   "desc": "**Ort:** Unter der Brücke über die Palmetto Ave, die den Norden und Süden von Hamlet verbindet.",
+   "title": "Überführung, Hamlet"
+  },
+  "1090408": {
+   "desc": "**Ort:** Unter der Brücke über die Gambit Bay, die Key Lento und Corsair Key verbindet.",
+   "title": "Key Lento Nord"
+  },
+  "1090409": {
+   "desc": "**Ort:** Unter der Brücke über die Peregrine Bay, die Corsair Key und Shoeless Keys verbindet.",
+   "title": "Isla Maldia Süd"
+  },
+  "1090410": {
+   "desc": "**Ort:** Unter der Brücke über die Peregrine Bay, die den Norden und Süden von Corsair Key verbindet."
+  },
+  "1090411": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die den Norden und Süden von Corsair Key verbindet.",
+   "title": "Isla Maldia Nord"
+  },
+  "1090412": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die Corsair Key und Catalan Key verbindet.",
+   "title": "Catalan Key Süd"
+  },
+  "1090413": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die Gloriana Key und Catalan Key verbindet."
+  },
+  "1090414": {
+   "desc": "**Ort:** Unter der Brücke über die Catalan Bay, die Catalan Key und Gloriana Key verbindet.",
+   "title": "Catalan Key Ost"
+  },
+  "1090415": {
+   "desc": "**Ort:** Unter der Brücke über die Catalan Bay, die Catalan Key und Peacock Bay verbindet."
+  },
+  "1090416": {
+   "desc": "**Ort:** Unter der Brücke über die Catalan Bay, die Tequesta und Tequesta Retreat verbindet.",
+   "title": "Brücke, Tequesta"
+  },
+  "1090417": {
+   "desc": "**Ort:** Unter der Brücke über die Catalan Bay, die Port Vice City und Gloriana Key verbindet.",
+   "title": "Gloriana Key Nord"
+  },
+  "1090418": {
+   "desc": "**Ort:** Unter der Brücke über die Catalan Bay, die Port Vice City und Downtown verbindet.",
+   "title": "Brücke, Port VC"
+  },
+  "1090419": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die Waxman Island und Ocean Beach verbindet.",
+   "title": "Waxman Island Ost"
+  },
+  "1090420": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die Waxman Island und Starfish Island verbindet."
+  },
+  "1090421": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die Waxman Island und Downtown verbindet.",
+   "title": "MacAlister Causeway"
+  },
+  "1090422": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die Penmarch Isle und Bayside verbindet."
+  },
+  "1090423": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die Casanova Island und Oldby Island verbindet.",
+   "title": "Brücke, Casanova Island"
+  },
+  "1090424": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die Catalan Island und Bayside verbindet."
+  },
+  "1090425": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Washington Island und Washington Beach verbindet.",
+   "title": "Fußgängerbrücke, Bonita Court"
+  },
+  "1090426": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Washington Island und Oldby Island verbindet."
+  },
+  "1090427": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Penmarch Isle und Oldby Island verbindet."
+  },
+  "1090428": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Penmarch Isle und Washington Island verbindet."
+  },
+  "1090429": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Washington Island und Washington Beach verbindet."
+  },
+  "1090430": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Washington Island und die Leaf Links verbindet."
+  },
+  "1090431": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die Atlantic Island und Washington Beach verbindet."
+  },
+  "1090432": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die Flamingo Island und Washington Beach verbindet.",
+   "title": "Flamingo Parkway Süd"
+  },
+  "1090433": {
+   "desc": "**Ort:** Unter der Brücke über den Ozean, die Flamingo Island und Vinewood Beach verbindet.",
+   "title": "Flamingo Parkway Nord"
+  },
+  "1090434": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die die Leaf Links und Atlantic Island verbindet."
+  },
+  "1090435": {
+   "desc": "**Ort:** Unter der Brücke über den Leith River, die Vinewood Beach und Waning Sands verbindet.",
+   "title": "Leith River Mitte"
+  },
+  "1090436": {
+   "desc": "**Ort:** Unter der Brücke über den Leith River, die Vinewood Beach und Waning Sands verbindet.",
+   "title": "Leith River Nord"
+  },
+  "1090437": {
+   "desc": "**Ort:** Unter der Brücke über den Flamingo Pkwy, die den nördlichen und südlichen Teil der I-97 verbindet.",
+   "title": "Überführung, Waning Sands"
+  },
+  "1090438": {
+   "desc": "**Ort:** Unter der Brücke über den Flamingo Pkwy, die die Nord- und Südseite der Bahnstrecke verbindet.",
+   "title": "Bahnstrecke, Waning Sands"
+  },
+  "1090439": {
+   "desc": "**Ort:** Unter der Brücke über die Pitcher Rd, die den nördlichen und südlichen Teil der I-97 verbindet.",
+   "title": "Überführung, Richard Barebone (Westlich)"
+  },
+  "1090440": {
+   "desc": "**Ort:** Unter der Brücke über den Tallaloko River, die den Norden und Süden von Millport verbindet.",
+   "title": "Überführung, Millport"
+  },
+  "1090441": {
+   "desc": "**Ort:** Unter der Brücke über den Tallaloko River, die den nördlichen und südlichen Teil der Bear Hollow Dr verbindet."
+  },
+  "1090442": {
+   "desc": "**Ort:** Unter der Brücke über die Tidewater Dr, die den östlichen und westlichen Teil der US-628 verbindet.",
+   "title": "Überführung, East Lummox County"
+  },
+  "1090443": {
+   "desc": "**Ort:** Unter der Brücke über die US-628, die den nördlichen und südlichen Teil der Tidewater Dr verbindet.",
+   "title": "Überführung, Interstate 297"
+  },
+  "1090444": {
+   "desc": "**Ort:** Unter der Brücke über den Macalister River, die den östlichen und westlichen Teil der US-628 verbindet.",
+   "title": "MacAlister River Nord"
+  },
+  "1090445": {
+   "desc": "**Ort:** Unter der Brücke über die Macalister Gold Mine, die den östlichen und westlichen Teil der US-628 verbindet.",
+   "title": "MacAlister-Goldmine"
+  },
+  "1090446": {
+   "desc": "**Ort:** Unter der Brücke über das Kalaga Reservoir, die den westlichen und östlichen Teil der Forest Mill Rd verbindet."
+  },
+  "1090447": {
+   "desc": "**Ort:** Unter der Brücke über den Macalister River, die den östlichen und westlichen Teil der Sassafrass Rd zwischen dem Mount Kalaga National Park und East Lummox County verbindet.",
+   "title": "MacAlister River Mitte"
+  },
+  "1090448": {
+   "desc": "**Ort:** Unter der Brücke über die Bahnstrecke, die den nördlichen und südlichen Teil der Rockledge Rd in Moreau verbindet.",
+   "title": "Überführung, West Moreau"
+  },
+  "1090449": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die die nördliche und südliche Bahnstrecke in Moreau verbindet.",
+   "title": "Nördliche Bahnstrecke, West Moreau"
+  },
+  "1090450": {
+   "desc": "**Ort:** Unter der Brücke über die Straße, die die Forest Mill Rd und die Rockledge Rd in Moreau verbindet.",
+   "title": "Südliche Bahnstrecke, West Moreau"
+  },
+  "1090451": {
+   "desc": "**Ort:** Unter der Brücke über die Straße, die die Forest Mill Rd und die Rockledge Rd im Mount Kalaga National Park verbindet.",
+   "title": "Nördliche Überführung, West Kalaga"
+  },
+  "1090452": {
+   "desc": "**Ort:** Unter der Brücke über die Straße, die die Forest Mill Rd und die Rockledge Rd im Mount Kalaga National Park verbindet.",
+   "title": "Südliche Überführung, West Kalaga"
+  },
+  "1090453": {
+   "desc": "**Ort:** Unter der Brücke über die US-628, die die US-628 und die SR-73 im Mount Kalaga National Park verbindet.",
+   "title": "Überführung, West Kalaga (Westlich)"
+  },
+  "1090454": {
+   "desc": "**Ort:** Unter der Brücke über die Draper Bay, die Draper Island und Manifest Canyon verbindet.",
+   "title": "Draper Island Ost"
+  },
+  "1090455": {
+   "desc": "**Ort:** Unter der Brücke über die Draper Bay, die die Bahnstrecke zwischen Draper Island und Port Gellhorn verbindet.",
+   "title": "Brücke, Draper Island"
+  },
+  "1090456": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die die Bahnstrecke zwischen Manifest Canyon und Port Gellhorn verbindet.",
+   "title": "Bahnstrecke, Saputka River Nord"
+  },
+  "1090457": {
+   "desc": "**Ort:** Unter der Brücke über die Draper Bay, die Draper Island und Port Gellhorn verbindet.",
+   "title": "Draper Island Süd"
+  },
+  "1090458": {
+   "desc": "**Ort:** Unter der Brücke über die Draper Bay, die die Bahnstrecke zwischen Draper Island und Port Gellhorn verbindet.",
+   "title": "Bahnstrecke, Gowing"
+  },
+  "1090459": {
+   "desc": "**Ort:** Unter der Brücke über die Einfahrt zum Gellhorn International Raceway, die zwei Teile der Rennstrecke verbindet."
+  },
+  "1090460": {
+   "desc": "**Ort:** Unter der Brücke über die Rennstrecke, die die Einfahrt zum Raceway mit den Gebäuden in der Mitte der Strecke verbindet.",
+   "title": "Paddock Bridge, Raceway"
+  },
+  "1090461": {
+   "desc": "**Ort:** Unter der Brücke über die Rennstrecke, die zwei Teile der Zuschauertribünen verbindet.",
+   "title": "Tribüne, Gellhorn Raceway"
+  },
+  "1090462": {
+   "desc": "**Ort:** Unter der Brücke über die Dirt-Rennstrecke, die zwei Teile der Rallyestrecke verbindet."
+  },
+  "1090463": {
+   "desc": "**Ort:** Unter der Brücke über die Rennstrecke, die zwei Wirtschaftsstraßen verbindet.",
+   "title": "Xero-Werbetafel"
+  },
+  "1090464": {
+   "desc": "**Ort:** Unter der Brücke über die I-404, die den östlichen und westlichen Teil einer Wirtschaftsstraße in Gellhorn verbindet.",
+   "title": "Nördliche Überführung, Gellhorn Raceway"
+  },
+  "1090465": {
+   "desc": "**Ort:** Unter der Brücke über die Rennstrecke, die Gellhorn mit dem Parkplatz des Raceway verbindet.",
+   "title": "Parkplatz, Gellhorn Raceway"
+  },
+  "1090466": {
+   "desc": "**Ort:** Unter der Brücke über die I-404, die Gellhorn und den Raceway verbindet.",
+   "title": "Mittlere Überführung, Gellhorn Raceway"
+  },
+  "1090467": {
+   "desc": "**Ort:** Unter der Brücke über den Raceway, die den nördlichen und südlichen Teil der CR 62 in Gellhorn verbindet.",
+   "title": "Östliche Überführung, Gellhorn Raceway"
+  },
+  "1090468": {
+   "desc": "**Ort:** Unter der Brücke über den Raceway, die Gellhorn und den Raceway verbindet.",
+   "title": "Chepalle-Werbetafel"
+  },
+  "1090469": {
+   "desc": "**Ort:** Unter der Brücke über die Rennstrecke, die den nördlichen und südlichen Teil der I-404 in Gellhorn verbindet.",
+   "title": "Südliche Überführung, Gellhorn Raceway"
+  },
+  "1090470": {
+   "desc": "**Ort:** Unter der Brücke über die I-404, die den nördlichen und südlichen Teil der US-183 in South Kelly County verbindet.",
+   "title": "Überführung, South Kelly County"
+  },
+  "1090471": {
+   "desc": "**Ort:** Unter der Brücke über den Nehrling River, die den nördlichen und südlichen Teil der Pigeon Plum Rd zwischen Capri und North Mariana County verbindet.",
+   "title": "Nehrling River (Östlich)"
+  },
+  "1090472": {
+   "desc": "**Ort:** Unter der Brücke über den Nehrling River, die die nördliche und südliche Bahnstrecke zwischen Capri und North Mariana County verbindet.",
+   "title": "Bahnstrecke, Nehrling River"
+  },
+  "1090473": {
+   "desc": "**Ort:** Unter der Brücke über den Nehrling River, die den nördlichen und südlichen Teil der US-82 zwischen Capri und North Mariana County verbindet.",
+   "title": "Nehrling River (Westlich)"
+  },
+  "1090474": {
+   "desc": "**Ort:** Unter der Brücke über die Bobcat Bight, die Bobcat Key und North Mariana County verbindet.",
+   "title": "Bobcat Key Nord"
+  },
+  "1090475": {
+   "desc": "**Ort:** Unter der Brücke über die Bobcat Bight, die Bobcat Key und Watson Bay verbindet.",
+   "title": "Bobcat Key Süd"
+  },
+  "1090476": {
+   "desc": "**Ort:** Unter der Brücke über den Gavin's Creek, die den Norden und Süden von Watson Bay verbindet."
+  },
+  "1090477": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die Watson Bay und Gullet Marsh verbindet.",
+   "title": "Watson Bay Ost"
+  },
+  "1090478": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die Gullet Marsh und Hamlet verbindet."
+  },
+  "1090479": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die Watson Bay und Grassrivers verbindet.",
+   "title": "Big Pine Ost"
+  },
+  "1090480": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die Hamlet und Grassrivers verbindet."
+  },
+  "1090481": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die Hamlet und South Vice-Dale County verbindet."
+  },
+  "1090482": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die Hamlet und South Vice-Dale County verbindet."
+  },
+  "1090483": {
+   "desc": "**Ort:** Unter der Brücke über den Pelican River, die North Mariana County und South Vice-Dale County verbindet.",
+   "title": "Bluegrass Süd"
+  },
+  "1090484": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die die Bahnstrecke zwischen Bluegrass und North Mariana County verbindet.",
+   "title": "Bahnstrecke, Fuzzard Drain Canal West"
+  },
+  "1090485": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Bluegrass und North Mariana County verbindet.",
+   "title": "Bluegrass Nord"
+  },
+  "1090486": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den Norden und Süden von Bluegrass verbindet."
+  },
+  "1090487": {
+   "desc": "**Ort:** Unter der Brücke über den Farmers Walk, die die östliche und westliche Bahnstrecke im Norden von Bluegrass verbindet.",
+   "title": "Bahnstrecke, Bluegrass"
+  },
+  "1090488": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Bluegrass und Southside verbindet."
+  },
+  "1090489": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die die Bahnstrecke von Bluegrass nach VCIA verbindet.",
+   "title": "Bahnstrecke, Fuzzard Drain Canal Ost"
+  },
+  "1090490": {
+   "desc": "**Ort:** Unter der Brücke über die Seabell Ave, die den östlichen und westlichen Teil der US-82 zwischen Grassrivers und North Mariana County verbindet.",
+   "title": "Überführung, North Mariana County"
+  },
+  "1090491": {
+   "desc": "**Ort:** Unter der Brücke über die Bahnstrecke, die den nördlichen und südlichen Teil der Seabell Ave in North Mariana County verbindet.",
+   "title": "Bahnstrecke, North Mariana County (Südwestlich)"
+  },
+  "1090492": {
+   "desc": "**Ort:** Unter der Brücke über die Bahnstrecke, die den östlichen und westlichen Teil der SW 3rd Ave in North Mariana County verbindet.",
+   "title": "Bahnstrecke, North Mariana County (Südöstlich)"
+  },
+  "1090493": {
+   "desc": "**Ort:** Unter der Brücke über die Bahnstrecke, die den nördlichen und südlichen Teil der Union Rd in North Mariana County verbindet.",
+   "title": "Bahnstrecke, North Mariana County (Westlich)"
+  },
+  "1090494": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die North Mariana County und West Vice-Dale County verbindet."
+  },
+  "1090495": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Breakwater Quarry und West Vice-Dale County verbindet."
+  },
+  "1090496": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Breakwater Quarry und VCIA verbindet."
+  },
+  "1090497": {
+   "desc": "**Ort:** Unter der Brücke über den Muspachee River, die West Vice-Dale County und South Kelly County verbindet.",
+   "title": "Muspachee River (Westlich)"
+  },
+  "1090498": {
+   "desc": "**Ort:** Unter der Brücke über den Muspachee River, die Buckskin Swamp und West Vice-Dale County verbindet.",
+   "title": "Muspache River (Östlich)"
+  },
+  "1090499": {
+   "desc": "**Ort:** Unter der Brücke über die Cargo Rd, die den östlichen und westlichen Teil der I-404 in West Vice-Dale County verbindet."
+  },
+  "1090500": {
+   "desc": "**Ort:** Unter der Brücke über die Auffahrt zur I-404, die den östlichen und westlichen Teil der I-404 in West Vice-Dale County verbindet.",
+   "title": "West Vice-Dale County Nordost"
+  },
+  "1090501": {
+   "desc": "**Ort:** Unter der Brücke über die Auffahrt zur I-404, die den östlichen und westlichen Teil der I-404 in West Vice-Dale County verbindet.",
+   "title": "West Vice-Dale County Nord"
+  },
+  "1090502": {
+   "desc": "**Ort:** Unter der Brücke über die Auffahrt zur I-404, die den östlichen und westlichen Teil der I-404 in West Vice-Dale County verbindet.",
+   "title": "West Vice-Dale County Süd"
+  },
+  "1090503": {
+   "desc": "**Ort:** Unter der Brücke über die US-35, die den östlichen und westlichen Teil der I-404 in Salton verbindet.",
+   "title": "Überführung, Salton"
+  },
+  "1090504": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die den nördlichen und südlichen Teil der US-35 in Balsero verbindet.",
+   "title": "Brücke, Tisha-Wocka Flea Market"
+  },
+  "1090505": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die den nördlichen und südlichen Teil der SR-25 in Balsero verbindet."
+  },
+  "1090506": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die den östlichen und westlichen Teil des Omega Pkwy in Balsero verbindet."
+  },
+  "1090507": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den nördlichen und südlichen Teil der NW 27th St in Balsero verbindet.",
+   "title": "Drehbrücke, S-17 Canal"
+  },
+  "1090508": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den nördlichen und südlichen Teil der SR-25 in Balsero verbindet.",
+   "title": "Leonida Canal Südost"
+  },
+  "1090509": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den nördlichen und südlichen Teil der SR-25 in Balsero verbindet.",
+   "title": "RON Gas, Balsero"
+  },
+  "1090510": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Balsero und Rockridge nahe dem Stadion verbindet."
+  },
+  "1090511": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Balsero und Rockridge verbindet.",
+   "title": "Vice River (Nördlich)"
+  },
+  "1090512": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Salton und Little Cuba verbindet.",
+   "title": "Vice River (Südlich)"
+  },
+  "1090513": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Salton und Little Cuba verbindet."
+  },
+  "1090514": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Tequesta und Downtown verbindet.",
+   "title": "Downtown Südost"
+  },
+  "1090515": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Tequesta und Downtown verbindet.",
+   "title": "Downtown Südwest"
+  },
+  "1090516": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Balsero und La Perle verbindet.",
+   "title": "Klappbrücke, S-17 Canal (Südlich)"
+  },
+  "1090517": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die South Leonard County und La Perle verbindet.",
+   "title": "Klappbrücke, S-17 Canal (Mitte)"
+  },
+  "1090518": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und South Leonard County verbindet.",
+   "title": "Belville Canal Ost"
+  },
+  "1090519": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und La Perle verbindet.",
+   "title": "Klappbrücke, S-17 Canal (Nördlich)"
+  },
+  "1090520": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die La Perle und Belville verbindet."
+  },
+  "1090521": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den Decor District und Belville verbindet."
+  },
+  "1090522": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands verbindet.",
+   "title": "Tybee Channel (Südlich)"
+  },
+  "1090523": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands verbindet.",
+   "title": "Brücke, Evergreen Mall"
+  },
+  "1090524": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands verbindet.",
+   "title": "Bahnstrecke, Tybee Channel (Südlich)"
+  },
+  "1090525": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands verbindet.",
+   "title": "Östliche Mündung, Tybee Channel"
+  },
+  "1090526": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands nahe der Mall verbindet."
+  },
+  "1090527": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands verbindet.",
+   "title": "Tybee Channel Mitte"
+  },
+  "1090528": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands verbindet.",
+   "title": "Tybee Channel Nord"
+  },
+  "1090529": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Belville und Waning Sands verbindet.",
+   "title": "Bahnstrecke, Tybee Channel (Nördlich)"
+  },
+  "1090530": {
+   "desc": "**Ort:** Unter der Brücke über die US-628, die den östlichen und westlichen Teil der I-297 zwischen North Leonard County und Waning Sands verbindet.",
+   "title": "Überführung, North Leonard County"
+  },
+  "1090531": {
+   "desc": "**Ort:** Unter der Brücke über die Bahngleise, die den östlichen und westlichen Teil der I-297 in North Leonard County verbindet.",
+   "title": "Bahnstrecke, North Leonard County"
+  },
+  "1090532": {
+   "desc": "**Ort:** Unter der Brücke über die Straße, die den östlichen und westlichen Teil der I-297 zwischen North Kelly County und North Leonard County verbindet.",
+   "title": "Überführung, North Leonard County (Nördlich)"
+  },
+  "1090533": {
+   "desc": "**Ort:** Unter der Brücke über den Kalaga River, die den nördlichen und südlichen Teil der Tallaloko Lake Rd zwischen North Kelly County und North Leonard County verbindet."
+  },
+  "1090534": {
+   "desc": "**Ort:** Unter der Brücke über die Tallaloko Lake Rd, die den östlichen und westlichen Teil der Forest Mill Rd im Mount Kalaga National Park verbindet.",
+   "title": "Überführung, South Kalaga"
+  },
+  "1090535": {
+   "desc": "**Ort:** Unter der Brücke über die I-297, die den Moonstone Hwy mit der I-297 in North Kelly County verbindet.",
+   "title": "Überfühurung, North Kelly County (Westlich)"
+  },
+  "1090536": {
+   "desc": "**Ort:** Unter der Brücke über den Kalaga River, die den östlichen und westlichen Teil der SR-27 zwischen North Kelly County und North Leonard County verbindet.",
+   "title": "Flussmündung, Kalaga River"
+  },
+  "1090537": {
+   "desc": "**Ort:** Unter der Brücke über den Kalaga River, die die Bahnstrecke zwischen North Kelly County und North Leonard County verbindet.",
+   "title": "Bahnstrecke, Kalaga River"
+  },
+  "1090538": {
+   "desc": "**Ort:** Unter der Brücke über die SR-27, die den nördlichen und südlichen Teil der US-35 in North Kelly County verbindet.",
+   "title": "Überführung, North Kelly County (Östlich)"
+  },
+  "1090539": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die den nördlichen und südlichen Teil der US-35 zwischen North Kelly County und Ambrosia verbindet.",
+   "title": "Mündung, Saputka River"
+  },
+  "1090540": {
+   "desc": "**Ort:** Unter der Brücke über die Berge, die die Bahnstrecke in Nord-Süd-Richtung in Frogswater verbindet.",
+   "title": "Bahnstrecke, North Frogswater"
+  },
+  "1090541": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die die Bahnstrecke in Nord-Süd-Richtung zwischen North Kelly County und Frogswater verbindet.",
+   "title": "Bahnstrecke, Saputka River (Östlich)"
+  },
+  "1090542": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die den nördlichen und südlichen Teil der US-70 zwischen Port Gellhorn und Manifest Canyon verbindet.",
+   "title": "Saputka River (Östlich)"
+  },
+  "1090543": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die den nördlichen und südlichen Teil des Moonstone Hwy zwischen Port Gellhorn und Manifest Canyon verbindet."
+  },
+  "1090544": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die den nördlichen und südlichen Teil der SR-45 zwischen Port Gellhorn und Manifest Canyon verbindet.",
+   "title": "Saputka River (Westlich)"
+  },
+  "1090545": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die die Bahnstrecke zwischen Port Gellhorn und Draper Island verbindet.",
+   "title": "Bahnstrecke, Saputka River (Westlich)"
+  },
+  "1090546": {
+   "desc": "**Ort:** Unter der Brücke über den Kelly River, die den östlichen und westlichen Teil der SR-32 zwischen Gellhorn und Frogswater verbindet.",
+   "title": "Kelly River (Nördlich)"
+  },
+  "1090547": {
+   "desc": "**Ort:** Unter der Brücke über den Saputka River, die den östlichen und westlichen Teil der Bahnstrecke zwischen Frogswater und Gellhorn verbindet.",
+   "title": "Bahnstrecke, Saputka River"
+  },
+  "1090548": {
+   "desc": "**Ort:** Unter der Brücke über den Kelly River, die Gellhorn und Frogswater verbindet."
+  },
+  "1090549": {
+   "desc": "**Ort:** Unter der Brücke über den Kelly River, die den nördlichen und südlichen Teil der SR-32 zwischen Frogswater und Emerald Springs verbindet.",
+   "title": "Kelly River (Südlich)"
+  },
+  "1090550": {
+   "desc": "**Ort:** Unter der Brücke über den Kelly River, die die Bahnstrecke zwischen Ambrosia und Emerald Springs verbindet.",
+   "title": "Westliche Bahnstrecke, Kelly River"
+  },
+  "1090551": {
+   "desc": "**Ort:** Unter der Brücke über den Kelly River, die die Bahnstrecke zwischen Ambrosia und Emerald Springs verbindet.",
+   "title": "Östliche Bahnstrecke, Kelly River"
+  },
+  "1090552": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die die US-70 in Ambrosia verbindet.",
+   "title": "Leonida Canal (Nördlich)"
+  },
+  "1090553": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der SR-27 in Ambrosia verbindet.",
+   "title": "Pipeline, Allied Crystal"
+  },
+  "1090554": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der CR 62 zwischen South Leonard County und Emerald Springs verbindet."
+  },
+  "1090555": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die South Leonard County und Emerald Springs verbindet.",
+   "title": "Leonida Canal (Südlich)"
+  },
+  "1090556": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der Bahnstrecke zwischen Balsero und Emerald Springs verbindet.",
+   "title": "Bahnstrecke, Leonida Canal"
+  },
+  "1090557": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der Cargo Rd zwischen Balsero und Emerald Springs verbindet.",
+   "title": "Leonida Canal Südwest"
+  },
+  "1090558": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der US-10 in Balsero verbindet."
+  },
+  "1090559": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der SR-27 zwischen Belville und Ambrosia verbindet.",
+   "title": "Belville Canal Nord"
+  },
+  "1090560": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die die Bahnstrecke zwischen Belville und Ambrosia verbindet.",
+   "title": "Bahnstrecke, Belville Canal"
+  },
+  "1090561": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der US-70 zwischen Belville, Ambrosia und South Leonard County verbindet.",
+   "title": "Belville Canal Süd"
+  },
+  "1090562": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der CR 62 zwischen South Leonard County und Belville verbindet."
+  },
+  "1090563": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den nördlichen und südlichen Teil des Caledonia Blvd zwischen South Leonard County und Belville verbindet."
+  },
+  "1090564": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die den nördlichen und südlichen Teil der Cargo Rd in Buckskin Swamp verbindet.",
+   "title": "Buckskin Swamp Südost"
+  },
+  "1090565": {
+   "desc": "**Ort:** Unter der Brücke über den Emerald River, die den östlichen und westlichen Teil der Emerald Springs Dr zwischen Emerald Springs und Buckskin Swamp verbindet."
+  },
+  "1090566": {
+   "desc": "**Ort:** Unter der Brücke über die CR 62, die den nördlichen und südlichen Teil der US-183 in Port Gellhorn verbindet.",
+   "title": "Überführung, Gellhorn Nord"
+  },
+  "1090567": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die den östlichen und westlichen Teil des Omega Pkwy zwischen South Kelly County und Buckskin Swamp verbindet.",
+   "title": "Buckskin Swamp Südwest"
+  },
+  "1090568": {
+   "desc": "**Ort:** Unter der Brücke über den Steinbruch, die Bahngleise im Breakwater Quarry verbindet."
+  },
+  "1090569": {
+   "desc": "**Ort:** Unter der Brücke über die US-82, die die beiden Straßenseiten für Fußgänger zwischen Grassrivers und North Mariana County verbindet.",
+   "title": "Fußgängerbrücke,SND Station"
+  },
+  "1090570": {
+   "desc": "**Ort:** Unter der Brücke über die Berge, die die Bahngleise in Nord-Süd-Richtung in Manifest Canyon verbindet.",
+   "title": "Bahnstrecke, Providence Canyon"
+  },
+  "1090571": {
+   "desc": "**Ort:** Unter der Brücke über die SR-25, die die Bahngleise in Ost-West-Richtung in Ambrosia verbindet.",
+   "title": "Nördliche Bahnstrecke, Ambrosia Ost"
+  },
+  "1090572": {
+   "desc": "**Ort:** Unter der Brücke über den Kalaga River, die eine hügelige Straße in East Lummox County verbindet.",
+   "title": "Kalaga River Süd"
+  },
+  "1090573": {
+   "desc": "**Ort:** Unter der Brücke über die CR 62, die die nördlichen und südlichen Bahngleise in South Leonard County verbindet.",
+   "title": "Südliche Bahnstrecke, Ambrosia Ost"
+  },
+  "1090574": {
+   "desc": "**Ort:** Unter der Brücke über eine Straße, die die nördlichen und südlichen Bahngleise in South Leonard County verbindet.",
+   "title": "Bahnstrecke, South Leonard County (Nördlich)"
+  },
+  "1090575": {
+   "desc": "**Ort:** Unter der Brücke über die SR-25, die die nördlichen und südlichen Bahngleise in South Leonard County verbindet.",
+   "title": "Bahnstrecke, South Leonard County (Südlich)"
+  },
+  "1090576": {
+   "desc": "**Ort:** Unter der Brücke über die Bahngleise, die den nördlichen und südlichen Teil der SR-120 in Belville verbindet.",
+   "title": "Überführung, Belville Town"
+  },
+  "1090577": {
+   "desc": "**Ort:** Unter der Brücke über die CR 62, die den nördlichen und südlichen Teil der I-97 in Belville verbindet.",
+   "title": "Überführung, Belville Ost"
+  },
+  "1090578": {
+   "desc": "**Ort:** Unter der Brücke über die CR 62, die die nördlichen und südlichen Bahngleise in Belville verbindet.",
+   "title": "Bahnstrecke, Belville Ost"
+  },
+  "1090579": {
+   "desc": "**Ort:** Unter der Brücke über die US-70, die die nördlichen und südlichen Bahngleise in Belville verbindet.",
+   "title": "Nördliche Bahnstrecke, Belville"
+  },
+  "1090580": {
+   "desc": "**Ort:** Unter der Brücke über die US-70, die den nördlichen und südlichen Teil der I-97 in Waning Sands verbindet.",
+   "title": "Waning Sands Mitte"
+  },
+  "1090581": {
+   "desc": "**Ort:** Unter der Brücke über die Calderone Ave, die den östlichen und westlichen Teil der US-82 in Hamlet verbindet.",
+   "title": "Überführung, South Vice-Dale County"
+  },
+  "1090582": {
+   "desc": "**Ort:** Unter der Brücke über den Fluss, die den östlichen und westlichen Teil des Longneck Trl zwischen Shoeless Keys und Pelican Valley verbindet.",
+   "title": "Brücke, Old Fort Road"
+  },
+  "1090583": {
+   "desc": "**Ort:** Unter der Brücke über die Pitcher Rd, die den nördlichen und südlichen Teil der I-97 verbindet.",
+   "title": "Überführung, Richard Barebone (Östlich)"
+  },
+  "1090584": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die Washington Beach und Oldby Island verbindet.",
+   "title": "Fußgängerbrücke, Washington Beach"
+  },
+  "1090585": {
+   "desc": "**Ort:** Unter der Brücke über den Kanal, die den östlichen und westlichen Teil der Vineyard Dr zwischen Washington Island und Washington Beach verbindet.",
+   "title": "Vineyard Drive Ost"
+  },
+  "1090586": {
+   "desc": "**Ort:** Unter der Brücke über den Gavin's Creek, die den nördlichen und südlichen Teil der Buckeye Rd in Watson Bay verbindet.",
+   "title": "Gavin's Creek Ost"
+  },
+  "1090587": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die den nördlichen und südlichen Teil der Loggerhead Rd in Bobcat Key verbindet.",
+   "title": "Bobcat Key Mitte"
+  },
+  "1090588": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die Atlantic Island und Flamingo Island verbindet."
+  },
+  "1090589": {
+   "desc": "**Ort:** Unter der Brücke über das Wasser, die den östlichen und westlichen Teil der Vela Rota Dr in Capri verbindet."
+  },
+  "1090590": {
+   "desc": "**Ort:** Unter der Brücke über den Omega Pkwy, die die Auffahrt von der US-10 zur US-35 zwischen Balsero und Buckskin Swamp verbindet.",
+   "title": "Überführung, Balsero (Westlich)"
+  },
+  "1090591": {
+   "desc": "**Ort:** Unter der Brücke über den Omega Pkwy, die die Auffahrt von der US-10 zur US-35 zwischen Balsero und Buckskin Swamp verbindet.",
+   "title": "Überführung, Balsero Mitte"
+  },
+  "1090592": {
+   "desc": "**Ort:** Unter der Brücke über den Omega Pkwy, die den nördlichen und südlichen Teil der US-35 in Balsero verbindet."
+  },
+  "1090593": {
+   "desc": "**Ort:** Unter der Brücke über die US-35, die die US-10 mit der US-35 in Balsero verbindet.",
+   "title": "Überführung, Balsero (Nördlich)"
+  },
+  "1090594": {
+   "desc": "**Ort:** Unter der Brücke über einen Feldweg, die den nördlichen und südlichen Teil der Union Rd im Breakwater Quarry verbindet."
+  },
+  "1090595": {
+   "desc": "**Ort:** Unter der Brücke über eine Nebenstraße, die die Bahngleise von Nord nach Süd im Mount Kalaga National Park verbindet.",
+   "title": "Brücke, North Kalaga"
+  },
+  "1090596": {
+   "desc": "**Ort:** Zwischen dem Heath-Tower-Gebäude und dem Moon-Apartments-Gebäude über der SW 2nd St im Süden von Downtown",
+   "title": "Messerflug: Moon"
+  },
+  "1090597": {
+   "desc": "**Ort:** Zwischen dem One-Stracathro-Tower-Gebäude und dem Penny-Haus-Gebäude über der Yucatan Ct in Tequesta",
+   "title": "Messerflug: One Stracathro Tower"
+  },
+  "1090598": {
+   "desc": "**Ort:** Unter der Brücke über die SR-25, die den östlichen und westlichen Teil der US-10 zwischen Balsero und South Leonard County verbindet.",
+   "title": "Überführung, Balsero (Östlich)"
+  },
+  "1090599": {
+   "desc": "**Ort:** Unter der Brücke über den Omega Pkwy, die den nördlichen und südlichen Teil der US-35 in Balsero verbindet.",
+   "title": "Tisha-Wocka Flea Market Ost"
+  },
+  "1090600": {
+   "desc": "**Ort:** Unter der Brücke über den Omega Pkwy, die den nördlichen und südlichen Teil der US-35 in Balsero verbindet.",
+   "title": "Tisha-Wocka Flea Market Mitte"
   },
   "1090601": {
    "title": "Pay 'n' Spray, Downtown"
